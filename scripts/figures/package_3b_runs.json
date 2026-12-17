@@ -1,0 +1,121 @@
+{
+ "what": "the runs that scripts/figures/package_3b.py package-3b reads (in the runs directory), and what each is called in a figure: the six runs of the list `list` in `folder`, the six runs of package 3 they went on from (`before`), and for the unseen bridge the two runs of package 2b",
+ "folder": "experiments",
+ "list": "experiments/packages/package_3b.yaml",
+ "records": "package_3b_2026-12-15",
+ "events": {
+  "validation": "Loma Prieta as recorded (the validation events)",
+  "final": "San Fernando as recorded (scored after six and after twelve epochs)"
+ },
+ "before": {
+  "the black box": [
+   "p3_black_box_r0",
+   "p3_black_box_r1",
+   "p3_black_box_r2"
+  ],
+  "the hybrid": [
+   "p3_hybrid_r0",
+   "p3_hybrid_r1",
+   "p3_hybrid_r2"
+  ]
+ },
+ "comparison": {
+  "the black box, 6 epochs": [
+   "p3_black_box_r0",
+   "p3_black_box_r1",
+   "p3_black_box_r2"
+  ],
+  "the black box, 12 epochs": [
+   "p3b_black_box_r0",
+   "p3b_black_box_r1",
+   "p3b_black_box_r2"
+  ],
+  "the hybrid, 6 epochs": [
+   "p3_hybrid_r0",
+   "p3_hybrid_r1",
+   "p3_hybrid_r2"
+  ],
+  "the hybrid, 12 epochs": [
+   "p3b_hybrid_r0",
+   "p3b_hybrid_r1",
+   "p3b_hybrid_r2"
+  ]
+ },
+ "by_epoch": {
+  "the black box, repetition 0": "p3b_black_box_r0",
+  "the black box, repetition 1": "p3b_black_box_r1",
+  "the black box, repetition 2": "p3b_black_box_r2",
+  "the hybrid, repetition 0": "p3b_hybrid_r0",
+  "the hybrid, repetition 1": "p3b_hybrid_r1",
+  "the hybrid, repetition 2": "p3b_hybrid_r2"
+ },
+ "held_from": 7,
+ "looks": {
+  "the black box, 6 epochs": {
+   "colour": "AQUA",
+   "filled": false
+  },
+  "the black box, 12 epochs": {
+   "colour": "AQUA"
+  },
+  "the hybrid, 6 epochs": {
+   "colour": "ORANGE",
+   "filled": false
+  },
+  "the hybrid, 12 epochs": {
+   "colour": "ORANGE"
+  },
+  "the black box, repetition 0": {
+   "colour": "AQUA",
+   "line": "-"
+  },
+  "the black box, repetition 1": {
+   "colour": "AQUA",
+   "line": "--"
+  },
+  "the black box, repetition 2": {
+   "colour": "AQUA",
+   "line": ":"
+  },
+  "the hybrid, repetition 0": {
+   "colour": "ORANGE",
+   "line": "-"
+  },
+  "the hybrid, repetition 1": {
+   "colour": "ORANGE",
+   "line": "--"
+  },
+  "the hybrid, repetition 2": {
+   "colour": "ORANGE",
+   "line": ":"
+  },
+  "the black box": {
+   "colour": "AQUA"
+  },
+  "the hybrid": {
+   "colour": "ORANGE"
+  },
+  "the hybrid's core alone": {
+   "colour": "MUTED"
+  }
+ },
+ "unseen_bridge": {
+  "runs": {
+   "the black box": "p2b_unseen_structure_black_box_r0",
+   "the hybrid": "p2b_unseen_structure_hybrid_r0"
+  },
+  "core": {
+   "name": "the hybrid's core alone",
+   "run": "p2b_unseen_structure_hybrid_r0"
+  },
+  "groups": [
+   "unmeasured"
+  ]
+ },
+ "titles": {
+  "comparison": "The main comparison after 6 epochs and after 12: rollout over whole events, the kept checkpoints of three repetitions",
+  "by_epoch": "The validation rollout of every epoch of the six runs (Loma Prieta as recorded, six versions of the 2-span)",
+  "schedule": "Package 3b: its runs, each from its start to its end",
+  "unseen_bridge": "Trained on the 2-span and the 3-span, tested on the 1-span (30 events): during contact and elsewhere"
+ }
+}

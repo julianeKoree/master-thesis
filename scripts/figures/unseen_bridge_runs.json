@@ -1,0 +1,23 @@
+{
+ "what": "the runs that the diagnosis of the unseen bridge reads (scripts/figures/package_3.py unseen-bridge; in the runs directory): the two unseen-structure runs of package 2, trained on the 3-span and tested on the 2-span, and the black box of package 1 as the control that trained on the 2-span. `remedy` is a change to their config whose effect is computed beside them",
+ "folder": "experiments",
+ "runs": {
+  "the black box": {"run": "p2_unseen_structure_black_box_r0", "as_scored": "the black box, as package 2 scored it",
+                    "held_in_range": "the black box, its damping inputs held in range"},
+  "the hybrid": {"run": "p2_unseen_structure_hybrid_r0", "as_scored": "the hybrid, as package 2 scored it",
+                 "held_in_range": "the hybrid, its damping inputs held in range"}
+ },
+ "core": {"run": "p2_unseen_structure_hybrid_r0", "name": "the hybrid's core alone"},
+ "leaning_of": "p2_unseen_structure_hybrid_r0",
+ "control": {"run": "p1_black_box_r0", "events_of": "p2_unseen_structure_black_box_r0", "name": "a black box trained on the 2-span (package 1)"},
+ "fit_of": "p2_unseen_structure_black_box_r0",
+ "remedy": {"experiment.train.bridges": ["1span", "3span"], "experiment.val.bridges": ["1span", "3span"]},
+ "shown": {"bridge": "2span", "variant": 1, "record": "lomaprieta", "group": "unmeasured", "chosen_on": "the hybrid's core alone"},
+ "titles": {
+  "rollouts": "Trained on the 3-span, tested on the 2-span: the rollout over whole events, all test events",
+  "histories": "Trained on the 3-span, tested on variant 1 of the 2-span, Loma Prieta as recorded, from shortly before its first contact",
+  "rows": {"the black box, its damping inputs held in range": "The black box, its damping inputs held in range",
+           "the hybrid, its damping inputs held in range": "The hybrid, its damping inputs held in range",
+           "the hybrid's core alone": "The hybrid's core alone"}
+ }
+}

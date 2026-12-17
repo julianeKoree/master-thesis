@@ -1,0 +1,24 @@
+{
+ "what": "the training runs that scripts/figures/first_hybrids.py reads (in the runs directory)",
+ "black_box": "s8_bb_stage1",
+ "shown_weight": 0.0,
+ "shown_repetition": 0,
+ "hybrids": [
+  "s10_hyb_difference_share_wf0_r0",
+  "s10_hyb_difference_share_wf0.1_r0",
+  "s10_hyb_difference_share_wf1_r0",
+  "s10_hyb_difference_none_wf0_r0",
+  "s10_hyb_difference_none_wf0.1_r0",
+  "s10_hyb_difference_none_wf1_r0",
+  "s10_hyb_real_share_wf0_r0",
+  "s10_hyb_real_share_wf0.1_r0",
+  "s10_hyb_real_share_wf1_r0",
+  "s10_hyb_real_none_wf0_r0",
+  "s10_hyb_real_none_wf0.1_r0",
+  "s10_hyb_real_none_wf1_r0",
+  "s10_hyb_difference_share_wf0_r1",
+  "s10_hyb_difference_none_wf0_r1",
+  "s10_hyb_real_share_wf0_r1",
+  "s10_hyb_real_none_wf0_r1"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "shown": {
+  "run": "the hybrid, repetition 0",
+  "events": "San Fernando",
+  "bridge": "2span",
+  "variant": null,
+  "record": "sanfernando",
+  "stretch_s": [0.0, 12.0],
+  "title": "The network's force where no bearing is in contact: the hybrid, repetition 0, San Fernando on the design bridge"
+ },
+ "run": "2span/both/design/sanfernando_recorded.h5",
+ "scalar": "difference",
+ "dt": 0.0015,
+ "edges": [
+  {
+   "edge": 0,
+   "node": 0,
+   "direction": "vertical"
+  },
+  {
+   "edge": 1,
+   "node": 0,
+   "direction": "horizontal"
+  },
+  {
+   "edge": 2,
+   "node": 10,
+   "direction": "vertical"
+  },
+  {
+   "edge": 3,
+   "node": 10,
+   "direction": "horizontal"
+  },
+  {
+   "edge": 4,
+   "node": 16,
+   "direction": "vertical"
+  },
+  {
+   "edge": 5,
+   "node": 16,
+   "direction": "horizontal"
+  }
+ ],
+ "steps": 13640
+}

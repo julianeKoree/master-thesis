@@ -1,0 +1,8 @@
+# Package 2: the side studies, on the black box only, one series each, one change from
+# the black box of package 1 cut after its eighth epoch (p2_setup.yaml).
+# The estimation of the damping: stage 2, in which a model is given the design masses, EA,
+# alpha and beta and estimates the actual pair.
+base: p2_setup.yaml
+overrides:
+  experiment.name: p2_damping_stage2
+  graph.parameter_source: design

@@ -1,0 +1,18 @@
+# Package 1: the first of the three versions of the hybrid that differ only in the learning
+# rate, the one with the baseline's rate. The hybrid at its baseline (the difference force, the
+# state noise at 0.28 of the displacement scale, w_f 0, which are the values of baseline.yaml),
+# at the size of the package. It needs the generated data set.
+# What differs from the baseline, and why:
+# - the rung is the hybrid (`full_physics`);
+# - the size is that of package 1: 288 of the 2,880 training windows of the 2-span, 12 epochs;
+# - the device is the CPU: the hybrid's physics core runs there, and runs side by side do not
+#   share the GPU.
+# The learning rate is the baseline's: 1e-3, halved on the sixth epoch in a row without a better
+# validation rollout (`schedule: plateau`), so from epoch 8 at the earliest.
+base: baseline.yaml
+overrides:
+  experiment.name: p1_hybrid
+  model.rung: full_physics
+  data.subset_size: 288
+  training.optimiser.epochs: 12
+  infra.device: cpu

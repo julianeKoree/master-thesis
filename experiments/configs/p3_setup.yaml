@@ -1,0 +1,11 @@
+# Package 3, the setup both models share. The main comparison uses the baseline setup (3 layers,
+# pool S over the sensors, 8 sensors in the one fixed layout, stage 1) for both models, both
+# with the learning rate falling from 1e-3 to 1e-4 over a run, on 576 windows for 6 epochs: the
+# rate falls by 0.631 from epoch to epoch. No run of its own.
+base: baseline.yaml
+overrides:
+  experiment.name: p3_setup
+  data.subset_size: 576
+  training.optimiser.epochs: 6
+  training.optimiser.schedule: exponential
+  infra.device: cpu

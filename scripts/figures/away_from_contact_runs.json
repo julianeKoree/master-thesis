@@ -1,0 +1,42 @@
+{
+ "what": "the runs that scripts/figures/away_from_contact.py reads (in the runs directory): the six stage-1 runs of package 3b, the events they are looked at over, and what each is called in a figure",
+ "folder": "experiments",
+ "runs": {
+  "the black box, repetition 0": "p3b_black_box_r0",
+  "the black box, repetition 1": "p3b_black_box_r1",
+  "the black box, repetition 2": "p3b_black_box_r2",
+  "the hybrid, repetition 0": "p3b_hybrid_r0",
+  "the hybrid, repetition 1": "p3b_hybrid_r1",
+  "the hybrid, repetition 2": "p3b_hybrid_r2"
+ },
+ "hybrids": ["the hybrid, repetition 0", "the hybrid, repetition 1", "the hybrid, repetition 2"],
+ "cores": {"the core alone": "the hybrid, repetition 0"},
+ "events": {"Loma Prieta": "validation", "San Fernando": "final"},
+ "processes": 6,
+ "looks": {
+  "the black box, repetition 0": {"colour": "AQUA", "line": "-"},
+  "the black box, repetition 1": {"colour": "AQUA", "line": "--"},
+  "the black box, repetition 2": {"colour": "AQUA", "line": ":"},
+  "the hybrid, repetition 0": {"colour": "ORANGE", "line": "-"},
+  "the hybrid, repetition 1": {"colour": "ORANGE", "line": "--"},
+  "the hybrid, repetition 2": {"colour": "ORANGE", "line": ":"},
+  "the core alone": {"colour": "MUTED", "line": "-"}
+ },
+ "written_as": {"phases": "phases", "swaps": {"Loma Prieta": "swaps_loma_prieta", "San Fernando": "swaps_san_fernando"}, "force_of_event": "force_of_event"},
+ "titles": {
+  "phases": "The error by phase of an event: before the first contact, after it without contact, and during contact",
+  "swaps": {
+   "Loma Prieta": "The stored force in the place of the network's, by phase: Loma Prieta as recorded",
+   "San Fernando": "The stored force in the place of the network's, by phase: San Fernando as recorded"
+  }
+ },
+ "shown": {
+  "run": "the hybrid, repetition 0",
+  "events": "San Fernando",
+  "bridge": "2span",
+  "variant": null,
+  "record": "sanfernando",
+  "stretch_s": [0.0, 12.0],
+  "title": "The network's force where no bearing is in contact: the hybrid, repetition 0, San Fernando on the design bridge"
+ }
+}

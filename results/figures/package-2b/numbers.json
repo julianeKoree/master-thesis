@@ -1,0 +1,7223 @@
+{
+ "rows": {
+  "p2b_unseen_structure_hybrid_r0": {
+   "run": "p2b_unseen_structure_hybrid_r0",
+   "experiment": "p2b_unseen_structure_hybrid",
+   "model": "full_physics",
+   "stage": 1,
+   "repetition": 0,
+   "commit": "fae1cdc",
+   "normaliser": "22126b643ecb",
+   "changes_from_the_baseline": "data.subset_size=288; data.normaliser_fit=training_set; experiment.train.bridges=[\"2span\", \"3span\"]; experiment.val.bridges=[\"2span\", \"3span\"]; experiment.test.bridges=[\"1span\"]; experiment.test.versions=[\"design\", 0, 1, 2, 3, 4]; experiment.test.records=[\"elcentro\", \"kerncounty\", \"landers\", \"hectormine\", \"lomaprieta\"]; experiment.test.modes=[\"both\"]; model.rung=full_physics; training.optimiser.schedule=exponential; training.optimiser.epochs=8; infra.device=cpu",
+   "weights": 94275,
+   "state_noise_mm": 4.06577249776562,
+   "units_in_use": 288,
+   "train_bridges": "2span+3span",
+   "train_versions": "design+0+1+2+3+4",
+   "train_records": "elcentro+kerncounty+landers+hectormine",
+   "val_bridges": "2span+3span",
+   "val_versions": "design+0+1+2+3+4",
+   "val_records": "lomaprieta",
+   "test_bridges": "1span",
+   "test_versions": "design+0+1+2+3+4",
+   "test_records": "elcentro+kerncounty+landers+hectormine+lomaprieta",
+   "selected_on": "unmeasured",
+   "best_epoch": 8,
+   "epochs": 8,
+   "stopped": "epochs",
+   "val_units": 12,
+   "val_steps": 26653,
+   "val_ran_away": 0,
+   "val_rmse_mm_all": 1.574881312040918,
+   "val_nmse_all": 0.008110238057097282,
+   "val_frozen_rmse_mm_all": 17.48763292030737,
+   "val_one_step_rmse_mm_all": 0.00010823055727291548,
+   "val_persistence_rmse_mm_all": 0.3345981567828675,
+   "val_rmse_mm_all_in_contact": 4.132533591834218,
+   "val_rmse_mm_all_elsewhere": 1.074261871721888,
+   "val_rmse_mm_measured": 1.541770987738793,
+   "val_nmse_measured": 0.006808726081851911,
+   "val_frozen_rmse_mm_measured": 18.68473478381221,
+   "val_one_step_rmse_mm_measured": 1.5686097847487842e-05,
+   "val_persistence_rmse_mm_measured": 0.3464487910208942,
+   "val_rmse_mm_measured_in_contact": 3.9222038745109042,
+   "val_rmse_mm_measured_elsewhere": 1.1096278853739536,
+   "val_rmse_mm_unmeasured": 1.5835938174242896,
+   "val_nmse_unmeasured": 0.008521998512105812,
+   "val_frozen_rmse_mm_unmeasured": 17.15430274923726,
+   "val_one_step_rmse_mm_unmeasured": 0.00012153984322347056,
+   "val_persistence_rmse_mm_unmeasured": 0.3313664180056068,
+   "val_rmse_mm_unmeasured_in_contact": 4.184943611977909,
+   "val_rmse_mm_unmeasured_elsewhere": 1.0646014475234253,
+   "val_rmse_mm_support": 1.3782104146213758,
+   "val_nmse_support": 0.011450805419901193,
+   "val_frozen_rmse_mm_support": 12.879455709585038,
+   "val_one_step_rmse_mm_support": 0.00017212046836760013,
+   "val_persistence_rmse_mm_support": 0.27584065778563444,
+   "val_rmse_mm_support_in_contact": 3.9205857239348787,
+   "val_rmse_mm_support_elsewhere": 0.81584989987536,
+   "val_alpha_error": 4.1271824253878243e-05,
+   "val_beta_error": 1.3360559149096693e-05,
+   "val_core_alpha_error": null,
+   "val_core_beta_error": null,
+   "val_force_rmse_kn": 196.68562433807898,
+   "val_force_true_rms_kn": 753.1848214586935,
+   "val_force_rmse_kn_in_contact": 667.2832758911259,
+   "val_force_rmse_kn_elsewhere": 42.87979857562252,
+   "val_force_nmse_one_step": 1.1196649837390937e-05,
+   "val_rmse_mm_all_steps_0_to_10": 7.774095045556626e-11,
+   "val_rmse_mm_all_steps_10_to_30": 0.004832551245901977,
+   "val_rmse_mm_all_steps_30_to_100": 0.02832594576634752,
+   "val_rmse_mm_all_steps_100_to_300": 0.053662877378572296,
+   "val_rmse_mm_all_steps_300_to_1000": 0.07803178285235242,
+   "val_rmse_mm_all_steps_1000_to_3000": 0.9187553524451233,
+   "val_rmse_mm_all_steps_3000_to_10000": 2.9848731549733047,
+   "val_rmse_mm_all_steps_10000_to_30000": 0.3507803387186982,
+   "val_rmse_mm_measured_steps_0_to_10": 8.190358896989221e-11,
+   "val_rmse_mm_measured_steps_10_to_30": 0.0025703578584872436,
+   "val_rmse_mm_measured_steps_30_to_100": 0.027015976862667383,
+   "val_rmse_mm_measured_steps_100_to_300": 0.054138544188372516,
+   "val_rmse_mm_measured_steps_300_to_1000": 0.08047992133185006,
+   "val_rmse_mm_measured_steps_1000_to_3000": 0.8864300220164197,
+   "val_rmse_mm_measured_steps_3000_to_10000": 2.917617939337701,
+   "val_rmse_mm_measured_steps_10000_to_30000": 0.36295602398676474,
+   "val_rmse_mm_unmeasured_steps_0_to_10": 7.659271533349419e-11,
+   "val_rmse_mm_unmeasured_steps_10_to_30": 0.005274406894039415,
+   "val_rmse_mm_unmeasured_steps_30_to_100": 0.02866516218248955,
+   "val_rmse_mm_unmeasured_steps_100_to_300": 0.053535319117420405,
+   "val_rmse_mm_unmeasured_steps_300_to_1000": 0.0773658635389424,
+   "val_rmse_mm_unmeasured_steps_1000_to_3000": 0.9271851242535681,
+   "val_rmse_mm_unmeasured_steps_3000_to_10000": 3.0025534634656643,
+   "val_rmse_mm_unmeasured_steps_10000_to_30000": 0.3474614389355424,
+   "val_rmse_mm_support_steps_0_to_10": 7.503277028596958e-11,
+   "val_rmse_mm_support_steps_10_to_30": 0.007190555545517896,
+   "val_rmse_mm_support_steps_30_to_100": 0.02906570807130923,
+   "val_rmse_mm_support_steps_100_to_300": 0.04539652721730657,
+   "val_rmse_mm_support_steps_300_to_1000": 0.0615922873837546,
+   "val_rmse_mm_support_steps_1000_to_3000": 0.8323460012609926,
+   "val_rmse_mm_support_steps_3000_to_10000": 2.6156271948788308,
+   "val_rmse_mm_support_steps_10000_to_30000": 0.28461248811680906,
+   "test_units": 30,
+   "test_steps": 53320,
+   "test_ran_away": 0,
+   "test_rmse_mm_all": 22.357450790066153,
+   "test_nmse_all": 0.49594442065859673,
+   "test_frozen_rmse_mm_all": 31.747225658227414,
+   "test_one_step_rmse_mm_all": 0.025066755986724913,
+   "test_persistence_rmse_mm_all": 0.570354799444523,
+   "test_rmse_mm_all_in_contact": 44.69677926820517,
+   "test_rmse_mm_all_elsewhere": 21.119823430149825,
+   "test_rmse_mm_measured": 23.318508628096886,
+   "test_nmse_measured": 0.4530835534507761,
+   "test_frozen_rmse_mm_measured": 34.642691141296076,
+   "test_one_step_rmse_mm_measured": 0.0026585306519178275,
+   "test_persistence_rmse_mm_measured": 0.6037961301119606,
+   "test_rmse_mm_measured_in_contact": 47.08668913681705,
+   "test_rmse_mm_measured_elsewhere": 21.991850345354713,
+   "test_rmse_mm_unmeasured": 21.693104433389962,
+   "test_nmse_unmeasured": 0.5349244318002162,
+   "test_frozen_rmse_mm_unmeasured": 29.660296615450974,
+   "test_one_step_rmse_mm_unmeasured": 0.032288159377887905,
+   "test_persistence_rmse_mm_unmeasured": 0.5469257880098698,
+   "test_rmse_mm_unmeasured_in_contact": 43.029826078426076,
+   "test_rmse_mm_unmeasured_elsewhere": 20.517892560547992,
+   "test_rmse_mm_support": 18.17779851655843,
+   "test_nmse_support": 0.7962534096204325,
+   "test_frozen_rmse_mm_support": 20.371154041203283,
+   "test_one_step_rmse_mm_support": 0.045653888192733194,
+   "test_persistence_rmse_mm_support": 0.4387250368850333,
+   "test_rmse_mm_support_in_contact": 34.34269979659211,
+   "test_rmse_mm_support_elsewhere": 17.318640546996985,
+   "test_alpha_error": 0.006852552527561784,
+   "test_beta_error": 0.000953157811575996,
+   "test_core_alpha_error": null,
+   "test_core_beta_error": null,
+   "test_force_rmse_kn": 222.9038959659502,
+   "test_force_true_rms_kn": 175.80679017058026,
+   "test_force_rmse_kn_in_contact": 958.4624941960218,
+   "test_force_rmse_kn_elsewhere": 135.8779149201968,
+   "test_force_nmse_one_step": null,
+   "test_rmse_mm_all_steps_0_to_10": 2.2300115980660063e-10,
+   "test_rmse_mm_all_steps_10_to_30": 0.13042102457973168,
+   "test_rmse_mm_all_steps_30_to_100": 0.5368605597350364,
+   "test_rmse_mm_all_steps_100_to_300": 1.2063629643957317,
+   "test_rmse_mm_all_steps_300_to_1000": 2.8424593821545705,
+   "test_rmse_mm_all_steps_1000_to_3000": 18.72413811853871,
+   "test_rmse_mm_all_steps_3000_to_10000": 32.28178527968491,
+   "test_rmse_mm_all_steps_10000_to_30000": 23.060820965137466,
+   "test_rmse_mm_all_steps_30000_to_100000": 5.384525786010091,
+   "test_rmse_mm_measured_steps_0_to_10": 2.3430578661058293e-10,
+   "test_rmse_mm_measured_steps_10_to_30": 0.04433303440624099,
+   "test_rmse_mm_measured_steps_30_to_100": 0.5105695999984204,
+   "test_rmse_mm_measured_steps_100_to_300": 1.2485395574634657,
+   "test_rmse_mm_measured_steps_300_to_1000": 2.868520344406571,
+   "test_rmse_mm_measured_steps_1000_to_3000": 19.228847952699798,
+   "test_rmse_mm_measured_steps_3000_to_10000": 33.45123436210748,
+   "test_rmse_mm_measured_steps_10000_to_30000": 24.173438166085592,
+   "test_rmse_mm_measured_steps_30000_to_100000": 5.7655855802881595,
+   "test_rmse_mm_unmeasured_steps_0_to_10": 2.151349832833928e-10,
+   "test_rmse_mm_unmeasured_steps_10_to_30": 0.16443578522005176,
+   "test_rmse_mm_unmeasured_steps_30_to_100": 0.5536947625151091,
+   "test_rmse_mm_unmeasured_steps_100_to_300": 1.1774061825649,
+   "test_rmse_mm_unmeasured_steps_300_to_1000": 2.824951844040528,
+   "test_rmse_mm_unmeasured_steps_1000_to_3000": 18.379966940797956,
+   "test_rmse_mm_unmeasured_steps_3000_to_10000": 31.47802484020203,
+   "test_rmse_mm_unmeasured_steps_10000_to_30000": 22.288241237563597,
+   "test_rmse_mm_unmeasured_steps_30000_to_100000": 5.114738036100006,
+   "test_rmse_mm_support_steps_0_to_10": 2.0168155756694963e-10,
+   "test_rmse_mm_support_steps_10_to_30": 0.2296069854507535,
+   "test_rmse_mm_support_steps_30_to_100": 0.5857385266178988,
+   "test_rmse_mm_support_steps_100_to_300": 1.022395601611396,
+   "test_rmse_mm_support_steps_300_to_1000": 2.6225504461956737,
+   "test_rmse_mm_support_steps_1000_to_3000": 16.176505576878004,
+   "test_rmse_mm_support_steps_3000_to_10000": 26.934972310762095,
+   "test_rmse_mm_support_steps_10000_to_30000": 18.353520244947507,
+   "test_rmse_mm_support_steps_30000_to_100000": 3.8570179641627953,
+   "held_back_units": null,
+   "held_back_steps": null,
+   "held_back_ran_away": null,
+   "held_back_rmse_mm_all": null,
+   "held_back_nmse_all": null,
+   "held_back_frozen_rmse_mm_all": null,
+   "held_back_one_step_rmse_mm_all": null,
+   "held_back_persistence_rmse_mm_all": null,
+   "held_back_rmse_mm_all_in_contact": null,
+   "held_back_rmse_mm_all_elsewhere": null,
+   "held_back_rmse_mm_measured": null,
+   "held_back_nmse_measured": null,
+   "held_back_frozen_rmse_mm_measured": null,
+   "held_back_one_step_rmse_mm_measured": null,
+   "held_back_persistence_rmse_mm_measured": null,
+   "held_back_rmse_mm_measured_in_contact": null,
+   "held_back_rmse_mm_measured_elsewhere": null,
+   "held_back_rmse_mm_unmeasured": null,
+   "held_back_nmse_unmeasured": null,
+   "held_back_frozen_rmse_mm_unmeasured": null,
+   "held_back_one_step_rmse_mm_unmeasured": null,
+   "held_back_persistence_rmse_mm_unmeasured": null,
+   "held_back_rmse_mm_unmeasured_in_contact": null,
+   "held_back_rmse_mm_unmeasured_elsewhere": null,
+   "held_back_rmse_mm_support": null,
+   "held_back_nmse_support": null,
+   "held_back_frozen_rmse_mm_support": null,
+   "held_back_one_step_rmse_mm_support": null,
+   "held_back_persistence_rmse_mm_support": null,
+   "held_back_rmse_mm_support_in_contact": null,
+   "held_back_rmse_mm_support_elsewhere": null,
+   "held_back_alpha_error": null,
+   "held_back_beta_error": null,
+   "held_back_core_alpha_error": null,
+   "held_back_core_beta_error": null,
+   "held_back_force_rmse_kn": null,
+   "held_back_force_true_rms_kn": null,
+   "held_back_force_rmse_kn_in_contact": null,
+   "held_back_force_rmse_kn_elsewhere": null,
+   "held_back_force_nmse_one_step": null,
+   "final_records": null,
+   "final_units": null,
+   "final_steps": null,
+   "final_ran_away": null,
+   "final_rmse_mm_all": null,
+   "final_nmse_all": null,
+   "final_frozen_rmse_mm_all": null,
+   "final_one_step_rmse_mm_all": null,
+   "final_persistence_rmse_mm_all": null,
+   "final_rmse_mm_all_in_contact": null,
+   "final_rmse_mm_all_elsewhere": null,
+   "final_rmse_mm_measured": null,
+   "final_nmse_measured": null,
+   "final_frozen_rmse_mm_measured": null,
+   "final_one_step_rmse_mm_measured": null,
+   "final_persistence_rmse_mm_measured": null,
+   "final_rmse_mm_measured_in_contact": null,
+   "final_rmse_mm_measured_elsewhere": null,
+   "final_rmse_mm_unmeasured": null,
+   "final_nmse_unmeasured": null,
+   "final_frozen_rmse_mm_unmeasured": null,
+   "final_one_step_rmse_mm_unmeasured": null,
+   "final_persistence_rmse_mm_unmeasured": null,
+   "final_rmse_mm_unmeasured_in_contact": null,
+   "final_rmse_mm_unmeasured_elsewhere": null,
+   "final_rmse_mm_support": null,
+   "final_nmse_support": null,
+   "final_frozen_rmse_mm_support": null,
+   "final_one_step_rmse_mm_support": null,
+   "final_persistence_rmse_mm_support": null,
+   "final_rmse_mm_support_in_contact": null,
+   "final_rmse_mm_support_elsewhere": null,
+   "final_alpha_error": null,
+   "final_beta_error": null,
+   "final_core_alpha_error": null,
+   "final_core_beta_error": null,
+   "final_force_rmse_kn": null,
+   "final_force_true_rms_kn": null,
+   "final_force_rmse_kn_in_contact": null,
+   "final_force_rmse_kn_elsewhere": null,
+   "final_force_nmse_one_step": null,
+   "leaning_rmse_mm_unmeasured_as_it_is": 1.5835938174242896,
+   "leaning_rmse_mm_unmeasured_without_the_sensors": 19.949652306182475,
+   "leaning_rmse_mm_unmeasured_without_its_own_displacements": 1.6869555741313442,
+   "leaning_rmse_mm_unmeasured_without_the_closing_of_its_bearings": 13.213516194226877,
+   "leaning_rmse_mm_unmeasured_without_its_last_bearing_force": 1.577984209784503,
+   "leaning_rmse_mm_unmeasured_without_its_own_state": 13.20366428015821,
+   "wall_s": 9364.760844945908,
+   "mean_s_per_epoch": 999.110003888607,
+   "samples_per_s": 3551.321035471156,
+   "device": "cpu",
+   "threads": 1,
+   "peak_memory_mb": 10090.15625,
+   "val_nmse_unmeasured_worst_over_best_after_epoch_3": 7.3486945697441115,
+   "val_nmse_unmeasured_largest_jump_after_epoch_3": 5.231121957433613,
+   "val_nmse_all_epoch_01": 0.12512740770337324,
+   "val_nmse_all_epoch_02": 0.12252057263006189,
+   "val_nmse_all_epoch_03": 0.09631093123753144,
+   "val_nmse_all_epoch_04": 0.01146068334761587,
+   "val_nmse_all_epoch_05": 0.06043543666922893,
+   "val_nmse_all_epoch_06": 0.011413549703122701,
+   "val_nmse_all_epoch_07": 0.04058918256406204,
+   "val_nmse_all_epoch_08": 0.008110238057097282,
+   "val_nmse_measured_epoch_01": 0.11890010280378255,
+   "val_nmse_measured_epoch_02": 0.11922820030910107,
+   "val_nmse_measured_epoch_03": 0.08374690222640194,
+   "val_nmse_measured_epoch_04": 0.0093452368002223,
+   "val_nmse_measured_epoch_05": 0.05351277773006236,
+   "val_nmse_measured_epoch_06": 0.009649236302209957,
+   "val_nmse_measured_epoch_07": 0.03865036432576042,
+   "val_nmse_measured_epoch_08": 0.006808726081851911,
+   "val_nmse_unmeasured_epoch_01": 0.1270975454721394,
+   "val_nmse_unmeasured_epoch_02": 0.12356218327269983,
+   "val_nmse_unmeasured_epoch_03": 0.10028582382458404,
+   "val_nmse_unmeasured_epoch_04": 0.012129948978258094,
+   "val_nmse_unmeasured_epoch_05": 0.06262556418927938,
+   "val_nmse_unmeasured_epoch_06": 0.011971727040369647,
+   "val_nmse_unmeasured_epoch_07": 0.04120256814572863,
+   "val_nmse_unmeasured_epoch_08": 0.008521998512105812,
+   "val_nmse_support_epoch_01": 0.13993931106930246,
+   "val_nmse_support_epoch_02": 0.11706275065565855,
+   "val_nmse_support_epoch_03": 0.11863138738833547,
+   "val_nmse_support_epoch_04": 0.01712080298051769,
+   "val_nmse_support_epoch_05": 0.07087680623968677,
+   "val_nmse_support_epoch_06": 0.015605671968599221,
+   "val_nmse_support_epoch_07": 0.04317603709016326,
+   "val_nmse_support_epoch_08": 0.011450805419901193,
+   "lr_epoch_01": 0.001,
+   "lr_epoch_02": 0.0007196856730011521,
+   "lr_epoch_03": 0.0005179474679231212,
+   "lr_epoch_04": 0.00037275937203149406,
+   "lr_epoch_05": 0.0002682695795279726,
+   "lr_epoch_06": 0.00019306977288832504,
+   "lr_epoch_07": 0.0001389495494373138,
+   "lr_epoch_08": 0.0001,
+   "s_epoch_01": 1195.4185872077942,
+   "s_epoch_02": 1115.7938778400421,
+   "s_epoch_03": 1099.405035018921,
+   "s_epoch_04": 945.015527009964,
+   "s_epoch_05": 938.4194478988647,
+   "s_epoch_06": 938.828742980957,
+   "s_epoch_07": 922.6884350776672,
+   "s_epoch_08": 837.310378074646,
+   "training_s_epoch_01": 985.3064801692963,
+   "training_s_epoch_02": 918.7401230335236,
+   "training_s_epoch_03": 894.2837119102478,
+   "training_s_epoch_04": 757.8019270896912,
+   "training_s_epoch_05": 751.3702459335327,
+   "training_s_epoch_06": 751.916601896286,
+   "training_s_epoch_07": 750.0012707710266,
+   "training_s_epoch_08": 672.4673001766205
+  },
+  "p2b_unseen_structure_black_box_r0": {
+   "run": "p2b_unseen_structure_black_box_r0",
+   "experiment": "p2b_unseen_structure_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "repetition": 0,
+   "commit": "fae1cdc",
+   "normaliser": "22126b643ecb",
+   "changes_from_the_baseline": "data.subset_size=288; data.normaliser_fit=training_set; experiment.train.bridges=[\"2span\", \"3span\"]; experiment.val.bridges=[\"2span\", \"3span\"]; experiment.test.bridges=[\"1span\"]; experiment.test.versions=[\"design\", 0, 1, 2, 3, 4]; experiment.test.records=[\"elcentro\", \"kerncounty\", \"landers\", \"hectormine\", \"lomaprieta\"]; experiment.test.modes=[\"both\"]; training.optimiser.schedule=exponential; training.optimiser.epochs=8; infra.device=cpu",
+   "weights": 89668,
+   "state_noise_mm": 4.06577249776562,
+   "units_in_use": 288,
+   "train_bridges": "2span+3span",
+   "train_versions": "design+0+1+2+3+4",
+   "train_records": "elcentro+kerncounty+landers+hectormine",
+   "val_bridges": "2span+3span",
+   "val_versions": "design+0+1+2+3+4",
+   "val_records": "lomaprieta",
+   "test_bridges": "1span",
+   "test_versions": "design+0+1+2+3+4",
+   "test_records": "elcentro+kerncounty+landers+hectormine+lomaprieta",
+   "selected_on": "unmeasured",
+   "best_epoch": 8,
+   "epochs": 8,
+   "stopped": "epochs",
+   "val_units": 12,
+   "val_steps": 26653,
+   "val_ran_away": 0,
+   "val_rmse_mm_all": 2.4984989944601863,
+   "val_nmse_all": 0.02041250485017187,
+   "val_frozen_rmse_mm_all": 17.48763292030737,
+   "val_one_step_rmse_mm_all": 0.4703920397826959,
+   "val_persistence_rmse_mm_all": 0.3345981567828675,
+   "val_rmse_mm_all_in_contact": 7.1525678463198075,
+   "val_rmse_mm_all_elsewhere": 1.470287073175447,
+   "val_rmse_mm_measured": 2.335808767835951,
+   "val_nmse_measured": 0.015627902501363988,
+   "val_frozen_rmse_mm_measured": 18.68473478381221,
+   "val_one_step_rmse_mm_measured": 0.4334708905121889,
+   "val_persistence_rmse_mm_measured": 0.3464487910208942,
+   "val_rmse_mm_measured_in_contact": 6.754192400833523,
+   "val_rmse_mm_measured_elsewhere": 1.3848975013068814,
+   "val_rmse_mm_unmeasured": 2.540123840569661,
+   "val_nmse_unmeasured": 0.021926213580979813,
+   "val_frozen_rmse_mm_unmeasured": 17.15430274923726,
+   "val_one_step_rmse_mm_unmeasured": 0.47975804311769915,
+   "val_persistence_rmse_mm_unmeasured": 0.3313664180056068,
+   "val_rmse_mm_unmeasured_in_contact": 7.251533903226261,
+   "val_rmse_mm_unmeasured_elsewhere": 1.4923026425509045,
+   "val_rmse_mm_support": 2.293802476523005,
+   "val_nmse_support": 0.03171881943946065,
+   "val_frozen_rmse_mm_support": 12.879455709585038,
+   "val_one_step_rmse_mm_support": 0.447516503714434,
+   "val_persistence_rmse_mm_support": 0.27584065778563444,
+   "val_rmse_mm_support_in_contact": 6.7619794429909925,
+   "val_rmse_mm_support_elsewhere": 1.2472176495876142,
+   "val_alpha_error": 2.0211842562882037e-05,
+   "val_beta_error": 2.2926888505026e-05,
+   "val_core_alpha_error": null,
+   "val_core_beta_error": null,
+   "val_force_rmse_kn": null,
+   "val_force_true_rms_kn": null,
+   "val_force_rmse_kn_in_contact": null,
+   "val_force_rmse_kn_elsewhere": null,
+   "val_force_nmse_one_step": null,
+   "val_rmse_mm_all_steps_0_to_10": 7.774095045556626e-11,
+   "val_rmse_mm_all_steps_10_to_30": 0.1661072379927184,
+   "val_rmse_mm_all_steps_30_to_100": 0.2391466799221195,
+   "val_rmse_mm_all_steps_100_to_300": 0.3223002216936449,
+   "val_rmse_mm_all_steps_300_to_1000": 0.48472683752420276,
+   "val_rmse_mm_all_steps_1000_to_3000": 3.8407696907209137,
+   "val_rmse_mm_all_steps_3000_to_10000": 4.392590328385009,
+   "val_rmse_mm_all_steps_10000_to_30000": 0.31292041109177404,
+   "val_rmse_mm_measured_steps_0_to_10": 8.190358896989221e-11,
+   "val_rmse_mm_measured_steps_10_to_30": 0.15094292063978174,
+   "val_rmse_mm_measured_steps_30_to_100": 0.21135271209186532,
+   "val_rmse_mm_measured_steps_100_to_300": 0.2837776658744103,
+   "val_rmse_mm_measured_steps_300_to_1000": 0.44263603782549454,
+   "val_rmse_mm_measured_steps_1000_to_3000": 3.604427428082397,
+   "val_rmse_mm_measured_steps_3000_to_10000": 4.104938531321436,
+   "val_rmse_mm_measured_steps_10000_to_30000": 0.28259841846584005,
+   "val_rmse_mm_unmeasured_steps_0_to_10": 7.659271533349419e-11,
+   "val_rmse_mm_unmeasured_steps_10_to_30": 0.1699226519317446,
+   "val_rmse_mm_unmeasured_steps_30_to_100": 0.24602868128239755,
+   "val_rmse_mm_unmeasured_steps_100_to_300": 0.3318184413777276,
+   "val_rmse_mm_unmeasured_steps_300_to_1000": 0.49534737880808927,
+   "val_rmse_mm_unmeasured_steps_1000_to_3000": 3.9013769892932015,
+   "val_rmse_mm_unmeasured_steps_3000_to_10000": 4.466169609286383,
+   "val_rmse_mm_unmeasured_steps_10000_to_30000": 0.32052218076148553,
+   "val_rmse_mm_support_steps_0_to_10": 7.503277028596958e-11,
+   "val_rmse_mm_support_steps_10_to_30": 0.15574732009377396,
+   "val_rmse_mm_support_steps_30_to_100": 0.18031049017028836,
+   "val_rmse_mm_support_steps_100_to_300": 0.2693811801191224,
+   "val_rmse_mm_support_steps_300_to_1000": 0.3790951026800641,
+   "val_rmse_mm_support_steps_1000_to_3000": 3.5834955561480877,
+   "val_rmse_mm_support_steps_3000_to_10000": 4.024270316600102,
+   "val_rmse_mm_support_steps_10000_to_30000": 0.2542776896497517,
+   "test_units": 30,
+   "test_steps": 53320,
+   "test_ran_away": 0,
+   "test_rmse_mm_all": 15.474493966098088,
+   "test_nmse_all": 0.2375862778913132,
+   "test_frozen_rmse_mm_all": 31.747225658227414,
+   "test_one_step_rmse_mm_all": 5.811259838769344,
+   "test_persistence_rmse_mm_all": 0.570354799444523,
+   "test_rmse_mm_all_in_contact": 35.606989317570765,
+   "test_rmse_mm_all_elsewhere": 14.230890734468787,
+   "test_rmse_mm_measured": 16.618377959029214,
+   "test_nmse_measured": 0.23011981708959994,
+   "test_frozen_rmse_mm_measured": 34.642691141296076,
+   "test_one_step_rmse_mm_measured": 6.052583526900815,
+   "test_persistence_rmse_mm_measured": 0.6037961301119606,
+   "test_rmse_mm_measured_in_contact": 38.42695142295175,
+   "test_rmse_mm_measured_elsewhere": 15.26591019065609,
+   "test_rmse_mm_unmeasured": 14.662410506185932,
+   "test_nmse_unmeasured": 0.24437668471691631,
+   "test_frozen_rmse_mm_unmeasured": 29.660296615450974,
+   "test_one_step_rmse_mm_unmeasured": 5.644648494171131,
+   "test_persistence_rmse_mm_unmeasured": 0.5469257880098698,
+   "test_rmse_mm_unmeasured_in_contact": 33.59576982292169,
+   "test_rmse_mm_unmeasured_elsewhere": 13.496854295027324,
+   "test_rmse_mm_support": 11.741374840041464,
+   "test_nmse_support": 0.33220536377907567,
+   "test_frozen_rmse_mm_support": 20.371154041203283,
+   "test_one_step_rmse_mm_support": 4.998176510947438,
+   "test_persistence_rmse_mm_support": 0.4387250368850333,
+   "test_rmse_mm_support_in_contact": 27.621184291567364,
+   "test_rmse_mm_support_elsewhere": 10.742735138134965,
+   "test_alpha_error": 0.00016537550327484497,
+   "test_beta_error": 0.000842818635283038,
+   "test_core_alpha_error": null,
+   "test_core_beta_error": null,
+   "test_force_rmse_kn": null,
+   "test_force_true_rms_kn": null,
+   "test_force_rmse_kn_in_contact": null,
+   "test_force_rmse_kn_elsewhere": null,
+   "test_force_nmse_one_step": null,
+   "test_rmse_mm_all_steps_0_to_10": 2.2300115980660063e-10,
+   "test_rmse_mm_all_steps_10_to_30": 3.632991157066149,
+   "test_rmse_mm_all_steps_30_to_100": 3.8795811450575157,
+   "test_rmse_mm_all_steps_100_to_300": 4.2106315544551105,
+   "test_rmse_mm_all_steps_300_to_1000": 6.938495872406365,
+   "test_rmse_mm_all_steps_1000_to_3000": 17.079156363014352,
+   "test_rmse_mm_all_steps_3000_to_10000": 20.29926053289448,
+   "test_rmse_mm_all_steps_10000_to_30000": 16.261041661813717,
+   "test_rmse_mm_all_steps_30000_to_100000": 5.669052191359739,
+   "test_rmse_mm_measured_steps_0_to_10": 2.3430578661058293e-10,
+   "test_rmse_mm_measured_steps_10_to_30": 3.6565856363111213,
+   "test_rmse_mm_measured_steps_30_to_100": 3.886178243041118,
+   "test_rmse_mm_measured_steps_100_to_300": 4.2955195880129775,
+   "test_rmse_mm_measured_steps_300_to_1000": 7.4315413312091385,
+   "test_rmse_mm_measured_steps_1000_to_3000": 18.53337286520736,
+   "test_rmse_mm_measured_steps_3000_to_10000": 21.75619773410032,
+   "test_rmse_mm_measured_steps_10000_to_30000": 17.478569809691383,
+   "test_rmse_mm_measured_steps_30000_to_100000": 5.974740996153154,
+   "test_rmse_mm_unmeasured_steps_0_to_10": 2.151349832833928e-10,
+   "test_rmse_mm_unmeasured_steps_10_to_30": 3.6171760027794506,
+   "test_rmse_mm_unmeasured_steps_30_to_100": 3.8751768403543694,
+   "test_rmse_mm_unmeasured_steps_100_to_300": 4.153075702611217,
+   "test_rmse_mm_unmeasured_steps_300_to_1000": 6.589335114209463,
+   "test_rmse_mm_unmeasured_steps_1000_to_3000": 16.036584121313147,
+   "test_rmse_mm_unmeasured_steps_3000_to_10000": 19.2668593809949,
+   "test_rmse_mm_unmeasured_steps_10000_to_30000": 15.395958067532929,
+   "test_rmse_mm_unmeasured_steps_30000_to_100000": 5.45575243205362,
+   "test_rmse_mm_support_steps_0_to_10": 2.0168155756694963e-10,
+   "test_rmse_mm_support_steps_10_to_30": 1.351353005771157,
+   "test_rmse_mm_support_steps_30_to_100": 1.626621107337411,
+   "test_rmse_mm_support_steps_100_to_300": 2.116561589126777,
+   "test_rmse_mm_support_steps_300_to_1000": 4.989149675658135,
+   "test_rmse_mm_support_steps_1000_to_3000": 12.67603876998858,
+   "test_rmse_mm_support_steps_3000_to_10000": 15.711398968268533,
+   "test_rmse_mm_support_steps_10000_to_30000": 12.291648181110371,
+   "test_rmse_mm_support_steps_30000_to_100000": 3.8713803110882807,
+   "held_back_units": null,
+   "held_back_steps": null,
+   "held_back_ran_away": null,
+   "held_back_rmse_mm_all": null,
+   "held_back_nmse_all": null,
+   "held_back_frozen_rmse_mm_all": null,
+   "held_back_one_step_rmse_mm_all": null,
+   "held_back_persistence_rmse_mm_all": null,
+   "held_back_rmse_mm_all_in_contact": null,
+   "held_back_rmse_mm_all_elsewhere": null,
+   "held_back_rmse_mm_measured": null,
+   "held_back_nmse_measured": null,
+   "held_back_frozen_rmse_mm_measured": null,
+   "held_back_one_step_rmse_mm_measured": null,
+   "held_back_persistence_rmse_mm_measured": null,
+   "held_back_rmse_mm_measured_in_contact": null,
+   "held_back_rmse_mm_measured_elsewhere": null,
+   "held_back_rmse_mm_unmeasured": null,
+   "held_back_nmse_unmeasured": null,
+   "held_back_frozen_rmse_mm_unmeasured": null,
+   "held_back_one_step_rmse_mm_unmeasured": null,
+   "held_back_persistence_rmse_mm_unmeasured": null,
+   "held_back_rmse_mm_unmeasured_in_contact": null,
+   "held_back_rmse_mm_unmeasured_elsewhere": null,
+   "held_back_rmse_mm_support": null,
+   "held_back_nmse_support": null,
+   "held_back_frozen_rmse_mm_support": null,
+   "held_back_one_step_rmse_mm_support": null,
+   "held_back_persistence_rmse_mm_support": null,
+   "held_back_rmse_mm_support_in_contact": null,
+   "held_back_rmse_mm_support_elsewhere": null,
+   "held_back_alpha_error": null,
+   "held_back_beta_error": null,
+   "held_back_core_alpha_error": null,
+   "held_back_core_beta_error": null,
+   "held_back_force_rmse_kn": null,
+   "held_back_force_true_rms_kn": null,
+   "held_back_force_rmse_kn_in_contact": null,
+   "held_back_force_rmse_kn_elsewhere": null,
+   "held_back_force_nmse_one_step": null,
+   "final_records": null,
+   "final_units": null,
+   "final_steps": null,
+   "final_ran_away": null,
+   "final_rmse_mm_all": null,
+   "final_nmse_all": null,
+   "final_frozen_rmse_mm_all": null,
+   "final_one_step_rmse_mm_all": null,
+   "final_persistence_rmse_mm_all": null,
+   "final_rmse_mm_all_in_contact": null,
+   "final_rmse_mm_all_elsewhere": null,
+   "final_rmse_mm_measured": null,
+   "final_nmse_measured": null,
+   "final_frozen_rmse_mm_measured": null,
+   "final_one_step_rmse_mm_measured": null,
+   "final_persistence_rmse_mm_measured": null,
+   "final_rmse_mm_measured_in_contact": null,
+   "final_rmse_mm_measured_elsewhere": null,
+   "final_rmse_mm_unmeasured": null,
+   "final_nmse_unmeasured": null,
+   "final_frozen_rmse_mm_unmeasured": null,
+   "final_one_step_rmse_mm_unmeasured": null,
+   "final_persistence_rmse_mm_unmeasured": null,
+   "final_rmse_mm_unmeasured_in_contact": null,
+   "final_rmse_mm_unmeasured_elsewhere": null,
+   "final_rmse_mm_support": null,
+   "final_nmse_support": null,
+   "final_frozen_rmse_mm_support": null,
+   "final_one_step_rmse_mm_support": null,
+   "final_persistence_rmse_mm_support": null,
+   "final_rmse_mm_support_in_contact": null,
+   "final_rmse_mm_support_elsewhere": null,
+   "final_alpha_error": null,
+   "final_beta_error": null,
+   "final_core_alpha_error": null,
+   "final_core_beta_error": null,
+   "final_force_rmse_kn": null,
+   "final_force_true_rms_kn": null,
+   "final_force_rmse_kn_in_contact": null,
+   "final_force_rmse_kn_elsewhere": null,
+   "final_force_nmse_one_step": null,
+   "leaning_rmse_mm_unmeasured_as_it_is": 2.540123840569661,
+   "leaning_rmse_mm_unmeasured_without_the_sensors": 17.16601663660584,
+   "leaning_rmse_mm_unmeasured_without_its_own_displacements": 4064.200256655678,
+   "leaning_rmse_mm_unmeasured_without_the_closing_of_its_bearings": 5.370047491157521,
+   "leaning_rmse_mm_unmeasured_without_its_own_state": 3852.4684504004554,
+   "wall_s": 7021.1001970767975,
+   "mean_s_per_epoch": 814.7388967573643,
+   "samples_per_s": 3901.5783887532025,
+   "device": "cpu",
+   "threads": 1,
+   "peak_memory_mb": 6364.59375,
+   "val_nmse_unmeasured_worst_over_best_after_epoch_3": 281165.22640640254,
+   "val_nmse_unmeasured_largest_jump_after_epoch_3": 281165.22640640254,
+   "val_nmse_all_epoch_01": 16233.27504071969,
+   "val_nmse_all_epoch_02": 1148.2014108852552,
+   "val_nmse_all_epoch_03": 49.653943922004906,
+   "val_nmse_all_epoch_04": 0.03857364889504773,
+   "val_nmse_all_epoch_05": 0.029110111643975718,
+   "val_nmse_all_epoch_06": 15.307973615456808,
+   "val_nmse_all_epoch_07": 4687.397393749757,
+   "val_nmse_all_epoch_08": 0.02041250485017187,
+   "val_nmse_measured_epoch_01": 2833.054915397975,
+   "val_nmse_measured_epoch_02": 45.298318071782134,
+   "val_nmse_measured_epoch_03": 2.6110379205741627,
+   "val_nmse_measured_epoch_04": 0.031163786135483186,
+   "val_nmse_measured_epoch_05": 0.021238260950547136,
+   "val_nmse_measured_epoch_06": 11.0989414444198,
+   "val_nmse_measured_epoch_07": 17.272464010281794,
+   "val_nmse_measured_epoch_08": 0.015627902501363988,
+   "val_nmse_unmeasured_epoch_01": 20472.714124618007,
+   "val_nmse_unmeasured_epoch_02": 1497.127804160718,
+   "val_nmse_unmeasured_epoch_03": 64.53694826502739,
+   "val_nmse_unmeasured_epoch_04": 0.04091791350379545,
+   "val_nmse_unmeasured_epoch_05": 0.031600535769865365,
+   "val_nmse_unmeasured_epoch_06": 16.63958871762673,
+   "val_nmse_unmeasured_epoch_07": 6164.888805731327,
+   "val_nmse_unmeasured_epoch_08": 0.021926213580979813,
+   "val_nmse_support_epoch_01": 51224.07869531438,
+   "val_nmse_support_epoch_02": 5208.2961305998615,
+   "val_nmse_support_epoch_03": 219.53669496182494,
+   "val_nmse_support_epoch_04": 0.056314868413509404,
+   "val_nmse_support_epoch_05": 0.04846704911324423,
+   "val_nmse_support_epoch_06": 26.42387750426407,
+   "val_nmse_support_epoch_07": 21819.763389412103,
+   "val_nmse_support_epoch_08": 0.03171881943946065,
+   "lr_epoch_01": 0.001,
+   "lr_epoch_02": 0.0007196856730011521,
+   "lr_epoch_03": 0.0005179474679231212,
+   "lr_epoch_04": 0.00037275937203149406,
+   "lr_epoch_05": 0.0002682695795279726,
+   "lr_epoch_06": 0.00019306977288832504,
+   "lr_epoch_07": 0.0001389495494373138,
+   "lr_epoch_08": 0.0001,
+   "s_epoch_01": 958.9533529281616,
+   "s_epoch_02": 909.5185658931732,
+   "s_epoch_03": 874.1246030330658,
+   "s_epoch_04": 823.6186408996582,
+   "s_epoch_05": 738.4032101631165,
+   "s_epoch_06": 739.3125472068787,
+   "s_epoch_07": 737.1863350868225,
+   "s_epoch_08": 736.7939188480377,
+   "training_s_epoch_01": 876.5784919261932,
+   "training_s_epoch_02": 828.9214191436768,
+   "training_s_epoch_03": 794.5521650314331,
+   "training_s_epoch_04": 747.9672389030457,
+   "training_s_epoch_05": 663.8861093521118,
+   "training_s_epoch_06": 664.2615633010864,
+   "training_s_epoch_07": 661.9893300533295,
+   "training_s_epoch_08": 661.8312530517578
+  }
+ },
+ "tested": {
+  "the black box": {
+   "units": 30,
+   "steps": 53320,
+   "rollout": {
+    "model": {
+     "all": {
+      "rmse_mm": 15.474493966098088,
+      "nmse": 0.2375862778913132,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 16.618377959029214,
+      "nmse": 0.23011981708959994,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 14.662410506185932,
+      "nmse": 0.24437668471691631,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 11.741374840041464,
+      "nmse": 0.33220536377907567,
+      "values": 13327488
+     }
+    },
+    "frozen": {
+     "all": {
+      "rmse_mm": 31.747225658227414,
+      "nmse": 0.999999999320163,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 34.642691141296076,
+      "nmse": 0.9999999993144465,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 29.660296615450974,
+      "nmse": 0.9999999993253619,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 20.371154041203283,
+      "nmse": 0.9999999997480747,
+      "values": 13327488
+     }
+    }
+   },
+   "one_step": {
+    "model": {
+     "all": {
+      "rmse_mm": 5.811259838769344,
+      "nmse": 0.033506497361043296,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 6.052583526900815,
+      "nmse": 0.03052518740993122,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 5.644648494171131,
+      "nmse": 0.03621786329182329,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 4.998176510947438,
+      "nmse": 0.06019936534088162,
+      "values": 13327488
+     }
+    },
+    "persistence": {
+     "all": {
+      "rmse_mm": 0.570354799444523,
+      "nmse": 0.0003227592091369438,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 0.6037961301119606,
+      "nmse": 0.00030377876092626584,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 0.5469257880098698,
+      "nmse": 0.00034002106431914997,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 0.4387250368850333,
+      "nmse": 0.0004638243798614425,
+      "values": 13327488
+     }
+    }
+   },
+   "by_horizon": {
+    "edges": [0, 10, 30, 100, 300, 1000, 3000, 10000, 30000, 100000],
+    "model": {
+     "all": [
+      {
+       "rmse_mm": 2.2300115980660063e-10,
+       "nmse": 1.505769011536636e-16,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 3.632991157066149,
+       "nmse": 430.9775250491149,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 3.8795811450575157,
+       "nmse": 6.350325908381285,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 4.2106315544551105,
+       "nmse": 1.35568558254477,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 6.938495872406365,
+       "nmse": 0.2597714955438806,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 17.079156363014352,
+       "nmse": 0.214586515066815,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 20.29926053289448,
+       "nmse": 0.24591490337490485,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 16.261041661813717,
+       "nmse": 0.233850021688546,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 5.669052191359739,
+       "nmse": 0.28268228435496207,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 2.3430578661058293e-10,
+       "nmse": 1.545055804671394e-16,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 3.6565856363111213,
+       "nmse": 369.96893624211265,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 3.886178243041118,
+       "nmse": 5.139475581971622,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 4.2955195880129775,
+       "nmse": 1.1667819207762076,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 7.4315413312091385,
+       "nmse": 0.24258848842066513,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 18.53337286520736,
+       "nmse": 0.20895804609617058,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 21.75619773410032,
+       "nmse": 0.24150776948293262,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 17.478569809691383,
+       "nmse": 0.2255587253613951,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 5.974740996153154,
+       "nmse": 0.25473678225900964,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 2.151349832833928e-10,
+       "nmse": 1.476088759890412e-16,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 3.6171760027794506,
+       "nmse": 485.52268245553734,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 3.8751768403543694,
+       "nmse": 7.541582326715276,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 4.153075702611217,
+       "nmse": 1.5326537671836766,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 6.589335114209463,
+       "nmse": 0.2763713934014248,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 16.036584121313147,
+       "nmse": 0.21985967188444222,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 19.2668593809949,
+       "nmse": 0.2497897329136054,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 15.395958067532929,
+       "nmse": 0.24147687585588185,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 5.45575243205362,
+       "nmse": 0.30986071494228656,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 2.0168155756694963e-10,
+       "nmse": 1.5140527972933945e-16,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 1.351353005771157,
+       "nmse": 106.37697358124231,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 1.626621107337411,
+       "nmse": 3.7273478221376104,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 2.116561589126777,
+       "nmse": 0.8958855338533102,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 4.989149675658135,
+       "nmse": 0.4118457938074023,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 12.67603876998858,
+       "nmse": 0.31830176046831393,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 15.711398968268533,
+       "nmse": 0.3173064031793989,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 12.291648181110371,
+       "nmse": 0.3398619396647504,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 3.8713803110882807,
+       "nmse": 0.42534181161395257,
+       "values": 2768400
+      }
+     ]
+    },
+    "frozen": {
+     "all": [
+      {
+       "rmse_mm": 0.01817320372222007,
+       "nmse": 1.0000163525865664,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.1749997807395069,
+       "nmse": 1.0000021883801493,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 1.5395254665673592,
+       "nmse": 1.0000002054327437,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 3.6163274569728796,
+       "nmse": 0.99999998503786,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 13.6134934778942,
+       "nmse": 1.0000000031445178,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 36.869326214367796,
+       "nmse": 0.9999999988616471,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 40.93434001981067,
+       "nmse": 0.9999999991196852,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 33.62634427817539,
+       "nmse": 0.9999999994274595,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 10.66255192745366,
+       "nmse": 1.0000000001876272,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.018850183123459593,
+       "nmse": 1.000021387380187,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.1901050615805025,
+       "nmse": 1.0000025865972129,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 1.7142073675031622,
+       "nmse": 1.0000002064020526,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 3.9766819224135257,
+       "nmse": 0.999999985264516,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 15.088421370499088,
+       "nmse": 1.000000003160829,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 40.54384320216266,
+       "nmse": 0.9999999988111482,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 44.270807508379846,
+       "nmse": 0.9999999991152613,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 36.8023945904623,
+       "nmse": 0.9999999994218671,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 11.837861489990443,
+       "nmse": 1.0000000002069311,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.017707511212953726,
+       "nmse": 1.0000125489179608,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.16415921886725726,
+       "nmse": 1.0000018323513875,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 1.411108253990811,
+       "nmse": 1.0000002044791203,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 3.354654634791217,
+       "nmse": 0.9999999848255243,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 12.534154730919207,
+       "nmse": 1.0000000031287606,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 34.20102159441165,
+       "nmse": 0.9999999989089579,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 38.54993371978444,
+       "nmse": 0.9999999991235743,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 31.3306168275683,
+       "nmse": 0.9999999994326038,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 9.801022713911566,
+       "nmse": 1.0000000001688527,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.016390627198963996,
+       "nmse": 0.9999995198818654,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.13102223436211957,
+       "nmse": 1.0000000212128648,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.8425320814071975,
+       "nmse": 1.0000000177470685,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 2.2361691360035,
+       "nmse": 1.0000000025957585,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 7.774262771069719,
+       "nmse": 1.000000000560066,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 22.46798050818218,
+       "nmse": 0.9999999996848236,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 27.89172912881293,
+       "nmse": 0.9999999996889577,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 21.084283893758343,
+       "nmse": 0.9999999997780332,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 5.936039726805951,
+       "nmse": 1.0000000000810951,
+       "values": 2768400
+      }
+     ]
+    },
+    "persistence": {
+     "all": [
+      {
+       "rmse_mm": 0.004561884914759677,
+       "nmse": 0.06301337795107934,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.013869886556200904,
+       "nmse": 0.006281621424570676,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 0.035735083274301485,
+       "nmse": 0.0005387855399851049,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 0.06542033399684183,
+       "nmse": 0.0003272578026651538,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 0.21022820816392482,
+       "nmse": 0.00023847497039007195,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 0.5858600953834526,
+       "nmse": 0.00025249770408759727,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 0.7888505098243802,
+       "nmse": 0.00037137600093084387,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 0.5919449159254719,
+       "nmse": 0.0003098869440594411,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 0.15932281119070762,
+       "nmse": 0.0002232716609439478,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.004766773269093749,
+       "nmse": 0.06394802435005782,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.015217488757934149,
+       "nmse": 0.0064076641720296895,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 0.039777306086901734,
+       "nmse": 0.000538448423160901,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 0.07155707629619579,
+       "nmse": 0.00032379002024263083,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 0.22918389271688722,
+       "nmse": 0.00023071752105272152,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 0.6302821694294215,
+       "nmse": 0.00024166859354450912,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 0.8263965520243313,
+       "nmse": 0.0003484513129743072,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 0.6290459317891293,
+       "nmse": 0.0002921544870531267,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 0.17464544374998384,
+       "nmse": 0.00021765468099821004,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.004420019422267512,
+       "nmse": 0.06230727449726048,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.012893471697125233,
+       "nmse": 0.006168932020758392,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.03276437457587214,
+       "nmse": 0.0005391172016048791,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.06098707558483879,
+       "nmse": 0.0003305064806118442,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.19657821528791125,
+       "nmse": 0.00024596916891491023,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.5542710018911402,
+       "nmse": 0.00026264319807307553,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.7627937929863516,
+       "nmse": 0.0003915317893041639,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.5658610986361592,
+       "nmse": 0.00032619836971345444,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 0.14823037113818455,
+       "nmse": 0.00022873446132740328,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.00400823849575682,
+       "nmse": 0.059802006526831264,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.009820449748363026,
+       "nmse": 0.00561788392817634,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.018633946745973313,
+       "nmse": 0.00048914409424337,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.041042994010683474,
+       "nmse": 0.00033687499157310127,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.1372815355380829,
+       "nmse": 0.00031182133406296587,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.41297760601303524,
+       "nmse": 0.00033785078142940816,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.6381195768491393,
+       "nmse": 0.0005234235506256029,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.44602923469212247,
+       "nmse": 0.0004475163839437609,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 0.09876254901180767,
+       "nmse": 0.00027681586890776624,
+       "values": 2768400
+      }
+     ]
+    },
+    "one_step": {
+     "all": [
+      {
+       "rmse_mm": 2.057338064282459e-20,
+       "nmse": 1.2816086629874386e-36,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 3.332747255469376,
+       "nmse": 362.6859235444771,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 3.3373836860676525,
+       "nmse": 4.699358874549607,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 3.4898034915736216,
+       "nmse": 0.931250334191867,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 4.626363165929585,
+       "nmse": 0.11548890648934186,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 6.888506876154398,
+       "nmse": 0.03490758386649934,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 6.602781906980973,
+       "nmse": 0.026018264197705785,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 6.026555543654624,
+       "nmse": 0.03212025738389636,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 4.105838936844468,
+       "nmse": 0.14827963199077293,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 2.330599344030964e-20,
+       "nmse": 1.5286687265905677e-36,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 3.3481656674295213,
+       "nmse": 310.1898912387004,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 3.3572230313445175,
+       "nmse": 3.835603997775588,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 3.5530010607768165,
+       "nmse": 0.7982684368714538,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 4.805822945691442,
+       "nmse": 0.10144903648949348,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 7.203174059032996,
+       "nmse": 0.03156443288418026,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 6.883761406376108,
+       "nmse": 0.024177797202652708,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 6.284852973248308,
+       "nmse": 0.02916339562725645,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 4.228165835852396,
+       "nmse": 0.12757263244778638,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 1.852908789708077e-20,
+       "nmse": 1.0949605740400779e-36,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 3.3224285631189394,
+       "nmse": 409.6203700105225,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 3.324091674215801,
+       "nmse": 5.549136521201715,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 3.447028139002971,
+       "nmse": 1.0558300524371573,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 4.502751467887211,
+       "nmse": 0.12905233029865845,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 6.6704872851659145,
+       "nmse": 0.03803968950423455,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 6.408621857985541,
+       "nmse": 0.027636435111556452,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 5.848022594948231,
+       "nmse": 0.03484016420196744,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 4.022221368249216,
+       "nmse": 0.1684182484958001,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 1.463989012776088e-20,
+       "nmse": 7.97782088107887e-37,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 1.200572178361171,
+       "nmse": 83.96273106387726,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 1.2870792778147548,
+       "nmse": 2.333660690198684,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 1.786499231576733,
+       "nmse": 0.6382581523295461,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 3.5966133525878967,
+       "nmse": 0.21402725096799394,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 6.00551293441966,
+       "nmse": 0.07144504865584261,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 6.015272182400329,
+       "nmse": 0.04651142963193441,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 5.222903570028011,
+       "nmse": 0.06136296054134778,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 2.845630176457762,
+       "nmse": 0.22980703412896664,
+       "values": 2768400
+      }
+     ]
+    }
+   },
+   "by_contact": {
+    "during": {
+     "model": {
+      "all": {
+       "rmse_mm": 35.606989317570765,
+       "nmse": 0.26949019506652133,
+       "values": 1540480
+      },
+      "measured": {
+       "rmse_mm": 38.42695142295175,
+       "nmse": 0.265458852548557,
+       "values": 616192
+      },
+      "unmeasured": {
+       "rmse_mm": 33.59576982292169,
+       "nmse": 0.27310760468432416,
+       "values": 924288
+      },
+      "support": {
+       "rmse_mm": 27.621184291567364,
+       "nmse": 0.35239982057852814,
+       "values": 462144
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 68.59046869698957,
+       "nmse": 1.0000000028995464,
+       "values": 1540480
+      },
+      "measured": {
+       "rmse_mm": 74.58256681501094,
+       "nmse": 1.00000000413544,
+       "values": 616192
+      },
+      "unmeasured": {
+       "rmse_mm": 64.2861919723886,
+       "nmse": 1.0000000017905524,
+       "values": 924288
+      },
+      "support": {
+       "rmse_mm": 46.52907903682706,
+       "nmse": 1.0000000012682897,
+       "values": 462144
+      }
+     }
+    },
+    "elsewhere": {
+     "model": {
+      "all": {
+       "rmse_mm": 14.230890734468787,
+       "nmse": 0.23142496169611143,
+       "values": 42884480
+      },
+      "measured": {
+       "rmse_mm": 15.26591019065609,
+       "nmse": 0.22335228609705104,
+       "values": 17153792
+      },
+      "unmeasured": {
+       "rmse_mm": 13.496854295027324,
+       "nmse": 0.23878575358666299,
+       "values": 25730688
+      },
+      "support": {
+       "rmse_mm": 10.742735138134965,
+       "nmse": 0.32774527294067246,
+       "values": 12865344
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 29.581962594012147,
+       "nmse": 0.9999999986289089,
+       "values": 42884480
+      },
+      "measured": {
+       "rmse_mm": 32.30185786006602,
+       "nmse": 0.9999999983912115,
+       "values": 17153792
+      },
+      "unmeasured": {
+       "rmse_mm": 27.6202975614182,
+       "nmse": 0.9999999988456454,
+       "values": 25730688
+      },
+      "support": {
+       "rmse_mm": 18.7649170914103,
+       "nmse": 0.9999999994123238,
+       "values": 12865344
+      }
+     }
+    }
+   },
+   "one_step_rms_mm": 4.109736334461205,
+   "damping": {
+    "alpha_error": 0.00016537550327484497,
+    "beta_error": 0.000842818635283038
+   },
+   "ran_away": [
+    {
+     "run": "1span/both/design/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    }
+   ]
+  },
+  "the hybrid": {
+   "units": 30,
+   "steps": 53320,
+   "rollout": {
+    "model": {
+     "all": {
+      "rmse_mm": 22.357450790066153,
+      "nmse": 0.49594442065859673,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 23.318508628096886,
+      "nmse": 0.4530835534507761,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 21.693104433389962,
+      "nmse": 0.5349244318002162,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 18.17779851655843,
+      "nmse": 0.7962534096204325,
+      "values": 13327488
+     }
+    },
+    "frozen": {
+     "all": {
+      "rmse_mm": 31.747225658227414,
+      "nmse": 0.999999999320163,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 34.642691141296076,
+      "nmse": 0.9999999993144465,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 29.660296615450974,
+      "nmse": 0.9999999993253619,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 20.371154041203283,
+      "nmse": 0.9999999997480747,
+      "values": 13327488
+     }
+    }
+   },
+   "one_step": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.025066755986724913,
+      "nmse": 6.234257100305567e-07,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 0.0026585306519178275,
+      "nmse": 5.889251481321121e-09,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 0.032288159377887905,
+      "nmse": 1.1850470584248642e-06,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 0.045653888192733194,
+      "nmse": 5.022550082918042e-06,
+      "values": 13327488
+     }
+    },
+    "persistence": {
+     "all": {
+      "rmse_mm": 0.570354799444523,
+      "nmse": 0.0003227592091369438,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 0.6037961301119606,
+      "nmse": 0.00030377876092626584,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 0.5469257880098698,
+      "nmse": 0.00034002106431914997,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 0.4387250368850333,
+      "nmse": 0.0004638243798614425,
+      "values": 13327488
+     }
+    }
+   },
+   "by_horizon": {
+    "edges": [0, 10, 30, 100, 300, 1000, 3000, 10000, 30000, 100000],
+    "model": {
+     "all": [
+      {
+       "rmse_mm": 2.2300115980660063e-10,
+       "nmse": 1.505769011536636e-16,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.13042102457973168,
+       "nmse": 0.5554195428412664,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 0.5368605597350364,
+       "nmse": 0.12160441260428699,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 1.2063629643957317,
+       "nmse": 0.11128086364913142,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 2.8424593821545705,
+       "nmse": 0.04359627275917407,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 18.72413811853871,
+       "nmse": 0.2579130216952556,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 32.28178527968491,
+       "nmse": 0.6219271314397049,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 23.060820965137466,
+       "nmse": 0.470316502687683,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 5.384525786010091,
+       "nmse": 0.2550190384022235,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 2.3430578661058293e-10,
+       "nmse": 1.545055804671394e-16,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.04433303440624099,
+       "nmse": 0.054383690893315274,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 0.5105695999984204,
+       "nmse": 0.08871218589072304,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 1.2485395574634657,
+       "nmse": 0.09857411730804838,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 2.868520344406571,
+       "nmse": 0.03614333825042293,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 19.228847952699798,
+       "nmse": 0.22493482692425082,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 33.45123436210748,
+       "nmse": 0.570938603341029,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 24.173438166085592,
+       "nmse": 0.4314442576058935,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 5.7655855802881595,
+       "nmse": 0.23721401130731376,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 2.151349832833928e-10,
+       "nmse": 1.476088759890412e-16,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.16443578522005176,
+       "nmse": 1.003374166037291,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.5536947625151091,
+       "nmse": 0.15396437925847545,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 1.1774061825649,
+       "nmse": 0.12318476117867505,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 2.824951844040528,
+       "nmse": 0.05079629023557269,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 18.379966940797956,
+       "nmse": 0.2888093797451522,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 31.47802484020203,
+       "nmse": 0.6667571410682969,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 22.288241237563597,
+       "nmse": 0.5060736307286761,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 5.114738036100006,
+       "nmse": 0.2723353382254613,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 2.0168155756694963e-10,
+       "nmse": 1.5140527972933945e-16,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.2296069854507535,
+       "nmse": 3.0710027119562393,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.5857385266178988,
+       "nmse": 0.48331992039835475,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 1.022395601611396,
+       "nmse": 0.2090396396736434,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 2.6225504461956737,
+       "nmse": 0.11379659579634116,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 16.176505576878004,
+       "nmse": 0.5183717751572038,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 26.934972310762095,
+       "nmse": 0.9325716072312054,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 18.353520244947507,
+       "nmse": 0.7577414415372079,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 3.8570179641627953,
+       "nmse": 0.42219173359397844,
+       "values": 2768400
+      }
+     ]
+    },
+    "frozen": {
+     "all": [
+      {
+       "rmse_mm": 0.01817320372222007,
+       "nmse": 1.0000163525865664,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.1749997807395069,
+       "nmse": 1.0000021883801493,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 1.5395254665673592,
+       "nmse": 1.0000002054327437,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 3.6163274569728796,
+       "nmse": 0.99999998503786,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 13.6134934778942,
+       "nmse": 1.0000000031445178,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 36.869326214367796,
+       "nmse": 0.9999999988616471,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 40.93434001981067,
+       "nmse": 0.9999999991196852,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 33.62634427817539,
+       "nmse": 0.9999999994274595,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 10.66255192745366,
+       "nmse": 1.0000000001876272,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.018850183123459593,
+       "nmse": 1.000021387380187,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.1901050615805025,
+       "nmse": 1.0000025865972129,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 1.7142073675031622,
+       "nmse": 1.0000002064020526,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 3.9766819224135257,
+       "nmse": 0.999999985264516,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 15.088421370499088,
+       "nmse": 1.000000003160829,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 40.54384320216266,
+       "nmse": 0.9999999988111482,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 44.270807508379846,
+       "nmse": 0.9999999991152613,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 36.8023945904623,
+       "nmse": 0.9999999994218671,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 11.837861489990443,
+       "nmse": 1.0000000002069311,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.017707511212953726,
+       "nmse": 1.0000125489179608,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.16415921886725726,
+       "nmse": 1.0000018323513875,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 1.411108253990811,
+       "nmse": 1.0000002044791203,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 3.354654634791217,
+       "nmse": 0.9999999848255243,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 12.534154730919207,
+       "nmse": 1.0000000031287606,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 34.20102159441165,
+       "nmse": 0.9999999989089579,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 38.54993371978444,
+       "nmse": 0.9999999991235743,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 31.3306168275683,
+       "nmse": 0.9999999994326038,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 9.801022713911566,
+       "nmse": 1.0000000001688527,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.016390627198963996,
+       "nmse": 0.9999995198818654,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.13102223436211957,
+       "nmse": 1.0000000212128648,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.8425320814071975,
+       "nmse": 1.0000000177470685,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 2.2361691360035,
+       "nmse": 1.0000000025957585,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 7.774262771069719,
+       "nmse": 1.000000000560066,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 22.46798050818218,
+       "nmse": 0.9999999996848236,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 27.89172912881293,
+       "nmse": 0.9999999996889577,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 21.084283893758343,
+       "nmse": 0.9999999997780332,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 5.936039726805951,
+       "nmse": 1.0000000000810951,
+       "values": 2768400
+      }
+     ]
+    },
+    "persistence": {
+     "all": [
+      {
+       "rmse_mm": 0.004561884914759677,
+       "nmse": 0.06301337795107934,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.013869886556200904,
+       "nmse": 0.006281621424570676,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 0.035735083274301485,
+       "nmse": 0.0005387855399851049,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 0.06542033399684183,
+       "nmse": 0.0003272578026651538,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 0.21022820816392482,
+       "nmse": 0.00023847497039007195,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 0.5858600953834526,
+       "nmse": 0.00025249770408759727,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 0.7888505098243802,
+       "nmse": 0.00037137600093084387,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 0.5919449159254719,
+       "nmse": 0.0003098869440594411,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 0.15932281119070762,
+       "nmse": 0.0002232716609439478,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.004766773269093749,
+       "nmse": 0.06394802435005782,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.015217488757934149,
+       "nmse": 0.0064076641720296895,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 0.039777306086901734,
+       "nmse": 0.000538448423160901,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 0.07155707629619579,
+       "nmse": 0.00032379002024263083,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 0.22918389271688722,
+       "nmse": 0.00023071752105272152,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 0.6302821694294215,
+       "nmse": 0.00024166859354450912,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 0.8263965520243313,
+       "nmse": 0.0003484513129743072,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 0.6290459317891293,
+       "nmse": 0.0002921544870531267,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 0.17464544374998384,
+       "nmse": 0.00021765468099821004,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.004420019422267512,
+       "nmse": 0.06230727449726048,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.012893471697125233,
+       "nmse": 0.006168932020758392,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.03276437457587214,
+       "nmse": 0.0005391172016048791,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.06098707558483879,
+       "nmse": 0.0003305064806118442,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.19657821528791125,
+       "nmse": 0.00024596916891491023,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.5542710018911402,
+       "nmse": 0.00026264319807307553,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.7627937929863516,
+       "nmse": 0.0003915317893041639,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.5658610986361592,
+       "nmse": 0.00032619836971345444,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 0.14823037113818455,
+       "nmse": 0.00022873446132740328,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.00400823849575682,
+       "nmse": 0.059802006526831264,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.009820449748363026,
+       "nmse": 0.00561788392817634,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.018633946745973313,
+       "nmse": 0.00048914409424337,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.041042994010683474,
+       "nmse": 0.00033687499157310127,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.1372815355380829,
+       "nmse": 0.00031182133406296587,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.41297760601303524,
+       "nmse": 0.00033785078142940816,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.6381195768491393,
+       "nmse": 0.0005234235506256029,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.44602923469212247,
+       "nmse": 0.0004475163839437609,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 0.09876254901180767,
+       "nmse": 0.00027681586890776624,
+       "values": 2768400
+      }
+     ]
+    },
+    "one_step": {
+     "all": [
+      {
+       "rmse_mm": 2.057338064282459e-20,
+       "nmse": 1.2816086629874386e-36,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.004516828842017788,
+       "nmse": 0.0006661824835410807,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 0.00451237188522219,
+       "nmse": 8.590849361733743e-06,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 0.004590057352486576,
+       "nmse": 1.6110192138350326e-06,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 0.009186004187063886,
+       "nmse": 4.553172500450649e-07,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 0.02626568004274555,
+       "nmse": 5.075126792149619e-07,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 0.035285619489091744,
+       "nmse": 7.430531972222527e-07,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 0.025634587717014327,
+       "nmse": 5.811568533033795e-07,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 0.007198040051629021,
+       "nmse": 4.557285108109432e-07,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 2.330599344030964e-20,
+       "nmse": 1.5286687265905677e-36,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.00024235244856937537,
+       "nmse": 1.6252066353499914e-06,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 0.00024991917995421844,
+       "nmse": 2.1255559898885906e-08,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 0.0003001490432917418,
+       "nmse": 5.696816233711977e-09,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 0.0009195705535830654,
+       "nmse": 3.714347268379047e-09,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 0.002790262443975827,
+       "nmse": 4.736311740173271e-09,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 0.0037585214153302046,
+       "nmse": 7.207740967069798e-09,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 0.0027190782001012743,
+       "nmse": 5.4587253122042455e-09,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 0.0006901676998538141,
+       "nmse": 3.399090692238614e-09,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 1.852908789708077e-20,
+       "nmse": 1.0949605740400779e-36,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.0058278424973502154,
+       "nmse": 0.0012603345854537552,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.005821872005913,
+       "nmse": 1.702177050557226e-05,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.005920668700949314,
+       "nmse": 3.1149127212660305e-06,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.011835288260364176,
+       "nmse": 8.915949053185079e-07,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.03383222631124989,
+       "nmse": 9.785499441833078e-07,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.04545005224487596,
+       "nmse": 1.3900214490854023e-06,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.03301955816678946,
+       "nmse": 1.1107200836294877e-06,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 0.009275527658241956,
+       "nmse": 8.956420147834335e-07,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 1.463989012776088e-20,
+       "nmse": 7.97782088107887e-37,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.00823801607606282,
+       "nmse": 0.003953259077438476,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.008229591462297946,
+       "nmse": 9.540775284361146e-05,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.008369368824464577,
+       "nmse": 1.4007999483066667e-05,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.016733761996568074,
+       "nmse": 4.633068744599454e-06,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.04783798714044449,
+       "nmse": 4.533334009763105e-06,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.06426393118393899,
+       "nmse": 5.308645192259561e-06,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.046688231954788044,
+       "nmse": 4.903397995387923e-06,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 0.01311388684530765,
+       "nmse": 4.880555619695261e-06,
+       "values": 2768400
+      }
+     ]
+    }
+   },
+   "by_contact": {
+    "during": {
+     "model": {
+      "all": {
+       "rmse_mm": 44.69677926820517,
+       "nmse": 0.4246439299981176,
+       "values": 1540480
+      },
+      "measured": {
+       "rmse_mm": 47.08668913681705,
+       "nmse": 0.3985856499383914,
+       "values": 616192
+      },
+      "unmeasured": {
+       "rmse_mm": 43.029826078426076,
+       "nmse": 0.4480265804405945,
+       "values": 924288
+      },
+      "support": {
+       "rmse_mm": 34.34269979659211,
+       "nmse": 0.54477849379307,
+       "values": 462144
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 68.59046869698957,
+       "nmse": 1.0000000028995464,
+       "values": 1540480
+      },
+      "measured": {
+       "rmse_mm": 74.58256681501094,
+       "nmse": 1.00000000413544,
+       "values": 616192
+      },
+      "unmeasured": {
+       "rmse_mm": 64.2861919723886,
+       "nmse": 1.0000000017905524,
+       "values": 924288
+      },
+      "support": {
+       "rmse_mm": 46.52907903682706,
+       "nmse": 1.0000000012682897,
+       "values": 462144
+      }
+     }
+    },
+    "elsewhere": {
+     "model": {
+      "all": {
+       "rmse_mm": 21.119823430149825,
+       "nmse": 0.5097140422827908,
+       "values": 42884480
+      },
+      "measured": {
+       "rmse_mm": 21.991850345354713,
+       "nmse": 0.46352006498141274,
+       "values": 17153792
+      },
+      "unmeasured": {
+       "rmse_mm": 20.517892560547992,
+       "nmse": 0.5518344333897852,
+       "values": 25730688
+      },
+      "support": {
+       "rmse_mm": 17.318640546996985,
+       "nmse": 0.8517934510936085,
+       "values": 12865344
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 29.581962594012147,
+       "nmse": 0.9999999986289089,
+       "values": 42884480
+      },
+      "measured": {
+       "rmse_mm": 32.30185786006602,
+       "nmse": 0.9999999983912115,
+       "values": 17153792
+      },
+      "unmeasured": {
+       "rmse_mm": 27.6202975614182,
+       "nmse": 0.9999999988456454,
+       "values": 25730688
+      },
+      "support": {
+       "rmse_mm": 18.7649170914103,
+       "nmse": 0.9999999994123238,
+       "values": 12865344
+      }
+     }
+    }
+   },
+   "one_step_rms_mm": 0.017727267533012687,
+   "damping": {
+    "alpha_error": 0.006852552527561784,
+    "beta_error": 0.000953157811575996
+   },
+   "ran_away": [
+    {
+     "run": "1span/both/design/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    }
+   ],
+   "force": {
+    "scalar": "difference",
+    "rollout": {
+     "rmse_kn": 222.9038959659502,
+     "true_rms_kn": 175.80679017058026,
+     "values": 4441296
+    },
+    "during_contact": {
+     "rmse_kn": 958.4624941960218,
+     "true_rms_kn": 939.7380267631822,
+     "values": 154048
+    },
+    "elsewhere": {
+     "rmse_kn": 135.8779149201968,
+     "true_rms_kn": 16.94317632210202,
+     "values": 4287248
+    }
+   }
+  }
+ },
+ "validated": {
+  "the black box": {
+   "units": 12,
+   "steps": 26653,
+   "rollout": {
+    "model": {
+     "all": {
+      "rmse_mm": 2.4984989944601863,
+      "nmse": 0.02041250485017187,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 2.335808767835951,
+      "nmse": 0.015627902501363988,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 2.540123840569661,
+      "nmse": 0.021926213580979813,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 2.293802476523005,
+      "nmse": 0.03171881943946065,
+      "values": 9595440
+     }
+    },
+    "frozen": {
+     "all": {
+      "rmse_mm": 17.48763292030737,
+      "nmse": 0.9999999999091549,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 18.68473478381221,
+      "nmse": 0.9999999999486825,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 17.15430274923726,
+      "nmse": 0.9999999998966493,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 12.879455709585038,
+      "nmse": 1.0000000001229579,
+      "values": 9595440
+     }
+    }
+   },
+   "one_step": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.4703920397826959,
+      "nmse": 0.0007235322113585894,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 0.4334708905121889,
+      "nmse": 0.0005382028590469941,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 0.47975804311769915,
+      "nmse": 0.000782165016807707,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 0.447516503714434,
+      "nmse": 0.0012073219381086285,
+      "values": 9595440
+     }
+    },
+    "persistence": {
+     "all": {
+      "rmse_mm": 0.3345981567828675,
+      "nmse": 0.0003660876105602496,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 0.3464487910208942,
+      "nmse": 0.00034379869574854187,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 0.3313664180056068,
+      "nmse": 0.0003731391735724031,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 0.27584065778563444,
+      "nmse": 0.00045869239498713015,
+      "values": 9595440
+     }
+    }
+   },
+   "by_horizon": {
+    "edges": [0, 10, 30, 100, 300, 1000, 3000, 10000, 30000],
+    "model": {
+     "all": [
+      {
+       "rmse_mm": 7.774095045556626e-11,
+       "nmse": 1.4756125829641432e-16,
+       "values": 9120
+      },
+      {
+       "rmse_mm": 0.1661072379927184,
+       "nmse": 2.9583802377517068,
+       "values": 18240
+      },
+      {
+       "rmse_mm": 0.2391466799221195,
+       "nmse": 0.043821926695711715,
+       "values": 63840
+      },
+      {
+       "rmse_mm": 0.3223002216936449,
+       "nmse": 0.020532713815510948,
+       "values": 182400
+      },
+      {
+       "rmse_mm": 0.48472683752420276,
+       "nmse": 0.007682786191894594,
+       "values": 638400
+      },
+      {
+       "rmse_mm": 3.8407696907209137,
+       "nmse": 0.015839311336191764,
+       "values": 1824000
+      },
+      {
+       "rmse_mm": 4.392590328385009,
+       "nmse": 0.024578496529662874,
+       "values": 6384000
+      },
+      {
+       "rmse_mm": 0.31292041109177404,
+       "nmse": 0.002115407791669016,
+       "values": 15188448
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 8.190358896989221e-11,
+       "nmse": 1.5037419249725977e-16,
+       "values": 1920
+      },
+      {
+       "rmse_mm": 0.15094292063978174,
+       "nmse": 2.1111593037124528,
+       "values": 3840
+      },
+      {
+       "rmse_mm": 0.21135271209186532,
+       "nmse": 0.02755911499983182,
+       "values": 13440
+      },
+      {
+       "rmse_mm": 0.2837776658744103,
+       "nmse": 0.014015720200308238,
+       "values": 38400
+      },
+      {
+       "rmse_mm": 0.44263603782549454,
+       "nmse": 0.005690339633404296,
+       "values": 134400
+      },
+      {
+       "rmse_mm": 3.604427428082397,
+       "nmse": 0.012476915989244186,
+       "values": 384000
+      },
+      {
+       "rmse_mm": 4.104938531321436,
+       "nmse": 0.018694044538494926,
+       "values": 1344000
+      },
+      {
+       "rmse_mm": 0.28259841846584005,
+       "nmse": 0.0014980716046197543,
+       "values": 3197568
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 7.659271533349419e-11,
+       "nmse": 1.4672433035646465e-16,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.1699226519317446,
+       "nmse": 3.231237988228953,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.24602868128239755,
+       "nmse": 0.04957958906383274,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.3318184413777276,
+       "nmse": 0.022580525620703652,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.49534737880808927,
+       "nmse": 0.008301742948842398,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 3.9013769892932015,
+       "nmse": 0.01687439436357758,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 4.466169609286383,
+       "nmse": 0.026454408390491395,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.32052218076148553,
+       "nmse": 0.0023129935276552096,
+       "values": 11990880
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 7.503277028596958e-11,
+       "nmse": 1.64910439390453e-16,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.15574732009377396,
+       "nmse": 4.8566358553415965,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.18031049017028836,
+       "nmse": 0.1188065650679547,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.2693811801191224,
+       "nmse": 0.02845043414385287,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.3790951026800641,
+       "nmse": 0.008739215801897779,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 3.5834955561480877,
+       "nmse": 0.02250063044764862,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 4.024270316600102,
+       "nmse": 0.0409238576302127,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.2542776896497517,
+       "nmse": 0.002163102205774411,
+       "values": 5995440
+      }
+     ]
+    },
+    "frozen": {
+     "all": [
+      {
+       "rmse_mm": 0.006399716940010401,
+       "nmse": 0.9999866198029121,
+       "values": 9120
+      },
+      {
+       "rmse_mm": 0.09657423990964047,
+       "nmse": 0.9999987941217487,
+       "values": 18240
+      },
+      {
+       "rmse_mm": 1.1424010500664608,
+       "nmse": 0.9999998697422001,
+       "values": 63840
+      },
+      {
+       "rmse_mm": 2.249248485806991,
+       "nmse": 1.0000000439676424,
+       "values": 182400
+      },
+      {
+       "rmse_mm": 5.530159928855253,
+       "nmse": 0.9999999951019776,
+       "values": 638400
+      },
+      {
+       "rmse_mm": 30.51758185834934,
+       "nmse": 1.0000000003953222,
+       "values": 1824000
+      },
+      {
+       "rmse_mm": 28.0183814893068,
+       "nmse": 0.9999999997708898,
+       "values": 6384000
+      },
+      {
+       "rmse_mm": 6.803569761430009,
+       "nmse": 0.9999999998114647,
+       "values": 15188448
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.006679150233376183,
+       "nmse": 1.0000227198498817,
+       "values": 1920
+      },
+      {
+       "rmse_mm": 0.10388495738074299,
+       "nmse": 1.00000193264391,
+       "values": 3840
+      },
+      {
+       "rmse_mm": 1.2731373059281668,
+       "nmse": 1.0000002422786622,
+       "values": 13440
+      },
+      {
+       "rmse_mm": 2.3970137159210356,
+       "nmse": 1.0000000753672316,
+       "values": 38400
+      },
+      {
+       "rmse_mm": 5.867832051266834,
+       "nmse": 0.999999997736926,
+       "values": 134400
+      },
+      {
+       "rmse_mm": 32.268788497161886,
+       "nmse": 1.0000000005764524,
+       "values": 384000
+      },
+      {
+       "rmse_mm": 30.023064667296836,
+       "nmse": 0.9999999999179624,
+       "values": 1344000
+      },
+      {
+       "rmse_mm": 7.301354593085649,
+       "nmse": 0.9999999986254299,
+       "values": 3197568
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.0063231161620034,
+       "nmse": 0.9999758790120563,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.09452927412125692,
+       "nmse": 0.9999977833227207,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 1.1049286138534613,
+       "nmse": 0.9999997378499295,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 2.208175072315622,
+       "nmse": 1.0000000341010609,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 5.436573038278882,
+       "nmse": 0.9999999942834268,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 30.03335301831586,
+       "nmse": 1.000000000339563,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 27.459092818541933,
+       "nmse": 0.999999999724004,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 6.664550762046204,
+       "nmse": 1.000000000191069,
+       "values": 11990880
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.005842905401279213,
+       "nmse": 1.0000089711904177,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.0706729201502138,
+       "nmse": 1.0000010348320407,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.5231193804135605,
+       "nmse": 1.0000001650850467,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 1.5970657788850102,
+       "nmse": 1.0000000080969904,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 4.055196867567565,
+       "nmse": 1.0000000025777216,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 23.88963568288374,
+       "nmse": 0.9999999998967173,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 19.89293496255457,
+       "nmse": 1.0000000002488891,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 5.467260114287869,
+       "nmse": 0.9999999998694482,
+       "values": 5995440
+      }
+     ]
+    },
+    "persistence": {
+     "all": [
+      {
+       "rmse_mm": 0.0017015285766082877,
+       "nmse": 0.07068888844531503,
+       "values": 9120
+      },
+      {
+       "rmse_mm": 0.009061960985454302,
+       "nmse": 0.00880483567325565,
+       "values": 18240
+      },
+      {
+       "rmse_mm": 0.025494334919673463,
+       "nmse": 0.0004980238368928283,
+       "values": 63840
+      },
+      {
+       "rmse_mm": 0.04143831322785081,
+       "nmse": 0.0003394136337204214,
+       "values": 182400
+      },
+      {
+       "rmse_mm": 0.1281929022798464,
+       "nmse": 0.0005373442128646074,
+       "values": 638400
+      },
+      {
+       "rmse_mm": 0.6161346465637902,
+       "nmse": 0.0004076158146617299,
+       "values": 1824000
+      },
+      {
+       "rmse_mm": 0.5202188377131067,
+       "nmse": 0.0003447355413536544,
+       "values": 6384000
+      },
+      {
+       "rmse_mm": 0.1383006014942624,
+       "nmse": 0.0004132134538384529,
+       "values": 15188448
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.0017954436532460962,
+       "nmse": 0.07226217065463274,
+       "values": 1920
+      },
+      {
+       "rmse_mm": 0.009751561659108206,
+       "nmse": 0.008811378350280619,
+       "values": 3840
+      },
+      {
+       "rmse_mm": 0.028684573801016463,
+       "nmse": 0.0005076289943139001,
+       "values": 13440
+      },
+      {
+       "rmse_mm": 0.04363939371481314,
+       "nmse": 0.00033144876951063927,
+       "values": 38400
+      },
+      {
+       "rmse_mm": 0.13380578624142775,
+       "nmse": 0.0005199893365114087,
+       "values": 134400
+      },
+      {
+       "rmse_mm": 0.6438818520608113,
+       "nmse": 0.0003981503010136575,
+       "values": 384000
+      },
+      {
+       "rmse_mm": 0.5344217116461001,
+       "nmse": 0.0003168532338121123,
+       "values": 1344000
+      },
+      {
+       "rmse_mm": 0.1465766735461636,
+       "nmse": 0.0004030165129939299,
+       "values": 3197568
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.0016755957904648151,
+       "nmse": 0.07022079223531197,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.008869016412847841,
+       "nmse": 0.00880272852497424,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.02457375571668457,
+       "nmse": 0.0004946232408300213,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.0408313241886946,
+       "nmse": 0.0003419164047707873,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.12665413007529022,
+       "nmse": 0.0005427355333690554,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.608521749464849,
+       "nmse": 0.00041052968751475506,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.5163654312987362,
+       "nmse": 0.00035362417728830933,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.1360086237923626,
+       "nmse": 0.0004164771051581705,
+       "values": 11990880
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.0015027637858807399,
+       "nmse": 0.06614966172330451,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.006097727536541558,
+       "nmse": 0.007444412104013221,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.011354629289768124,
+       "nmse": 0.00047113391810079444,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.028149748158804867,
+       "nmse": 0.00031067293708116826,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.0983201451054313,
+       "nmse": 0.0005878427107167893,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.5102039572674737,
+       "nmse": 0.000456108947517008,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.4255148264473485,
+       "nmse": 0.0004575427400464195,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.11829725457350473,
+       "nmse": 0.0004681767666524616,
+       "values": 5995440
+      }
+     ]
+    },
+    "one_step": {
+     "all": [
+      {
+       "rmse_mm": 1.237659066312181e-20,
+       "nmse": 3.740026789774305e-36,
+       "values": 9120
+      },
+      {
+       "rmse_mm": 0.1507780021746947,
+       "nmse": 2.437546156066176,
+       "values": 18240
+      },
+      {
+       "rmse_mm": 0.1784738310807375,
+       "nmse": 0.02440685654990216,
+       "values": 63840
+      },
+      {
+       "rmse_mm": 0.22430591657317894,
+       "nmse": 0.009945041596994247,
+       "values": 182400
+      },
+      {
+       "rmse_mm": 0.33764079316047,
+       "nmse": 0.0037276440865530217,
+       "values": 638400
+      },
+      {
+       "rmse_mm": 0.854817112832012,
+       "nmse": 0.0007845961622894865,
+       "values": 1824000
+      },
+      {
+       "rmse_mm": 0.7165186413266279,
+       "nmse": 0.0006539866738973227,
+       "values": 6384000
+      },
+      {
+       "rmse_mm": 0.2122027724016196,
+       "nmse": 0.0009728108877991852,
+       "values": 15188448
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 1.5945831116233425e-20,
+       "nmse": 5.699828165097342e-36,
+       "values": 1920
+      },
+      {
+       "rmse_mm": 0.13426006205920613,
+       "nmse": 1.6702796682757435,
+       "values": 3840
+      },
+      {
+       "rmse_mm": 0.15378057816558352,
+       "nmse": 0.014589909419598292,
+       "values": 13440
+      },
+      {
+       "rmse_mm": 0.19939836892148105,
+       "nmse": 0.0069199379055134725,
+       "values": 38400
+      },
+      {
+       "rmse_mm": 0.3116054545994333,
+       "nmse": 0.002820036644038653,
+       "values": 134400
+      },
+      {
+       "rmse_mm": 0.8055198063146892,
+       "nmse": 0.0006231421466768211,
+       "values": 384000
+      },
+      {
+       "rmse_mm": 0.6572416392871547,
+       "nmse": 0.00047922569618325255,
+       "values": 1344000
+      },
+      {
+       "rmse_mm": 0.19119256193244014,
+       "nmse": 0.0006857015062986107,
+       "values": 3197568
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 1.123489152137884e-20,
+       "nmse": 3.156930133170428e-36,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.154885561151771,
+       "nmse": 2.6846536099353155,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.18450138108757025,
+       "nmse": 0.02788243433552603,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.23049380351334914,
+       "nmse": 0.010895609207939142,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.344251164274973,
+       "nmse": 0.004009593811531366,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.8674900575014356,
+       "nmse": 0.0008342983222141565,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.7315150494852498,
+       "nmse": 0.000709698946067419,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.21746293672418116,
+       "nmse": 0.0010647036354501584,
+       "values": 11990880
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 1.3135779129417787e-20,
+       "nmse": 5.054263281552305e-36,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.14695140766111298,
+       "nmse": 4.32356385795636,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.14796209885608666,
+       "nmse": 0.08000173730011544,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.20581116898034438,
+       "nmse": 0.016607041633693847,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.2793609806779594,
+       "nmse": 0.004745780076916044,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.7898459343473327,
+       "nmse": 0.0010931146639920023,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.6991046787416911,
+       "nmse": 0.0012350561194877754,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.19044254343833222,
+       "nmse": 0.0012133566441598117,
+       "values": 5995440
+      }
+     ]
+    }
+   },
+   "by_contact": {
+    "during": {
+     "model": {
+      "all": {
+       "rmse_mm": 7.1525678463198075,
+       "nmse": 0.03324488925596042,
+       "values": 2024528
+      },
+      "measured": {
+       "rmse_mm": 6.754192400833523,
+       "nmse": 0.026571631889990593,
+       "values": 414320
+      },
+      "unmeasured": {
+       "rmse_mm": 7.251533903226261,
+       "nmse": 0.03521931864669329,
+       "values": 1610208
+      },
+      "support": {
+       "rmse_mm": 6.7619794429909925,
+       "nmse": 0.0496129280735552,
+       "values": 805104
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 39.22830475269599,
+       "nmse": 0.9999999990740222,
+       "values": 2024528
+      },
+      "measured": {
+       "rmse_mm": 41.434711065154936,
+       "nmse": 1.0000000025517413,
+       "values": 414320
+      },
+      "unmeasured": {
+       "rmse_mm": 38.64020362923726,
+       "nmse": 0.9999999980450626,
+       "values": 1610208
+      },
+      "support": {
+       "rmse_mm": 30.358227889023343,
+       "nmse": 1.0000000008190286,
+       "values": 805104
+      }
+     }
+    },
+    "elsewhere": {
+     "model": {
+      "all": {
+       "rmse_mm": 1.470287073175447,
+       "nmse": 0.011154883653634836,
+       "values": 22283920
+      },
+      "measured": {
+       "rmse_mm": 1.3848975013068814,
+       "nmse": 0.00838869403212604,
+       "values": 4703248
+      },
+      "unmeasured": {
+       "rmse_mm": 1.4923026425509045,
+       "nmse": 0.01207205997259281,
+       "values": 17580672
+      },
+      "support": {
+       "rmse_mm": 1.2472176495876142,
+       "nmse": 0.016092650876043203,
+       "values": 8790336
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 13.920973814784332,
+       "nmse": 1.0000000005116416,
+       "values": 22283920
+      },
+      "measured": {
+       "rmse_mm": 15.120649767715514,
+       "nmse": 0.9999999982267744,
+       "values": 4703248
+      },
+      "unmeasured": {
+       "rmse_mm": 13.582077872586964,
+       "nmse": 1.0000000012692274,
+       "values": 17580672
+      },
+      "support": {
+       "rmse_mm": 9.831696262649594,
+       "nmse": 0.9999999995151087,
+       "values": 8790336
+      }
+     }
+    }
+   },
+   "one_step_rms_mm": 0.3326798141095837,
+   "damping": {
+    "alpha_error": 2.0211842562882037e-05,
+    "beta_error": 2.2926888505026e-05
+   },
+   "ran_away": [
+    {
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/design/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed0/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed1/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed2/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed3/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed4/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    }
+   ]
+  },
+  "the hybrid": {
+   "units": 12,
+   "steps": 26653,
+   "rollout": {
+    "model": {
+     "all": {
+      "rmse_mm": 1.574881312040918,
+      "nmse": 0.008110238057097282,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 1.541770987738793,
+      "nmse": 0.006808726081851911,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 1.5835938174242896,
+      "nmse": 0.008521998512105812,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 1.3782104146213758,
+      "nmse": 0.011450805419901193,
+      "values": 9595440
+     }
+    },
+    "frozen": {
+     "all": {
+      "rmse_mm": 17.48763292030737,
+      "nmse": 0.9999999999091549,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 18.68473478381221,
+      "nmse": 0.9999999999486825,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 17.15430274923726,
+      "nmse": 0.9999999998966493,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 12.879455709585038,
+      "nmse": 1.0000000001229579,
+      "values": 9595440
+     }
+    }
+   },
+   "one_step": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.00010823055727291548,
+      "nmse": 3.830343583921337e-11,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 1.5686097847487842e-05,
+      "nmse": 7.047838828808961e-13,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 0.00012153984322347056,
+      "nmse": 5.0198553465256024e-11,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 0.00017212046836760013,
+      "nmse": 1.7859529708286013e-10,
+      "values": 9595440
+     }
+    },
+    "persistence": {
+     "all": {
+      "rmse_mm": 0.3345981567828675,
+      "nmse": 0.0003660876105602496,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 0.3464487910208942,
+      "nmse": 0.00034379869574854187,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 0.3313664180056068,
+      "nmse": 0.0003731391735724031,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 0.27584065778563444,
+      "nmse": 0.00045869239498713015,
+      "values": 9595440
+     }
+    }
+   },
+   "by_horizon": {
+    "edges": [0, 10, 30, 100, 300, 1000, 3000, 10000, 30000],
+    "model": {
+     "all": [
+      {
+       "rmse_mm": 7.774095045556626e-11,
+       "nmse": 1.4756125829641432e-16,
+       "values": 9120
+      },
+      {
+       "rmse_mm": 0.004832551245901977,
+       "nmse": 0.002503974000358066,
+       "values": 18240
+      },
+      {
+       "rmse_mm": 0.02832594576634752,
+       "nmse": 0.0006147967949652124,
+       "values": 63840
+      },
+      {
+       "rmse_mm": 0.053662877378572296,
+       "nmse": 0.0005692107018927632,
+       "values": 182400
+      },
+      {
+       "rmse_mm": 0.07803178285235242,
+       "nmse": 0.0001990983565693411,
+       "values": 638400
+      },
+      {
+       "rmse_mm": 0.9187553524451233,
+       "nmse": 0.0009063574903691156,
+       "values": 1824000
+      },
+      {
+       "rmse_mm": 2.9848731549733047,
+       "nmse": 0.011349211035847823,
+       "values": 6384000
+      },
+      {
+       "rmse_mm": 0.3507803387186982,
+       "nmse": 0.0026582559929413324,
+       "values": 15188448
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 8.190358896989221e-11,
+       "nmse": 1.5037419249725977e-16,
+       "values": 1920
+      },
+      {
+       "rmse_mm": 0.0025703578584872436,
+       "nmse": 0.0006121850110371934,
+       "values": 3840
+      },
+      {
+       "rmse_mm": 0.027015976862667383,
+       "nmse": 0.00045028861679632975,
+       "values": 13440
+      },
+      {
+       "rmse_mm": 0.054138544188372516,
+       "nmse": 0.0005101197532171347,
+       "values": 38400
+      },
+      {
+       "rmse_mm": 0.08047992133185006,
+       "nmse": 0.0001881134010328429,
+       "values": 134400
+      },
+      {
+       "rmse_mm": 0.8864300220164197,
+       "nmse": 0.0007546118003519948,
+       "values": 384000
+      },
+      {
+       "rmse_mm": 2.917617939337701,
+       "nmse": 0.009443800365042516,
+       "values": 1344000
+      },
+      {
+       "rmse_mm": 0.36295602398676474,
+       "nmse": 0.002471161537345881,
+       "values": 3197568
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 7.659271533349419e-11,
+       "nmse": 1.4672433035646465e-16,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.005274406894039415,
+       "nmse": 0.003113247528979113,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.02866516218248955,
+       "nmse": 0.0006730390328022948,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.053535319117420405,
+       "nmse": 0.0005877786412560465,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.0773658635389424,
+       "nmse": 0.00020251085083430078,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.9271851242535681,
+       "nmse": 0.0009530710299766041,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 3.0025534634656643,
+       "nmse": 0.011956639303166131,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.3474614389355424,
+       "nmse": 0.002718137782610036,
+       "values": 11990880
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 7.503277028596958e-11,
+       "nmse": 1.64910439390453e-16,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.007190555545517896,
+       "nmse": 0.010351880919753538,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.02906570807130923,
+       "nmse": 0.003087168017215136,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.04539652721730657,
+       "nmse": 0.0008079782270873721,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.0615922873837546,
+       "nmse": 0.00023069000669070246,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.8323460012609926,
+       "nmse": 0.0012139162950719196,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 2.6156271948788308,
+       "nmse": 0.017288366584298345,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.28461248811680906,
+       "nmse": 0.002709994631322797,
+       "values": 5995440
+      }
+     ]
+    },
+    "frozen": {
+     "all": [
+      {
+       "rmse_mm": 0.006399716940010401,
+       "nmse": 0.9999866198029121,
+       "values": 9120
+      },
+      {
+       "rmse_mm": 0.09657423990964047,
+       "nmse": 0.9999987941217487,
+       "values": 18240
+      },
+      {
+       "rmse_mm": 1.1424010500664608,
+       "nmse": 0.9999998697422001,
+       "values": 63840
+      },
+      {
+       "rmse_mm": 2.249248485806991,
+       "nmse": 1.0000000439676424,
+       "values": 182400
+      },
+      {
+       "rmse_mm": 5.530159928855253,
+       "nmse": 0.9999999951019776,
+       "values": 638400
+      },
+      {
+       "rmse_mm": 30.51758185834934,
+       "nmse": 1.0000000003953222,
+       "values": 1824000
+      },
+      {
+       "rmse_mm": 28.0183814893068,
+       "nmse": 0.9999999997708898,
+       "values": 6384000
+      },
+      {
+       "rmse_mm": 6.803569761430009,
+       "nmse": 0.9999999998114647,
+       "values": 15188448
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.006679150233376183,
+       "nmse": 1.0000227198498817,
+       "values": 1920
+      },
+      {
+       "rmse_mm": 0.10388495738074299,
+       "nmse": 1.00000193264391,
+       "values": 3840
+      },
+      {
+       "rmse_mm": 1.2731373059281668,
+       "nmse": 1.0000002422786622,
+       "values": 13440
+      },
+      {
+       "rmse_mm": 2.3970137159210356,
+       "nmse": 1.0000000753672316,
+       "values": 38400
+      },
+      {
+       "rmse_mm": 5.867832051266834,
+       "nmse": 0.999999997736926,
+       "values": 134400
+      },
+      {
+       "rmse_mm": 32.268788497161886,
+       "nmse": 1.0000000005764524,
+       "values": 384000
+      },
+      {
+       "rmse_mm": 30.023064667296836,
+       "nmse": 0.9999999999179624,
+       "values": 1344000
+      },
+      {
+       "rmse_mm": 7.301354593085649,
+       "nmse": 0.9999999986254299,
+       "values": 3197568
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.0063231161620034,
+       "nmse": 0.9999758790120563,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.09452927412125692,
+       "nmse": 0.9999977833227207,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 1.1049286138534613,
+       "nmse": 0.9999997378499295,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 2.208175072315622,
+       "nmse": 1.0000000341010609,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 5.436573038278882,
+       "nmse": 0.9999999942834268,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 30.03335301831586,
+       "nmse": 1.000000000339563,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 27.459092818541933,
+       "nmse": 0.999999999724004,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 6.664550762046204,
+       "nmse": 1.000000000191069,
+       "values": 11990880
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.005842905401279213,
+       "nmse": 1.0000089711904177,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.0706729201502138,
+       "nmse": 1.0000010348320407,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.5231193804135605,
+       "nmse": 1.0000001650850467,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 1.5970657788850102,
+       "nmse": 1.0000000080969904,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 4.055196867567565,
+       "nmse": 1.0000000025777216,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 23.88963568288374,
+       "nmse": 0.9999999998967173,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 19.89293496255457,
+       "nmse": 1.0000000002488891,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 5.467260114287869,
+       "nmse": 0.9999999998694482,
+       "values": 5995440
+      }
+     ]
+    },
+    "persistence": {
+     "all": [
+      {
+       "rmse_mm": 0.0017015285766082877,
+       "nmse": 0.07068888844531503,
+       "values": 9120
+      },
+      {
+       "rmse_mm": 0.009061960985454302,
+       "nmse": 0.00880483567325565,
+       "values": 18240
+      },
+      {
+       "rmse_mm": 0.025494334919673463,
+       "nmse": 0.0004980238368928283,
+       "values": 63840
+      },
+      {
+       "rmse_mm": 0.04143831322785081,
+       "nmse": 0.0003394136337204214,
+       "values": 182400
+      },
+      {
+       "rmse_mm": 0.1281929022798464,
+       "nmse": 0.0005373442128646074,
+       "values": 638400
+      },
+      {
+       "rmse_mm": 0.6161346465637902,
+       "nmse": 0.0004076158146617299,
+       "values": 1824000
+      },
+      {
+       "rmse_mm": 0.5202188377131067,
+       "nmse": 0.0003447355413536544,
+       "values": 6384000
+      },
+      {
+       "rmse_mm": 0.1383006014942624,
+       "nmse": 0.0004132134538384529,
+       "values": 15188448
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.0017954436532460962,
+       "nmse": 0.07226217065463274,
+       "values": 1920
+      },
+      {
+       "rmse_mm": 0.009751561659108206,
+       "nmse": 0.008811378350280619,
+       "values": 3840
+      },
+      {
+       "rmse_mm": 0.028684573801016463,
+       "nmse": 0.0005076289943139001,
+       "values": 13440
+      },
+      {
+       "rmse_mm": 0.04363939371481314,
+       "nmse": 0.00033144876951063927,
+       "values": 38400
+      },
+      {
+       "rmse_mm": 0.13380578624142775,
+       "nmse": 0.0005199893365114087,
+       "values": 134400
+      },
+      {
+       "rmse_mm": 0.6438818520608113,
+       "nmse": 0.0003981503010136575,
+       "values": 384000
+      },
+      {
+       "rmse_mm": 0.5344217116461001,
+       "nmse": 0.0003168532338121123,
+       "values": 1344000
+      },
+      {
+       "rmse_mm": 0.1465766735461636,
+       "nmse": 0.0004030165129939299,
+       "values": 3197568
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.0016755957904648151,
+       "nmse": 0.07022079223531197,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.008869016412847841,
+       "nmse": 0.00880272852497424,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.02457375571668457,
+       "nmse": 0.0004946232408300213,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.0408313241886946,
+       "nmse": 0.0003419164047707873,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.12665413007529022,
+       "nmse": 0.0005427355333690554,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.608521749464849,
+       "nmse": 0.00041052968751475506,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.5163654312987362,
+       "nmse": 0.00035362417728830933,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.1360086237923626,
+       "nmse": 0.0004164771051581705,
+       "values": 11990880
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.0015027637858807399,
+       "nmse": 0.06614966172330451,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.006097727536541558,
+       "nmse": 0.007444412104013221,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.011354629289768124,
+       "nmse": 0.00047113391810079444,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.028149748158804867,
+       "nmse": 0.00031067293708116826,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.0983201451054313,
+       "nmse": 0.0005878427107167893,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.5102039572674737,
+       "nmse": 0.000456108947517008,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.4255148264473485,
+       "nmse": 0.0004575427400464195,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.11829725457350473,
+       "nmse": 0.0004681767666524616,
+       "values": 5995440
+      }
+     ]
+    },
+    "one_step": {
+     "all": [
+      {
+       "rmse_mm": 1.237659066312181e-20,
+       "nmse": 3.740026789774305e-36,
+       "values": 9120
+      },
+      {
+       "rmse_mm": 5.0659288699022334e-05,
+       "nmse": 2.7516617959110163e-07,
+       "values": 18240
+      },
+      {
+       "rmse_mm": 5.00041363429388e-05,
+       "nmse": 1.9159078529330038e-09,
+       "values": 63840
+      },
+      {
+       "rmse_mm": 5.853805473515408e-05,
+       "nmse": 6.77332193917561e-10,
+       "values": 182400
+      },
+      {
+       "rmse_mm": 6.416302243446473e-05,
+       "nmse": 1.346152439956181e-10,
+       "values": 638400
+      },
+      {
+       "rmse_mm": 0.00016359194772445562,
+       "nmse": 2.8735821027430738e-11,
+       "values": 1824000
+      },
+      {
+       "rmse_mm": 0.00016935151614076187,
+       "nmse": 3.653356804950034e-11,
+       "values": 6384000
+      },
+      {
+       "rmse_mm": 5.701815862602486e-05,
+       "nmse": 7.023485516145872e-11,
+       "values": 15188448
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 1.5945831116233425e-20,
+       "nmse": 5.699828165097342e-36,
+       "values": 1920
+      },
+      {
+       "rmse_mm": 4.243715949648179e-06,
+       "nmse": 1.6687378683387967e-09,
+       "values": 3840
+      },
+      {
+       "rmse_mm": 5.00701100360345e-06,
+       "nmse": 1.5467022186670123e-11,
+       "values": 13440
+      },
+      {
+       "rmse_mm": 5.6163327707819385e-06,
+       "nmse": 5.4899028431432235e-12,
+       "values": 38400
+      },
+      {
+       "rmse_mm": 6.26135758262e-06,
+       "nmse": 1.1386274842757414e-12,
+       "values": 134400
+      },
+      {
+       "rmse_mm": 2.4826772959522315e-05,
+       "nmse": 5.919366420633607e-13,
+       "values": 384000
+      },
+      {
+       "rmse_mm": 2.628272184900777e-05,
+       "nmse": 7.663561278923601e-13,
+       "values": 1344000
+      },
+      {
+       "rmse_mm": 5.222558870904509e-06,
+       "nmse": 5.116344822367193e-13,
+       "values": 3197568
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 1.123489152137884e-20,
+       "nmse": 3.156930133170428e-36,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 5.697301735504961e-05,
+       "nmse": 3.6324933914425915e-07,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 5.62183711016842e-05,
+       "nmse": 2.588737180275023e-09,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 6.581853863270507e-05,
+       "nmse": 8.884428157970201e-10,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 7.214067605055977e-05,
+       "nmse": 1.76079971534823e-10,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.00018366975930058177,
+       "nmse": 3.739966154768608e-11,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.00019011499300741657,
+       "nmse": 4.793584258130337e-11,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 6.411512425021514e-05,
+       "nmse": 9.25505952107822e-11,
+       "values": 11990880
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 1.3135779129417787e-20,
+       "nmse": 5.054263281552305e-36,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 8.055380328932067e-05,
+       "nmse": 1.2991714762059496e-06,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 7.949896150525937e-05,
+       "nmse": 2.3095180603327636e-08,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 9.31008492617136e-05,
+       "nmse": 3.3982997290139142e-09,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.00010205140963579797,
+       "nmse": 6.333067714677294e-10,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.00026010681275747294,
+       "nmse": 1.1854531670282862e-10,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.000269338802330562,
+       "nmse": 1.8331589512525544e-10,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 9.067424614736607e-05,
+       "nmse": 2.7506063026060097e-10,
+       "values": 5995440
+      }
+     ]
+    }
+   },
+   "by_contact": {
+    "during": {
+     "model": {
+      "all": {
+       "rmse_mm": 4.132533591834218,
+       "nmse": 0.011097718473890293,
+       "values": 2024528
+      },
+      "measured": {
+       "rmse_mm": 3.9222038745109042,
+       "nmse": 0.008960488779709416,
+       "values": 414320
+      },
+      "unmeasured": {
+       "rmse_mm": 4.184943611977909,
+       "nmse": 0.01173006470175445,
+       "values": 1610208
+      },
+      "support": {
+       "rmse_mm": 3.9205857239348787,
+       "nmse": 0.016678196073813562,
+       "values": 805104
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 39.22830475269599,
+       "nmse": 0.9999999990740222,
+       "values": 2024528
+      },
+      "measured": {
+       "rmse_mm": 41.434711065154936,
+       "nmse": 1.0000000025517413,
+       "values": 414320
+      },
+      "unmeasured": {
+       "rmse_mm": 38.64020362923726,
+       "nmse": 0.9999999980450626,
+       "values": 1610208
+      },
+      "support": {
+       "rmse_mm": 30.358227889023343,
+       "nmse": 1.0000000008190286,
+       "values": 805104
+      }
+     }
+    },
+    "elsewhere": {
+     "model": {
+      "all": {
+       "rmse_mm": 1.074261871721888,
+       "nmse": 0.0059549907424776794,
+       "values": 22283920
+      },
+      "measured": {
+       "rmse_mm": 1.1096278853739536,
+       "nmse": 0.005385348529926238,
+       "values": 4703248
+      },
+      "unmeasured": {
+       "rmse_mm": 1.0646014475234253,
+       "nmse": 0.006143865121720718,
+       "values": 17580672
+      },
+      "support": {
+       "rmse_mm": 0.81584989987536,
+       "nmse": 0.006885946159505798,
+       "values": 8790336
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 13.920973814784332,
+       "nmse": 1.0000000005116416,
+       "values": 22283920
+      },
+      "measured": {
+       "rmse_mm": 15.120649767715514,
+       "nmse": 0.9999999982267744,
+       "values": 4703248
+      },
+      "unmeasured": {
+       "rmse_mm": 13.582077872586964,
+       "nmse": 1.0000000012692274,
+       "values": 17580672
+      },
+      "support": {
+       "rmse_mm": 9.831696262649594,
+       "nmse": 0.9999999995151087,
+       "values": 8790336
+      }
+     }
+    }
+   },
+   "one_step_rms_mm": 7.654492131959481e-05,
+   "damping": {
+    "alpha_error": 4.1271824253878243e-05,
+    "beta_error": 1.3360559149096693e-05
+   },
+   "ran_away": [
+    {
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/design/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed0/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed1/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed2/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed3/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "3span/both/seed4/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    }
+   ],
+   "force": {
+    "scalar": "difference",
+    "rollout": {
+     "rmse_kn": 196.68562433807898,
+     "true_rms_kn": 753.1848214586935,
+     "values": 2238096
+    },
+    "during_contact": {
+     "rmse_kn": 667.2832758911259,
+     "true_rms_kn": 2612.2756233480077,
+     "values": 185974
+    },
+    "elsewhere": {
+     "rmse_kn": 42.87979857562252,
+     "true_rms_kn": 16.519589781273254,
+     "values": 2052122
+    }
+   }
+  }
+ },
+ "leaning": {
+  "the black box": {
+   "as it is": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 2.4984989944601863,
+      "nmse": 0.02041250485017187,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 2.335808767835951,
+      "nmse": 0.015627902501363984,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 2.540123840569661,
+      "nmse": 0.021926213580979813,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 2.293802476523005,
+      "nmse": 0.031718819439460644,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   },
+   "without the sensors": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 17.49862955704545,
+      "nmse": 1.0012580425796183,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 18.693292805147788,
+      "nmse": 1.000916253919167,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 17.16601663660584,
+      "nmse": 1.0013661745499887,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 12.896442983445818,
+      "nmse": 1.0026396266526856,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   },
+   "without its own displacements": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 4094.0465576614283,
+      "nmse": 54807.942298290065,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 4204.083467793165,
+      "nmse": 50625.436913614445,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 4064.200256655678,
+      "nmse": 56131.1650984068,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 5048.456569082181,
+      "nmse": 153646.34340147287,
+      "values": 9595440
+     }
+    },
+    "ran_away": 12
+   },
+   "without the closing of its bearings": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 5.193516335474675,
+      "nmse": 0.08819844877870578,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 4.469856702140905,
+      "nmse": 0.05722862682985834,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 5.370047491157521,
+      "nmse": 0.09799639779472342,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 5.184342093567729,
+      "nmse": 0.16202882491398116,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   },
+   "without its own state": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 4003.3930713911836,
+      "nmse": 52407.61661431113,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 4524.7449700848465,
+      "nmse": 58642.75113319517,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 3852.4684504004554,
+      "nmse": 50435.00178220321,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 4332.709309008003,
+      "nmse": 113168.11565891324,
+      "values": 9595440
+     }
+    },
+    "ran_away": 5
+   }
+  },
+  "the hybrid": {
+   "as it is": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 1.574881312040918,
+      "nmse": 0.008110238057097282,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 1.541770987738793,
+      "nmse": 0.006808726081851908,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 1.5835938174242896,
+      "nmse": 0.00852199851210581,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 1.3782104146213758,
+      "nmse": 0.01145080541990119,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   },
+   "without the sensors": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 19.717248730565974,
+      "nmse": 1.2712488499305579,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 18.820192915413543,
+      "nmse": 1.014551894469683,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 19.949652306182475,
+      "nmse": 1.3524602849309524,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 24.348708815692234,
+      "nmse": 3.5740189605150765,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   },
+   "without its own displacements": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 1.6857449963042415,
+      "nmse": 0.009292267456422858,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 1.6811975658989902,
+      "nmse": 0.008095871934240929,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 1.6869555741313442,
+      "nmse": 0.009670772129413611,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 1.4550085269564532,
+      "nmse": 0.012762508873869153,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   },
+   "without the closing of its bearings": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 13.403291150670318,
+      "nmse": 0.5874363897164644,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 14.092204462899591,
+      "nmse": 0.5688319685667932,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 13.213516194226877,
+      "nmse": 0.5933222863224596,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 9.602386451394235,
+      "nmse": 0.5558573347889451,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   },
+   "without its last bearing force": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 1.568903277902646,
+      "nmse": 0.008048784204475051,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 1.534371200029619,
+      "nmse": 0.006743525452031203,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 1.577984209784503,
+      "nmse": 0.008461730030585346,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 1.3731725021290613,
+      "nmse": 0.011367243841242191,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   },
+   "without its own state": {
+    "rollout": {
+     "all": {
+      "rmse_mm": 13.393730154463537,
+      "nmse": 0.5865986143037947,
+      "values": 24308448
+     },
+     "measured": {
+      "rmse_mm": 14.083650851379444,
+      "nmse": 0.5681416449124728,
+      "values": 5117568
+     },
+     "unmeasured": {
+      "rmse_mm": 13.20366428015821,
+      "nmse": 0.5924378614710875,
+      "values": 19190880
+     },
+     "support": {
+      "rmse_mm": 9.580716497760895,
+      "nmse": 0.5533513304437128,
+      "values": 9595440
+     }
+    },
+    "ran_away": 0
+   }
+  }
+ },
+ "inputs_at_rest": {
+  "the black box": {
+   "joint: mass": {
+    "validated": [-1.0582325458526611, 1.2394834756851196],
+    "tested": [-1.0443603992462158, 1.1999212503433228],
+    "beyond": 0.0
+   },
+   "joint: sensor": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "joint: near an abutment": {
+    "validated": [0.0833333358168602, 1.0],
+    "tested": [0.1666666716337204, 1.0],
+    "beyond": 0.0
+   },
+   "joint: near a pier": {
+    "validated": [0.09090909361839294, 1.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.09090909361839294
+   },
+   "joint: acceleration x [k]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-2]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-2]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-3]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-3]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-4]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-4]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-5]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-5]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-6]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-6]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-7]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-7]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-8]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-8]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-9]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-9]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-67]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-67]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-134]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-134]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-201]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-201]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-268]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-268]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-335]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-335]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-402]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-402]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-469]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-469]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-536]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-536]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-603]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-603]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-2]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-2]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-3]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-3]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-4]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-4]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-5]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-5]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-6]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-6]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-7]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-7]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-8]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-8]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-9]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-9]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "bearing: elastomer": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "bearing: linear": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "bearing: spring": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "bearing: stop": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "bearing: free": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "bearing: gap": {
+    "validated": [-1.6190578937530518, 1.9458892345428467],
+    "tested": [-0.8885769248008728, 1.4220150709152222],
+    "beyond": 0.0
+   },
+   "bearing: stiffness": {
+    "validated": [-1.4757002592086792, 1.5494695901870728],
+    "tested": [-1.604180932044983, 0.021796075627207756],
+    "beyond": 0.1284806728363037
+   },
+   "bearing: force scale": {
+    "validated": [-2.4071524143218994, 1.9946788549423218],
+    "tested": [-6.076513767242432, 0.0],
+    "beyond": 3.6693613529205322
+   },
+   "bearing: substructure": {
+    "validated": [-1.3994580507278442, 1.1909005641937256],
+    "tested": [-1.3694859743118286, 0.9615225195884705],
+    "beyond": 0.0
+   },
+   "member: length": {
+    "validated": [-1.883784294128418, 2.077073335647583],
+    "tested": [-1.7281537055969238, 2.3850438594818115],
+    "beyond": 0.3079705238342285
+   },
+   "member: cos": {
+    "validated": [-1.0, 1.0],
+    "tested": [-1.0, 1.0],
+    "beyond": 0.0
+   },
+   "member: sin": {
+    "validated": [-1.0, 1.0],
+    "tested": [-1.0, 1.0],
+    "beyond": 0.0
+   },
+   "member: EA": {
+    "validated": [-2.477915048599243, 2.404566526412964],
+    "tested": [-2.4502527713775635, 7.304597854614258],
+    "beyond": 4.900031328201294
+   },
+   "member: EA/L": {
+    "validated": [-2.0508952140808105, 3.357733964920044],
+    "tested": [-2.2483232021331787, 3.06404447555542],
+    "beyond": 0.19742798805236816
+   },
+   "member: bottom chord": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "member: top chord": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "member: web": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "support: direction x": {
+    "validated": [-1.0, 1.0],
+    "tested": [-1.0, 1.0],
+    "beyond": 0.0
+   },
+   "support: direction y": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "support: distance to contact [k-1]": {
+    "validated": [-4.318479537963867, 0.35694852471351624],
+    "tested": [-4.144528388977051, 0.3441051244735718],
+    "beyond": 0.0
+   },
+   "globals: alpha (as built)": {
+    "validated": [-0.9616101384162903, 1.1256459951400757],
+    "tested": [-0.8611685037612915, -0.7846527099609375],
+    "beyond": 0.0
+   },
+   "globals: beta (as built)": {
+    "validated": [-1.0838232040405273, 0.9682815670967102],
+    "tested": [0.7807976007461548, 0.837326169013977],
+    "beyond": 0.0
+   },
+   "globals: ground acceleration h [k]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "globals: ground acceleration v [k]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   }
+  },
+  "the hybrid": {
+   "joint: mass": {
+    "validated": [-1.0582325458526611, 1.2394834756851196],
+    "tested": [-1.0443603992462158, 1.1999212503433228],
+    "beyond": 0.0
+   },
+   "joint: sensor": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "joint: near an abutment": {
+    "validated": [0.0833333358168602, 1.0],
+    "tested": [0.1666666716337204, 1.0],
+    "beyond": 0.0
+   },
+   "joint: near a pier": {
+    "validated": [0.09090909361839294, 1.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.09090909361839294
+   },
+   "joint: acceleration x [k]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-2]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-2]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-3]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-3]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-4]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-4]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-5]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-5]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-6]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-6]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-7]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-7]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-8]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-8]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-9]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-9]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-67]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-67]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-134]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-134]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-201]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-201]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-268]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-268]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-335]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-335]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-402]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-402]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-469]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-469]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-536]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-536]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration x [k-603]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: acceleration y [k-603]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-2]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-2]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-3]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-3]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-4]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-4]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-5]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-5]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-6]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-6]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-7]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-7]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-8]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-8]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement x [k-9]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "joint: displacement y [k-9]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "bearing: elastomer": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "bearing: linear": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "bearing: spring": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "bearing: stop": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "bearing: free": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "bearing: gap": {
+    "validated": [-1.6190578937530518, 1.9458892345428467],
+    "tested": [-0.8885769248008728, 1.4220150709152222],
+    "beyond": 0.0
+   },
+   "bearing: stiffness": {
+    "validated": [-1.4757002592086792, 1.5494695901870728],
+    "tested": [-1.604180932044983, 0.021796075627207756],
+    "beyond": 0.1284806728363037
+   },
+   "bearing: force scale": {
+    "validated": [-2.4071524143218994, 1.9946788549423218],
+    "tested": [-6.076513767242432, 0.0],
+    "beyond": 3.6693613529205322
+   },
+   "bearing: substructure": {
+    "validated": [-1.3994580507278442, 1.1909005641937256],
+    "tested": [-1.3694859743118286, 0.9615225195884705],
+    "beyond": 0.0
+   },
+   "member: length": {
+    "validated": [-1.883784294128418, 2.077073335647583],
+    "tested": [-1.7281537055969238, 2.3850438594818115],
+    "beyond": 0.3079705238342285
+   },
+   "member: cos": {
+    "validated": [-1.0, 1.0],
+    "tested": [-1.0, 1.0],
+    "beyond": 0.0
+   },
+   "member: sin": {
+    "validated": [-1.0, 1.0],
+    "tested": [-1.0, 1.0],
+    "beyond": 0.0
+   },
+   "member: EA": {
+    "validated": [-2.477915048599243, 2.404566526412964],
+    "tested": [-2.4502527713775635, 7.304597854614258],
+    "beyond": 4.900031328201294
+   },
+   "member: EA/L": {
+    "validated": [-2.0508952140808105, 3.357733964920044],
+    "tested": [-2.2483232021331787, 3.06404447555542],
+    "beyond": 0.19742798805236816
+   },
+   "member: bottom chord": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "member: top chord": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "member: web": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "support: direction x": {
+    "validated": [-1.0, 1.0],
+    "tested": [-1.0, 1.0],
+    "beyond": 0.0
+   },
+   "support: direction y": {
+    "validated": [0.0, 1.0],
+    "tested": [0.0, 1.0],
+    "beyond": 0.0
+   },
+   "support: distance to contact [k]": {
+    "validated": [-4.318479537963867, 0.35694852471351624],
+    "tested": [-4.144528388977051, 0.3441051244735718],
+    "beyond": 0.0
+   },
+   "support: force [k-1]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "globals: alpha (as built)": {
+    "validated": [-0.9616101384162903, 1.1256459951400757],
+    "tested": [-0.8611685037612915, -0.7846527099609375],
+    "beyond": 0.0
+   },
+   "globals: beta (as built)": {
+    "validated": [-1.0838232040405273, 0.9682815670967102],
+    "tested": [0.7807976007461548, 0.837326169013977],
+    "beyond": 0.0
+   },
+   "globals: ground acceleration h [k]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   },
+   "globals: ground acceleration v [k]": {
+    "validated": [0.0, 0.0],
+    "tested": [0.0, 0.0],
+    "beyond": 0.0
+   }
+  }
+ },
+ "core_alone": {
+  "run": "p2b_unseen_structure_hybrid_r0",
+  "record": null,
+  "evaluation": {
+   "units": 30,
+   "steps": 53320,
+   "rollout": {
+    "model": {
+     "all": {
+      "rmse_mm": 29.25347301177067,
+      "nmse": 0.8490696334078367,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 31.061860922300976,
+      "nmse": 0.8039549205994418,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 27.9830306217848,
+      "nmse": 0.8900994147091663,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 21.967260740931735,
+      "nmse": 1.1628415574787045,
+      "values": 13327488
+     }
+    },
+    "frozen": {
+     "all": {
+      "rmse_mm": 31.747225658227414,
+      "nmse": 0.999999999320163,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 34.642691141296076,
+      "nmse": 0.9999999993144465,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 29.660296615450974,
+      "nmse": 0.9999999993253619,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 20.371154041203283,
+      "nmse": 0.9999999997480747,
+      "values": 13327488
+     }
+    }
+   },
+   "one_step": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.007752519328916632,
+      "nmse": 5.963128350721942e-08,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 0.0003052030730218634,
+      "nmse": 7.761659029230272e-11,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 0.010005356596919573,
+      "nmse": 1.1379263746887128e-07,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 0.014133641042577569,
+      "nmse": 4.813675925767053e-07,
+      "values": 13327488
+     }
+    },
+    "persistence": {
+     "all": {
+      "rmse_mm": 0.570354799444523,
+      "nmse": 0.0003227592091369438,
+      "values": 44424960
+     },
+     "measured": {
+      "rmse_mm": 0.6037961301119606,
+      "nmse": 0.00030377876092626584,
+      "values": 17769984
+     },
+     "unmeasured": {
+      "rmse_mm": 0.5469257880098698,
+      "nmse": 0.00034002106431914997,
+      "values": 26654976
+     },
+     "support": {
+      "rmse_mm": 0.4387250368850333,
+      "nmse": 0.0004638243798614425,
+      "values": 13327488
+     }
+    }
+   },
+   "by_horizon": {
+    "edges": [0, 10, 30, 100, 300, 1000, 3000, 10000, 30000, 100000],
+    "model": {
+     "all": [
+      {
+       "rmse_mm": 2.2300115980660063e-10,
+       "nmse": 1.505769011536636e-16,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.00047891165268672346,
+       "nmse": 7.489222783002007e-06,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 0.0017537751739901222,
+       "nmse": 1.29769959952132e-06,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 0.004898630148967674,
+       "nmse": 1.8349059041319292e-06,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 0.021208286091265283,
+       "nmse": 2.427012273442382e-06,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 10.415373481980701,
+       "nmse": 0.0798030138353133,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 45.90497948134985,
+       "nmse": 1.2576042878395501,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 29.35241974447279,
+       "nmse": 0.7619535697472246,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 2.759732396089406,
+       "nmse": 0.06699025409454391,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 2.3430578661058293e-10,
+       "nmse": 1.545055804671394e-16,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.000116502286483804,
+       "nmse": 3.755628800700648e-07,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 0.0011762100489679272,
+       "nmse": 4.708072543263953e-07,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 0.004781313546644177,
+       "nmse": 1.4456152888636106e-06,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 0.022087863866920254,
+       "nmse": 2.1429884351297957e-06,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 11.09082721240653,
+       "nmse": 0.07483039727186813,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 48.888452144346736,
+       "nmse": 1.219488437330143,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 31.0790549057049,
+       "nmse": 0.7131542131088644,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 3.0336863153162925,
+       "nmse": 0.06567420689205337,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 2.151349832833928e-10,
+       "nmse": 1.476088759890412e-16,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.0006109108745372862,
+       "nmse": 1.3849240392467568e-05,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.002050341162338124,
+       "nmse": 2.111211221891265e-06,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.004975304621133902,
+       "nmse": 2.1996000177134927e-06,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.020601047984973808,
+       "nmse": 2.701397698024237e-06,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 9.93960306609909,
+       "nmse": 0.08446172068254577,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 43.80325025906789,
+       "nmse": 1.2911164131951183,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 28.14253848189569,
+       "nmse": 0.8068422773576163,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 2.5608663358749104,
+       "nmse": 0.06827017733298563,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 2.0168155756694963e-10,
+       "nmse": 1.5140527972933945e-16,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.0008541005837274117,
+       "nmse": 4.249404211149029e-05,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.00269577622646909,
+       "nmse": 1.0237520689939126e-05,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.005088121179913783,
+       "nmse": 5.177326992206105e-06,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.017956003948651763,
+       "nmse": 5.334588853812196e-06,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 7.7686177498703195,
+       "nmse": 0.11955271095442446,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 33.99538536444637,
+       "nmse": 1.4855561078942239,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 22.322982357335235,
+       "nmse": 1.1209512393497216,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 1.6694563820751285,
+       "nmse": 0.07909637057993284,
+       "values": 2768400
+      }
+     ]
+    },
+    "frozen": {
+     "all": [
+      {
+       "rmse_mm": 0.01817320372222007,
+       "nmse": 1.0000163525865664,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.1749997807395069,
+       "nmse": 1.0000021883801493,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 1.5395254665673592,
+       "nmse": 1.0000002054327437,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 3.6163274569728796,
+       "nmse": 0.99999998503786,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 13.6134934778942,
+       "nmse": 1.0000000031445178,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 36.869326214367796,
+       "nmse": 0.9999999988616471,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 40.93434001981067,
+       "nmse": 0.9999999991196852,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 33.62634427817539,
+       "nmse": 0.9999999994274595,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 10.66255192745366,
+       "nmse": 1.0000000001876272,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.018850183123459593,
+       "nmse": 1.000021387380187,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.1901050615805025,
+       "nmse": 1.0000025865972129,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 1.7142073675031622,
+       "nmse": 1.0000002064020526,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 3.9766819224135257,
+       "nmse": 0.999999985264516,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 15.088421370499088,
+       "nmse": 1.000000003160829,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 40.54384320216266,
+       "nmse": 0.9999999988111482,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 44.270807508379846,
+       "nmse": 0.9999999991152613,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 36.8023945904623,
+       "nmse": 0.9999999994218671,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 11.837861489990443,
+       "nmse": 1.0000000002069311,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.017707511212953726,
+       "nmse": 1.0000125489179608,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.16415921886725726,
+       "nmse": 1.0000018323513875,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 1.411108253990811,
+       "nmse": 1.0000002044791203,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 3.354654634791217,
+       "nmse": 0.9999999848255243,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 12.534154730919207,
+       "nmse": 1.0000000031287606,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 34.20102159441165,
+       "nmse": 0.9999999989089579,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 38.54993371978444,
+       "nmse": 0.9999999991235743,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 31.3306168275683,
+       "nmse": 0.9999999994326038,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 9.801022713911566,
+       "nmse": 1.0000000001688527,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.016390627198963996,
+       "nmse": 0.9999995198818654,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.13102223436211957,
+       "nmse": 1.0000000212128648,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.8425320814071975,
+       "nmse": 1.0000000177470685,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 2.2361691360035,
+       "nmse": 1.0000000025957585,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 7.774262771069719,
+       "nmse": 1.000000000560066,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 22.46798050818218,
+       "nmse": 0.9999999996848236,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 27.89172912881293,
+       "nmse": 0.9999999996889577,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 21.084283893758343,
+       "nmse": 0.9999999997780332,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 5.936039726805951,
+       "nmse": 1.0000000000810951,
+       "values": 2768400
+      }
+     ]
+    },
+    "persistence": {
+     "all": [
+      {
+       "rmse_mm": 0.004561884914759677,
+       "nmse": 0.06301337795107934,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 0.013869886556200904,
+       "nmse": 0.006281621424570676,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 0.035735083274301485,
+       "nmse": 0.0005387855399851049,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 0.06542033399684183,
+       "nmse": 0.0003272578026651538,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 0.21022820816392482,
+       "nmse": 0.00023847497039007195,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 0.5858600953834526,
+       "nmse": 0.00025249770408759727,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 0.7888505098243802,
+       "nmse": 0.00037137600093084387,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 0.5919449159254719,
+       "nmse": 0.0003098869440594411,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 0.15932281119070762,
+       "nmse": 0.0002232716609439478,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 0.004766773269093749,
+       "nmse": 0.06394802435005782,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 0.015217488757934149,
+       "nmse": 0.0064076641720296895,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 0.039777306086901734,
+       "nmse": 0.000538448423160901,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 0.07155707629619579,
+       "nmse": 0.00032379002024263083,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 0.22918389271688722,
+       "nmse": 0.00023071752105272152,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 0.6302821694294215,
+       "nmse": 0.00024166859354450912,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 0.8263965520243313,
+       "nmse": 0.0003484513129743072,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 0.6290459317891293,
+       "nmse": 0.0002921544870531267,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 0.17464544374998384,
+       "nmse": 0.00021765468099821004,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 0.004420019422267512,
+       "nmse": 0.06230727449726048,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.012893471697125233,
+       "nmse": 0.006168932020758392,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 0.03276437457587214,
+       "nmse": 0.0005391172016048791,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 0.06098707558483879,
+       "nmse": 0.0003305064806118442,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.19657821528791125,
+       "nmse": 0.00024596916891491023,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.5542710018911402,
+       "nmse": 0.00026264319807307553,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.7627937929863516,
+       "nmse": 0.0003915317893041639,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.5658610986361592,
+       "nmse": 0.00032619836971345444,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 0.14823037113818455,
+       "nmse": 0.00022873446132740328,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 0.00400823849575682,
+       "nmse": 0.059802006526831264,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 0.009820449748363026,
+       "nmse": 0.00561788392817634,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 0.018633946745973313,
+       "nmse": 0.00048914409424337,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 0.041042994010683474,
+       "nmse": 0.00033687499157310127,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.1372815355380829,
+       "nmse": 0.00031182133406296587,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.41297760601303524,
+       "nmse": 0.00033785078142940816,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.6381195768491393,
+       "nmse": 0.0005234235506256029,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.44602923469212247,
+       "nmse": 0.0004475163839437609,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 0.09876254901180767,
+       "nmse": 0.00027681586890776624,
+       "values": 2768400
+      }
+     ]
+    },
+    "one_step": {
+     "all": [
+      {
+       "rmse_mm": 2.057338064282459e-20,
+       "nmse": 1.2816086629874386e-36,
+       "values": 12000
+      },
+      {
+       "rmse_mm": 1.376110921670894e-05,
+       "nmse": 6.1834780672882204e-09,
+       "values": 24000
+      },
+      {
+       "rmse_mm": 2.468894471660758e-05,
+       "nmse": 2.5717656361581073e-10,
+       "values": 84000
+      },
+      {
+       "rmse_mm": 4.069293310674427e-05,
+       "nmse": 1.2662005124856538e-10,
+       "values": 240000
+      },
+      {
+       "rmse_mm": 0.00015617576812033726,
+       "nmse": 1.3160976915264531e-10,
+       "values": 840000
+      },
+      {
+       "rmse_mm": 0.0017315077424966045,
+       "nmse": 2.2055579507011776e-09,
+       "values": 2400000
+      },
+      {
+       "rmse_mm": 0.012939799010139223,
+       "nmse": 9.99262237284602e-08,
+       "values": 8400000
+      },
+      {
+       "rmse_mm": 0.007358899560768049,
+       "nmse": 4.789238227390356e-08,
+       "values": 23196960
+      },
+      {
+       "rmse_mm": 0.00011208289984864447,
+       "nmse": 1.1049850415546524e-10,
+       "values": 9228000
+      }
+     ],
+     "measured": [
+      {
+       "rmse_mm": 2.330599344030964e-20,
+       "nmse": 1.5286687265905677e-36,
+       "values": 4800
+      },
+      {
+       "rmse_mm": 4.184113556427206e-06,
+       "nmse": 4.844184641760492e-10,
+       "values": 9600
+      },
+      {
+       "rmse_mm": 4.4899955990837724e-06,
+       "nmse": 6.860649076266499e-12,
+       "values": 33600
+      },
+      {
+       "rmse_mm": 4.656304487359276e-06,
+       "nmse": 1.3710112796830852e-12,
+       "values": 96000
+      },
+      {
+       "rmse_mm": 9.69515307149646e-06,
+       "nmse": 4.1287799208696096e-13,
+       "values": 336000
+      },
+      {
+       "rmse_mm": 5.531435886580481e-05,
+       "nmse": 1.86134097615194e-12,
+       "values": 960000
+      },
+      {
+       "rmse_mm": 0.0003754478902227916,
+       "nmse": 7.192244597841806e-11,
+       "values": 3360000
+      },
+      {
+       "rmse_mm": 0.0003563772224771647,
+       "nmse": 9.377082182298445e-11,
+       "values": 9278784
+      },
+      {
+       "rmse_mm": 7.437383764963455e-06,
+       "nmse": 3.947243103424974e-13,
+       "values": 3691200
+      }
+     ],
+     "unmeasured": [
+      {
+       "rmse_mm": 1.852908789708077e-20,
+       "nmse": 1.0949605740400779e-36,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 1.7433942199674774e-05,
+       "nmse": 1.1278762341174877e-08,
+       "values": 14400
+      },
+      {
+       "rmse_mm": 3.166175313707346e-05,
+       "nmse": 5.034418808912755e-10,
+       "values": 50400
+      },
+      {
+       "rmse_mm": 5.239660192923397e-05,
+       "nmse": 2.439554963296392e-10,
+       "values": 144000
+      },
+      {
+       "rmse_mm": 0.000201466590078626,
+       "nmse": 2.583544638894669e-10,
+       "values": 504000
+      },
+      {
+       "rmse_mm": 0.0022349105839708635,
+       "nmse": 4.270140319754039e-09,
+       "values": 1440000
+      },
+      {
+       "rmse_mm": 0.016702395735117902,
+       "nmse": 1.8771987957368978e-07,
+       "values": 5040000
+      },
+      {
+       "rmse_mm": 0.009495841270050095,
+       "nmse": 9.186054172231212e-08,
+       "values": 13918176
+      },
+      {
+       "rmse_mm": 0.00014457092012558134,
+       "nmse": 2.1758006338628544e-10,
+       "values": 5536800
+      }
+     ],
+     "support": [
+      {
+       "rmse_mm": 1.463989012776088e-20,
+       "nmse": 7.97782088107887e-37,
+       "values": 3600
+      },
+      {
+       "rmse_mm": 2.4193669603822778e-05,
+       "nmse": 3.4096790217321096e-08,
+       "values": 7200
+      },
+      {
+       "rmse_mm": 4.4502480430627717e-05,
+       "nmse": 2.789944411241829e-09,
+       "values": 25200
+      },
+      {
+       "rmse_mm": 7.390841421084935e-05,
+       "nmse": 1.092391900397295e-09,
+       "values": 72000
+      },
+      {
+       "rmse_mm": 0.000284704254469751,
+       "nmse": 1.3411256934685438e-09,
+       "values": 252000
+      },
+      {
+       "rmse_mm": 0.0031544236953484094,
+       "nmse": 1.971115058556989e-08,
+       "values": 720000
+      },
+      {
+       "rmse_mm": 0.023592127599139683,
+       "nmse": 7.154566735367736e-07,
+       "values": 2520000
+      },
+      {
+       "rmse_mm": 0.01341510626765719,
+       "nmse": 4.048279823633614e-07,
+       "values": 6959088
+      },
+      {
+       "rmse_mm": 0.000204276242245506,
+       "nmse": 1.184246535524322e-09,
+       "values": 2768400
+      }
+     ]
+    }
+   },
+   "by_contact": {
+    "during": {
+     "model": {
+      "all": {
+       "rmse_mm": 61.651481121424666,
+       "nmse": 0.8079034996632601,
+       "values": 1540480
+      },
+      "measured": {
+       "rmse_mm": 63.91846696868503,
+       "nmse": 0.7344767464433666,
+       "values": 616192
+      },
+      "unmeasured": {
+       "rmse_mm": 60.0926639534676,
+       "nmse": 0.8737908912996833,
+       "values": 924288
+      },
+      "support": {
+       "rmse_mm": 51.0459457581439,
+       "nmse": 1.2035762155466443,
+       "values": 462144
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 68.59046869698957,
+       "nmse": 1.0000000028995464,
+       "values": 1540480
+      },
+      "measured": {
+       "rmse_mm": 74.58256681501094,
+       "nmse": 1.00000000413544,
+       "values": 616192
+      },
+      "unmeasured": {
+       "rmse_mm": 64.2861919723886,
+       "nmse": 1.0000000017905524,
+       "values": 924288
+      },
+      "support": {
+       "rmse_mm": 46.52907903682706,
+       "nmse": 1.0000000012682897,
+       "values": 462144
+      }
+     }
+    },
+    "elsewhere": {
+     "model": {
+      "all": {
+       "rmse_mm": 27.38560758894035,
+       "nmse": 0.8570196780729291,
+       "values": 42884480
+      },
+      "measured": {
+       "rmse_mm": 29.20166917663424,
+       "nmse": 0.8172601987656499,
+       "values": 17153792
+      },
+      "unmeasured": {
+       "rmse_mm": 26.104805111153745,
+       "nmse": 0.8932729932552761,
+       "values": 25730688
+      },
+      "support": {
+       "rmse_mm": 20.1567444231747,
+       "nmse": 1.1538450156524722,
+       "values": 12865344
+      }
+     },
+     "frozen": {
+      "all": {
+       "rmse_mm": 29.581962594012147,
+       "nmse": 0.9999999986289089,
+       "values": 42884480
+      },
+      "measured": {
+       "rmse_mm": 32.30185786006602,
+       "nmse": 0.9999999983912115,
+       "values": 17153792
+      },
+      "unmeasured": {
+       "rmse_mm": 27.6202975614182,
+       "nmse": 0.9999999988456454,
+       "values": 25730688
+      },
+      "support": {
+       "rmse_mm": 18.7649170914103,
+       "nmse": 0.9999999994123238,
+       "values": 12865344
+      }
+     }
+    }
+   },
+   "one_step_rms_mm": 0.00548259951432643,
+   "damping": {
+    "alpha_error": 0.0,
+    "beta_error": 0.0
+   },
+   "ran_away": [
+    {
+     "run": "1span/both/design/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/elcentro_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/kerncounty_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/landers_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/hectormine_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/design/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed0/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed1/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed2/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed3/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    },
+    {
+     "run": "1span/both/seed4/lomaprieta_recorded.h5",
+     "at_step": null,
+     "at_s": null
+    }
+   ],
+   "force": {
+    "scalar": "difference",
+    "rollout": {
+     "rmse_kn": 175.80679017058026,
+     "true_rms_kn": 175.80679017058026,
+     "values": 4441296
+    },
+    "during_contact": {
+     "rmse_kn": 939.7380267631822,
+     "true_rms_kn": 939.7380267631822,
+     "values": 154048
+    },
+    "elsewhere": {
+     "rmse_kn": 16.94317632210202,
+     "true_rms_kn": 16.94317632210202,
+     "values": 4287248
+    }
+   }
+  }
+ },
+ "damping_beyond_the_fit": {
+  "scales": {
+   "rayleigh_alpha": {
+    "mean": 0.28586033088707713,
+    "std": 0.06025070554758911,
+    "centred": true,
+    "unit": "1/s",
+    "samples": 288,
+    "low": 0.22792264274715854,
+    "high": 0.3536812975391244
+   },
+   "rayleigh_beta": {
+    "mean": 0.0011589454074498499,
+    "std": 0.0004895940140571697,
+    "centred": true,
+    "unit": "s",
+    "samples": 288,
+    "low": 0.0006283120531631726,
+    "high": 0.001633010253690386
+   }
+  },
+  "beyond": {
+   "1span/both/design/elcentro_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/design/kerncounty_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/design/landers_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/design/hectormine_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/design/lomaprieta_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed0/elcentro_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed0/kerncounty_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed0/landers_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed0/hectormine_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed0/lomaprieta_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed1/elcentro_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed1/kerncounty_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed1/landers_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed1/hectormine_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed1/lomaprieta_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed2/elcentro_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed2/kerncounty_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed2/landers_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed2/hectormine_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed2/lomaprieta_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed3/elcentro_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed3/kerncounty_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed3/landers_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed3/hectormine_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed3/lomaprieta_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed4/elcentro_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed4/kerncounty_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed4/landers_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed4/hectormine_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   },
+   "1span/both/seed4/lomaprieta_recorded.h5": {
+    "rayleigh_alpha": 0.0,
+    "rayleigh_beta": 0.0
+   }
+  }
+ },
+ "schedule": [
+  {
+   "run": "p2b_unseen_structure_hybrid_r0",
+   "began": 0.0,
+   "ended": 9368.0,
+   "status": 0
+  },
+  {
+   "run": "p2b_unseen_structure_black_box_r0",
+   "began": 30.0,
+   "ended": 7054.0,
+   "status": 0
+  }
+ ],
+ "histories": {
+  "unit": "1span/both/seed1/lomaprieta_recorded.h5",
+  "stretch_s": [1.8975, 7.8975],
+  "joints": {
+   "joint 5, without a sensor": [5, 1],
+   "joint 10, on a bearing": [10, 1]
+  }
+ }
+}

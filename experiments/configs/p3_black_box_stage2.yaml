@@ -1,0 +1,11 @@
+# Package 3, the stage-2 pair: one black box and one hybrid run in stage 2 (design masses, EA,
+# alpha and beta; the hybrid estimates the damping pair only), beside the stage-1 comparison. The
+# two stage-2 runs train and validate on five versions of the 2-span and are scored once more on
+# variant 4, which they never see: variant 4 leaves training and validation
+# (`experiment.held_back_versions` of the baseline), and Loma Prieta as recorded on it is scored
+# at the end of the run.
+base: p3_black_box.yaml
+overrides:
+  experiment.name: p3_black_box_stage2
+  graph.parameter_source: design
+  experiment.hold_back_variants: true

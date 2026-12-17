@@ -1,0 +1,712 @@
+{
+ "config": "experiments/configs/p3_hybrid.yaml",
+ "stage": "as_built",
+ "units": 6,
+ "sizes_mm": [0.1, 0.5, 1.0, 5.0],
+ "smoothings_s": [null, 0.1, 1.0],
+ "draws": 4,
+ "events": [
+  {
+   "run": "2span/both/design/lomaprieta_recorded.h5",
+   "bridge": "2span",
+   "version": "design",
+   "record": "lomaprieta",
+   "joints": {
+    "boundary": 12,
+    "interior": 20
+   },
+   "steps": 26653,
+   "draws": 4,
+   "exact": {
+    "interior_rmse_mm": 1.9174527595473177e-06,
+    "interior_rms_mm": 15.466613304859631
+   },
+   "noise": [
+    {
+     "smoothing_s": null,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000019108373455,
+     "interior_rmse_mm": 0.0780950009886969,
+     "reaches": 0.7809485176213766
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000009554186728,
+     "interior_rmse_mm": 0.3904748360469213,
+     "reaches": 0.7809481798288955
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000019108373457,
+     "interior_rmse_mm": 0.7809496298908672,
+     "reaches": 0.7809481376260008
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.000009554186727,
+     "interior_rmse_mm": 3.9047479806594145,
+     "reaches": 0.7809481038670812
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000001933277336,
+     "interior_rmse_mm": 0.2011288932626831,
+     "reaches": 2.011288543788975
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000000966638668,
+     "interior_rmse_mm": 1.0056442946536863,
+     "reaches": 2.011288200469583
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000001933277336,
+     "interior_rmse_mm": 2.011288546400664,
+     "reaches": 2.0112881575628827
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.000000966638668,
+     "interior_rmse_mm": 10.056442560383065,
+     "reaches": 2.0112881232388387
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000022051223854,
+     "interior_rmse_mm": 0.12983314470932406,
+     "reaches": 1.298328584119816
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000011025611927,
+     "interior_rmse_mm": 0.6491657816897994,
+     "reaches": 1.298328700405918
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000022051223854,
+     "interior_rmse_mm": 1.2983315779281361,
+     "reaches": 1.2983287149544231
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.0000110256119275,
+     "interior_rmse_mm": 6.491657947845024,
+     "reaches": 1.298328726595266
+    }
+   ]
+  },
+  {
+   "run": "2span/both/seed0/lomaprieta_recorded.h5",
+   "bridge": "2span",
+   "version": 0,
+   "record": "lomaprieta",
+   "joints": {
+    "boundary": 12,
+    "interior": 20
+   },
+   "steps": 26653,
+   "draws": 4,
+   "exact": {
+    "interior_rmse_mm": 1.8406787882730651e-06,
+    "interior_rms_mm": 14.792735968782779
+   },
+   "noise": [
+    {
+     "smoothing_s": null,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000016587299637,
+     "interior_rmse_mm": 0.08073673474062122,
+     "reaches": 0.8073660082040227
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000008293649818,
+     "interior_rmse_mm": 0.4036838508175109,
+     "reaches": 0.8073663624322448
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000016587299636,
+     "interior_rmse_mm": 0.8073677459324944,
+     "reaches": 0.8073664067296439
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.0000082936498185,
+     "interior_rmse_mm": 4.0368389068674535,
+     "reaches": 0.8073664421705814
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.09999980673401426,
+     "interior_rmse_mm": 0.20989159760697437,
+     "reaches": 2.0989200325682345
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.49999903367007137,
+     "interior_rmse_mm": 1.0494578689888405,
+     "reaches": 2.0989197944757114
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 0.9999980673401427,
+     "interior_rmse_mm": 2.0989157082234375,
+     "reaches": 2.0989197647214106
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 4.999990336700714,
+     "interior_rmse_mm": 10.49457842210603,
+     "reaches": 2.098919740919133
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.099999548153933,
+     "interior_rmse_mm": 0.13220682250595475,
+     "reaches": 1.3220741987998177
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.49999774076966497,
+     "interior_rmse_mm": 0.6610341118735962,
+     "reaches": 1.3220741974874566
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 0.9999954815393299,
+     "interior_rmse_mm": 1.32206822359468,
+     "reaches": 1.3220741973349435
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 4.999977407696649,
+     "interior_rmse_mm": 6.6103411173725775,
+     "reaches": 1.3220741972147787
+    }
+   ]
+  },
+  {
+   "run": "2span/both/seed1/lomaprieta_recorded.h5",
+   "bridge": "2span",
+   "version": 1,
+   "record": "lomaprieta",
+   "joints": {
+    "boundary": 12,
+    "interior": 20
+   },
+   "steps": 26653,
+   "draws": 4,
+   "exact": {
+    "interior_rmse_mm": 1.818861761140395e-06,
+    "interior_rms_mm": 13.63475080940506
+   },
+   "noise": [
+    {
+     "smoothing_s": null,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.09999971036678655,
+     "interior_rmse_mm": 0.07783803999166078,
+     "reaches": 0.7783826543713026
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.49999855183393266,
+     "interior_rmse_mm": 0.3891902598281184,
+     "reaches": 0.7783827741112785
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 0.9999971036678653,
+     "interior_rmse_mm": 0.7783805346428232,
+     "reaches": 0.7783827890979084
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 4.999985518339328,
+     "interior_rmse_mm": 3.8919027331757263,
+     "reaches": 0.778382801090265
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000001841241023,
+     "interior_rmse_mm": 0.2186108721692323,
+     "reaches": 2.1861083191770914
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000000920620511,
+     "interior_rmse_mm": 1.0930543729889137,
+     "reaches": 2.1861083434625916
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000001841241022,
+     "interior_rmse_mm": 2.186108749020332,
+     "reaches": 2.1861083465050952
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.0000009206205105,
+     "interior_rmse_mm": 10.930543757277107,
+     "reaches": 2.1861083489401847
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000015775401465,
+     "interior_rmse_mm": 0.13563914280396264,
+     "reaches": 1.3563892882810697
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000007887700733,
+     "interior_rmse_mm": 0.6781956770782811,
+     "reaches": 1.3563892143981222
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000015775401465,
+     "interior_rmse_mm": 1.3563913449321545,
+     "reaches": 1.356389205173729
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.000007887700733,
+     "interior_rmse_mm": 6.781956687771921,
+     "reaches": 1.3563891977959703
+    }
+   ]
+  },
+  {
+   "run": "2span/both/seed2/lomaprieta_recorded.h5",
+   "bridge": "2span",
+   "version": 2,
+   "record": "lomaprieta",
+   "joints": {
+    "boundary": 12,
+    "interior": 20
+   },
+   "steps": 26653,
+   "draws": 4,
+   "exact": {
+    "interior_rmse_mm": 1.8396724235832755e-06,
+    "interior_rms_mm": 15.074779939598237
+   },
+   "noise": [
+    {
+     "smoothing_s": null,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.100000537439078,
+     "interior_rmse_mm": 0.08548302827474509,
+     "reaches": 0.8548256885801517
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.50000268719539,
+     "interior_rmse_mm": 0.4274148289380433,
+     "reaches": 0.8548250637121456
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.00000537439078,
+     "interior_rmse_mm": 0.8548295797849474,
+     "reaches": 0.8548249856214263
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.0000268719539,
+     "interior_rmse_mm": 4.274147586574401,
+     "reaches": 0.8548249231516946
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.09999973331406116,
+     "interior_rmse_mm": 0.2112428189204706,
+     "reaches": 2.1124338227686783
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.4999986665703058,
+     "interior_rmse_mm": 1.05621397455231,
+     "reaches": 2.1124335826679523
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 0.9999973331406116,
+     "interior_rmse_mm": 2.112427919099313,
+     "reaches": 2.1124335526625653
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 4.999986665703058,
+     "interior_rmse_mm": 10.562139475481098,
+     "reaches": 2.112433528659408
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.1000003070669241,
+     "interior_rmse_mm": 0.13159835214768442,
+     "reaches": 1.3159794805391316
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000015353346206,
+     "interior_rmse_mm": 0.6579917235726475,
+     "reaches": 1.3159794062078103
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.000003070669241,
+     "interior_rmse_mm": 1.3159834378654238,
+     "reaches": 1.3159793969279678
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.000015353346206,
+     "interior_rmse_mm": 6.579917152216894,
+     "reaches": 1.3159793895059455
+    }
+   ]
+  },
+  {
+   "run": "2span/both/seed3/lomaprieta_recorded.h5",
+   "bridge": "2span",
+   "version": 3,
+   "record": "lomaprieta",
+   "joints": {
+    "boundary": 12,
+    "interior": 20
+   },
+   "steps": 26653,
+   "draws": 4,
+   "exact": {
+    "interior_rmse_mm": 2.0569871366796862e-06,
+    "interior_rms_mm": 16.456347650952118
+   },
+   "noise": [
+    {
+     "smoothing_s": null,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000034335217889,
+     "interior_rmse_mm": 0.08081015503693241,
+     "reaches": 0.80809877574457
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000017167608943,
+     "interior_rmse_mm": 0.4040511345972702,
+     "reaches": 0.8080994945673184
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000034335217887,
+     "interior_rmse_mm": 0.8081023590712179,
+     "reaches": 0.8080995844436872
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.000017167608944,
+     "interior_rmse_mm": 4.040512154881579,
+     "reaches": 0.8080996563485382
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000019113293841,
+     "interior_rmse_mm": 0.2010394290592545,
+     "reaches": 2.010390448074208
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.500000955664692,
+     "interior_rmse_mm": 1.0051972100246938,
+     "reaches": 2.0103905775308033
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.000001911329384,
+     "interior_rmse_mm": 2.0103944362409587,
+     "reaches": 2.0103905937223434
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.000009556646921,
+     "interior_rmse_mm": 10.051972245978677,
+     "reaches": 2.010390606677095
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.09999969352381569,
+     "interior_rmse_mm": 0.13487826252223914,
+     "reaches": 1.3487867589325848
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.49999846761907846,
+     "interior_rmse_mm": 0.6743913990235717,
+     "reaches": 1.3487869317578662
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 0.9999969352381569,
+     "interior_rmse_mm": 1.3487828196643523,
+     "reaches": 1.3487869533751415
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 4.999984676190785,
+     "interior_rmse_mm": 6.7439141848018895,
+     "reaches": 1.34878697067122
+    }
+   ]
+  },
+  {
+   "run": "2span/both/seed4/lomaprieta_recorded.h5",
+   "bridge": "2span",
+   "version": 4,
+   "record": "lomaprieta",
+   "joints": {
+    "boundary": 12,
+    "interior": 20
+   },
+   "steps": 26653,
+   "draws": 4,
+   "exact": {
+    "interior_rmse_mm": 1.7659711803867101e-06,
+    "interior_rms_mm": 14.231598779850454
+   },
+   "noise": [
+    {
+     "smoothing_s": null,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000016124817657,
+     "interior_rmse_mm": 0.07714895537272128,
+     "reaches": 0.7714883097163809
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000008062408827,
+     "interior_rmse_mm": 0.38574484728180336,
+     "reaches": 0.771488450552548
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000016124817654,
+     "interior_rmse_mm": 0.7714897121863378,
+     "reaches": 0.7714884681752506
+    },
+    {
+     "smoothing_s": null,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.000008062408827,
+     "interior_rmse_mm": 3.8574486314371783,
+     "reaches": 0.7714884822763258
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000021589601023,
+     "interior_rmse_mm": 0.20155117331262293,
+     "reaches": 2.015507381726206
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000010794800511,
+     "interior_rmse_mm": 1.0077559447271283,
+     "reaches": 2.015507538053896
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000021589601022,
+     "interior_rmse_mm": 2.015511909002219,
+     "reaches": 2.015507557601816
+    },
+    {
+     "smoothing_s": 0.1,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.000010794800511,
+     "interior_rmse_mm": 10.077559623208524,
+     "reaches": 2.015507573241268
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.1,
+     "boundary_rmse_mm": 0.10000004783191219,
+     "interior_rmse_mm": 0.13544332375820417,
+     "reaches": 1.3544325897310348
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 0.5,
+     "boundary_rmse_mm": 0.5000002391595608,
+     "interior_rmse_mm": 0.6772166673300106,
+     "reaches": 1.3544326868089682
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 1.0,
+     "boundary_rmse_mm": 1.0000004783191216,
+     "interior_rmse_mm": 1.35443334680513,
+     "reaches": 1.3544326989540711
+    },
+    {
+     "smoothing_s": 1.0,
+     "size_mm": 5.0,
+     "boundary_rmse_mm": 5.0000023915956096,
+     "interior_rmse_mm": 6.772166782614373,
+     "reaches": 1.3544327086718106
+    }
+   ]
+  }
+ ],
+ "exact": {
+  "interior_rmse_mm": 1.875598860335353e-06,
+  "interior_rms_mm": 14.969671373957548
+ },
+ "noise": [
+  {
+   "smoothing_s": null,
+   "size_mm": 0.1,
+   "boundary_rmse_mm": 0.10000018489413809,
+   "interior_rmse_mm": 0.08006830477885891,
+   "reaches": 0.8006815673753063
+  },
+  {
+   "smoothing_s": null,
+   "size_mm": 0.5,
+   "boundary_rmse_mm": 0.5000009244706904,
+   "interior_rmse_mm": 0.4003415520760039,
+   "reaches": 0.8006816237386207
+  },
+  {
+   "smoothing_s": null,
+   "size_mm": 1.0,
+   "boundary_rmse_mm": 1.0000018489413809,
+   "interior_rmse_mm": 0.8006831112172054,
+   "reaches": 0.8006816308038053
+  },
+  {
+   "smoothing_s": null,
+   "size_mm": 5.0,
+   "boundary_rmse_mm": 5.000009244706904,
+   "interior_rmse_mm": 4.003415584362628,
+   "reaches": 0.800681636459115
+  },
+  {
+   "smoothing_s": 0.1,
+   "size_mm": 0.1,
+   "boundary_rmse_mm": 0.09999999747052818,
+   "interior_rmse_mm": 0.2073488541594033,
+   "reaches": 2.0734885940423426
+  },
+  {
+   "smoothing_s": 0.1,
+   "size_mm": 0.5,
+   "boundary_rmse_mm": 0.4999999873526409,
+   "interior_rmse_mm": 1.0367442278334758,
+   "reaches": 2.073488508115259
+  },
+  {
+   "smoothing_s": 0.1,
+   "size_mm": 1.0,
+   "boundary_rmse_mm": 0.9999999747052818,
+   "interior_rmse_mm": 2.0734884449337008,
+   "reaches": 2.073488497382008
+  },
+  {
+   "smoothing_s": 0.1,
+   "size_mm": 5.0,
+   "boundary_rmse_mm": 4.999999873526409,
+   "interior_rmse_mm": 10.36744218174161,
+   "reaches": 2.073488488796629
+  },
+  {
+   "smoothing_s": 1.0,
+   "size_mm": 0.1,
+   "boundary_rmse_mm": 0.09999999580752976,
+   "interior_rmse_mm": 0.13328442793671283,
+   "reaches": 1.3328443352462305
+  },
+  {
+   "smoothing_s": 1.0,
+   "size_mm": 0.5,
+   "boundary_rmse_mm": 0.4999999790376488,
+   "interior_rmse_mm": 0.6664221594282099,
+   "reaches": 1.3328443747355236
+  },
+  {
+   "smoothing_s": 1.0,
+   "size_mm": 1.0,
+   "boundary_rmse_mm": 0.9999999580752976,
+   "interior_rmse_mm": 1.3328443238044583,
+   "reaches": 1.3328443796835623
+  },
+  {
+   "smoothing_s": 1.0,
+   "size_mm": 5.0,
+   "boundary_rmse_mm": 4.999999790376488,
+   "interior_rmse_mm": 6.664221638823947,
+   "reaches": 1.3328443836438937
+  }
+ ]
+}

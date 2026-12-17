@@ -1,0 +1,6 @@
+# Package 3: the hybrid in the shared setup, three repetitions (the list names them).
+# Its learning rate is the falling one of the setup, as the black box's.
+base: p3_setup.yaml
+overrides:
+  experiment.name: p3_hybrid
+  model.rung: full_physics

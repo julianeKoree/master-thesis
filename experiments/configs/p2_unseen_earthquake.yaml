@@ -1,0 +1,18 @@
+# Package 2: the side studies, on the black box only, one series each, one change from
+# the black box of package 1 cut after its eighth epoch (p2_setup.yaml).
+# The unseen earthquake, one fold: trained on the synthetic runs of three of the four training
+# records, tested on the fourth as recorded, on the 2-span in all its versions. Validation stays
+# Loma Prieta. The normaliser is fitted on the model's own training set, so that it never sees
+# the record it is tested on.
+# The record held out is Hector Mine. It lies in the middle of the four records by contact
+# (12.5 % of steps on the design 2-span, between El Centro's 4.6 % and Kern County's 20.0 %;
+# Landers 14.6 %), so the test asks for an earthquake of a kind the model has seen.
+base: p2_setup.yaml
+overrides:
+  experiment.name: p2_unseen_earthquake
+  data.normaliser_fit: training_set
+  experiment.train.records: [elcentro, kerncounty, landers]
+  experiment.test.bridges: [2span]
+  experiment.test.versions: [design, 0, 1, 2, 3, 4]
+  experiment.test.records: [hectormine]
+  experiment.test.modes: [both]

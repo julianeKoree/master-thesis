@@ -1,0 +1,3184 @@
+{
+ "runs": {
+  "what": "the runs that scripts/figures/package_4s.py boundary-zone reads (in the runs directory): the six stage-1 runs of package 3b, and what each is called in a figure",
+  "folder": "experiments",
+  "runs": {
+   "the black box, repetition 0": "p3b_black_box_r0",
+   "the black box, repetition 1": "p3b_black_box_r1",
+   "the black box, repetition 2": "p3b_black_box_r2",
+   "the hybrid, repetition 0": "p3b_hybrid_r0",
+   "the hybrid, repetition 1": "p3b_hybrid_r1",
+   "the hybrid, repetition 2": "p3b_hybrid_r2"
+  },
+  "processes": 6,
+  "looks": {
+   "the black box, repetition 0": {
+    "colour": "AQUA",
+    "line": "-"
+   },
+   "the black box, repetition 1": {
+    "colour": "AQUA",
+    "line": "--"
+   },
+   "the black box, repetition 2": {
+    "colour": "AQUA",
+    "line": ":"
+   },
+   "the hybrid, repetition 0": {
+    "colour": "ORANGE",
+    "line": "-"
+   },
+   "the hybrid, repetition 1": {
+    "colour": "ORANGE",
+    "line": "--"
+   },
+   "the hybrid, repetition 2": {
+    "colour": "ORANGE",
+    "line": ":"
+   }
+  },
+  "titles": {
+   "boundary_zone": "The split with each run's own boundary zone, on its validation events"
+  }
+ },
+ "with_the_boundary_of": {
+  "the black box, repetition 0": {
+   "run": "p3b_black_box_r0",
+   "units": 6,
+   "events": [
+    {
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.47397781583556314,
+       "nmse": 0.0006238614860264714,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.39871147086102215,
+       "nmse": 0.00039719822625439963,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.4965376933059712,
+       "nmse": 0.0007110743627675206,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5491015310828157,
+       "nmse": 0.0018506786521377727,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.7761048504015009,
+       "nmse": 0.0016726802921372145,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.7609304114699252,
+       "nmse": 0.0014467041345760912,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.7810974894696041,
+       "nmse": 0.00175962879360857,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5491015310828157,
+       "nmse": 0.0018506786521377727,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.5491015310828157,
+        "nmse": 0.0018506786521377727,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.42254047969905334,
+        "nmse": 0.0003731921376551308,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.8847793438164582,
+        "nmse": 0.0016363107872549695,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.3987675027690886,
+       "nmse": 0.00048783665421633536,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3474035318026146,
+       "nmse": 0.00033092144198584785,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.4144767267892735,
+       "nmse": 0.0005487735325166624,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.447616907524742,
+       "nmse": 0.0014327990046069956,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.6606796331284104,
+       "nmse": 0.0013391115291848464,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.6398979541103442,
+       "nmse": 0.0011227366319932726,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.6674630873309674,
+       "nmse": 0.0014231391425053536,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.447616907524742,
+       "nmse": 0.0014327990046069956,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.447616907524742,
+        "nmse": 0.0014327990046069956,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.3663445051891786,
+        "nmse": 0.00030666813414703626,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.7603812114116822,
+        "nmse": 0.0013211497328611697,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.29977501083144614,
+       "nmse": 0.00031720871508695637,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.2868875245119616,
+       "nmse": 0.00026216438899860547,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.3039494348052941,
+       "nmse": 0.0003383019273504934,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.2963605366917581,
+       "nmse": 0.0006467549841234938,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.5779168500726947,
+       "nmse": 0.001178921723766886,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.5947725558939543,
+       "nmse": 0.0011268139501783006,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.5721879496421768,
+       "nmse": 0.001198889637028648,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.2963605366917581,
+       "nmse": 0.0006467549841234938,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.2963605366917581,
+        "nmse": 0.0006467549841234938,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.301805153642965,
+        "nmse": 0.0002449882137861557,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.6940337717516177,
+        "nmse": 0.0012955467695458056,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.4296473717545121,
+       "nmse": 0.0005432840807289021,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.36976093105616115,
+       "nmse": 0.00036001201442765324,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.44783341772237906,
+       "nmse": 0.0006143539894420195,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.488288239480919,
+       "nmse": 0.0016043612286991593,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.7233454009551011,
+       "nmse": 0.0015399056404324558,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.7141978218080016,
+       "nmse": 0.0013431112713180894,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.726368994303467,
+       "nmse": 0.0016162192769318896,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.488288239480919,
+       "nmse": 0.0016043612286991593,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.488288239480919,
+        "nmse": 0.0016043612286991593,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.3902559923943138,
+        "nmse": 0.0003351069978706365,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.8331329231541679,
+        "nmse": 0.001527259833890544,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.5445640917338058,
+       "nmse": 0.0007429585612398495,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.4472307191353124,
+       "nmse": 0.00044676930270424217,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.5733483187630276,
+       "nmse": 0.0008583750863969287,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.6447163320620952,
+       "nmse": 0.002570198296189061,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.8518649554172001,
+       "nmse": 0.0018180595091710126,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.8215409281066739,
+       "nmse": 0.0015075734517332815,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.8617358668249062,
+       "nmse": 0.0019390470900048267,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.6447163320620952,
+       "nmse": 0.002570198296189061,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.6447163320620952,
+        "nmse": 0.002570198296189061,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.47443080708657903,
+        "nmse": 0.000415590063770435,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.9548207969730006,
+        "nmse": 0.0016833062308326287,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.31095882783782,
+       "nmse": 0.0003075457351556979,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.28994794898545556,
+       "nmse": 0.0002425037396617695,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.3176537723792009,
+       "nmse": 0.0003322979380259342,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.31772468723927283,
+       "nmse": 0.0006180923772363462,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.5438525836826208,
+       "nmse": 0.0009407328722534202,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.5459367870182337,
+       "nmse": 0.0008597319709782308,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.5431560720128411,
+       "nmse": 0.0009715583524037431,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.31772468723927283,
+       "nmse": 0.0006180923772363462,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.31772468723927283,
+        "nmse": 0.0006180923772363462,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.306827707431479,
+        "nmse": 0.00023241709337306994,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.642395225944623,
+        "nmse": 0.0010187873055981303,
+        "values": 1066160
+       }
+      }
+     }
+    }
+   ],
+   "pooled": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.41860439855939474,
+      "nmse": 0.0005197890889424754,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.3611954175651484,
+      "nmse": 0.00034743269299547996,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.43606438374129586,
+      "nmse": 0.0005863078940488568,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.47341604070345344,
+      "nmse": 0.001474142656558515,
+      "values": 3838176
+     }
+    },
+    "split": {
+     "all": {
+      "rmse_mm": 0.6973165596502159,
+      "nmse": 0.0014423795009190334,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.6862086510516174,
+      "nmse": 0.001254003061472105,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.7009800816646105,
+      "nmse": 0.0015150810423579587,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.47341604070345344,
+      "nmse": 0.001474142656558515,
+      "values": 3838176
+     }
+    },
+    "zones": {
+     "boundary": {
+      "model": {
+       "rmse_mm": 0.47341604070345344,
+       "nmse": 0.001474142656558515,
+       "values": 3838176
+      }
+     },
+     "interior": {
+      "model": {
+       "rmse_mm": 0.3819604422345798,
+       "nmse": 0.0003255356384458062,
+       "values": 6396960
+      },
+      "split": {
+       "rmse_mm": 0.8022013253683022,
+       "nmse": 0.0014359142842624388,
+       "values": 6396960
+      }
+     }
+    }
+   }
+  },
+  "the black box, repetition 1": {
+   "run": "p3b_black_box_r1",
+   "units": 6,
+   "events": [
+    {
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.4023097096896558,
+       "nmse": 0.0004494622001608858,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3554252583257096,
+       "nmse": 0.00031563591573397485,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.4167674394617072,
+       "nmse": 0.0005009543354993314,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.4379963179377602,
+       "nmse": 0.0011775154798200596,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.6629237038939318,
+       "nmse": 0.0012203916881232645,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.6508547158494421,
+       "nmse": 0.0010584197897289247,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.6668981650382962,
+       "nmse": 0.0012827133684184487,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.4379963179377602,
+       "nmse": 0.0011775154798200596,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.4379963179377602,
+        "nmse": 0.0011775154798200596,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.3792894663719241,
+        "nmse": 0.00030070275479849077,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.7668403189575375,
+        "nmse": 0.0012291523669700286,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.368591888305306,
+       "nmse": 0.00041679879812169543,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3279157931114227,
+       "nmse": 0.0002948364116491672,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.3811872475682571,
+       "nmse": 0.00046416200144692353,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3944667526411162,
+       "nmse": 0.001112738503415391,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.5805489908205189,
+       "nmse": 0.0010339812422116568,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.5645831985929468,
+       "nmse": 0.0008740018445703217,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.5857742269388577,
+       "nmse": 0.0010961080745694413,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3944667526411162,
+       "nmse": 0.001112738503415391,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.3944667526411162,
+        "nmse": 0.001112738503415391,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.35215558612013714,
+        "nmse": 0.0002833729887088667,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.6677551930347081,
+        "nmse": 0.0010188818719022543,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.3836605108128112,
+       "nmse": 0.0005195752526135167,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3527112349662073,
+       "nmse": 0.00039626796082160805,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.39343628664931324,
+       "nmse": 0.0005668271142356189,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3965229046319262,
+       "nmse": 0.0011578054691328945,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.6616585117062723,
+       "nmse": 0.0015453329452236428,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.6620580565843606,
+       "nmse": 0.001396183568958707,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.6615252764546434,
+       "nmse": 0.0016024875999555543,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3965229046319262,
+       "nmse": 0.0011578054691328945,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.3965229046319262,
+        "nmse": 0.0011578054691328945,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.37573178166451626,
+        "nmse": 0.0003797062554098566,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.7785428244115613,
+        "nmse": 0.001630260104838989,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.4574554384382638,
+       "nmse": 0.0006158858846836224,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.4043732778109766,
+       "nmse": 0.0004305661144202655,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.47382984457129873,
+       "nmse": 0.0006877498594898197,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.49494244251769126,
+       "nmse": 0.001648386404621048,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.7298572136694095,
+       "nmse": 0.0015677559952527126,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.7061195594639941,
+       "nmse": 0.0013128993527292499,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.737600021945831,
+       "nmse": 0.0016665852313966533,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.49494244251769126,
+       "nmse": 0.001648386404621048,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.49494244251769126,
+        "nmse": 0.001648386404621048,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.43340968171876804,
+        "nmse": 0.00041331536782593506,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.8398366930000211,
+        "nmse": 0.0015519367841387265,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.4788934758060939,
+       "nmse": 0.0005745719639010989,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.4196828304078917,
+       "nmse": 0.0003934254740300399,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.4970654438935878,
+       "nmse": 0.0006451595959735369,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5281451710758176,
+       "nmse": 0.0017247887628070648,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.8171488815931894,
+       "nmse": 0.0016728961095967155,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.8103997282612333,
+       "nmse": 0.0014669612627074297,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.8193862457535153,
+       "nmse": 0.0017531430589770869,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5281451710758176,
+       "nmse": 0.0017247887628070648,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.5281451710758176,
+        "nmse": 0.0017247887628070648,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.44674371269555013,
+        "nmse": 0.000368498979595954,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.9492150854595484,
+        "nmse": 0.0016635990154134802,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.3210695774057962,
+       "nmse": 0.00032787042273345416,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.30355978231135455,
+       "nmse": 0.00026580725082261275,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.3266976954847958,
+       "nmse": 0.0003514890126958562,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.31229341729497023,
+       "nmse": 0.0005971413228517183,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.562804508053844,
+       "nmse": 0.0010074397039412444,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.5679337263314138,
+       "nmse": 0.0009304085178057095,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.5610843488692919,
+       "nmse": 0.0010367544802189752,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.31229341729497023,
+       "nmse": 0.0005971413228517183,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.31229341729497023,
+        "nmse": 0.0005971413228517183,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.32622196517922614,
+        "nmse": 0.0002627273676936989,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.6695386140960838,
+        "nmse": 0.0011067006712804498,
+        "values": 1066160
+       }
+      }
+     }
+    }
+   ],
+   "pooled": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.40550351068231955,
+      "nmse": 0.0004877629638274286,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.3628730412239859,
+      "nmse": 0.000350667589500063,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.41875034115631854,
+      "nmse": 0.0005406732166542103,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.43322583198332326,
+      "nmse": 0.0012344749004650987,
+      "values": 3838176
+     }
+    },
+    "split": {
+     "all": {
+      "rmse_mm": 0.6747184246484523,
+      "nmse": 0.001350407133005216,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.6656560909976152,
+      "nmse": 0.001180010955885789,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.6777122739427924,
+      "nmse": 0.0014161694160606433,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.43322583198332326,
+      "nmse": 0.0012344749004650987,
+      "values": 3838176
+     }
+    },
+    "zones": {
+     "boundary": {
+      "model": {
+       "rmse_mm": 0.43322583198332326,
+       "nmse": 0.0012344749004650987,
+       "values": 3838176
+      }
+     },
+     "interior": {
+      "model": {
+       "rmse_mm": 0.3879203302000451,
+       "nmse": 0.0003357738319784707,
+       "values": 6396960
+      },
+      "split": {
+       "rmse_mm": 0.7847172428318095,
+       "nmse": 0.0013740045050472727,
+       "values": 6396960
+      }
+     }
+    }
+   }
+  },
+  "the black box, repetition 2": {
+   "run": "p3b_black_box_r2",
+   "units": 6,
+   "events": [
+    {
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.3722348298535168,
+       "nmse": 0.00038477439110398335,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3426107192970565,
+       "nmse": 0.00029328627043774275,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.38159881605645296,
+       "nmse": 0.000419976135749139,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.36920288941727836,
+       "nmse": 0.0008366732584450698,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.55355188114093,
+       "nmse": 0.0008509201473925614,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.5519761023987779,
+       "nmse": 0.0007612554074980679,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.5540761448391076,
+       "nmse": 0.0008854203125993102,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.36920288941727836,
+       "nmse": 0.0008366732584450698,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.36920288941727836,
+        "nmse": 0.0008366732584450698,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.3740421975623637,
+        "nmse": 0.0002924401804854631,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.639128337699886,
+        "nmse": 0.0008538311421743727,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.4147217150787742,
+       "nmse": 0.0005276530623483702,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.36347282970702605,
+       "nmse": 0.0003622432933739131,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.43045088991904257,
+       "nmse": 0.0005918887398101333,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.4469136300377554,
+       "nmse": 0.0014283002304414823,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.6800048245177747,
+       "nmse": 0.0014185965495134372,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.6600558936083186,
+       "nmse": 0.0011945872521054524,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.686525664191981,
+       "nmse": 0.0015055889264809518,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.4469136300377554,
+       "nmse": 0.0014283002304414823,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.4469136300377554,
+        "nmse": 0.0014283002304414823,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.394146528469418,
+        "nmse": 0.00035498066489192344,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.787408040700503,
+        "nmse": 0.0014167361563324472,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.3198400905765216,
+       "nmse": 0.0003610938199163088,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3144850481477159,
+       "nmse": 0.00031502888594887266,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.32160529050971726,
+       "nmse": 0.0003787460921690629,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.28705738147717347,
+       "nmse": 0.0006067872922019761,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.5425001211155942,
+       "nmse": 0.0010388526094795524,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.5603869535870218,
+       "nmse": 0.0010002911000357743,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.5364053156246665,
+       "nmse": 0.0010536295385783741,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.28705738147717347,
+       "nmse": 0.0006067872922019761,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.28705738147717347,
+        "nmse": 0.0006067872922019761,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.33798687771521124,
+        "nmse": 0.00030724977007565363,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.6491910705642647,
+        "nmse": 0.0011335402959756066,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.4722146045685778,
+       "nmse": 0.000656268395554417,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.4179041236114998,
+       "nmse": 0.00045986278384054744,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.4889794387428908,
+       "nmse": 0.0007324312782945763,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5029290691936554,
+       "nmse": 0.0017020139152980579,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.7892807618943194,
+       "nmse": 0.0018334357497813317,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.7871651061752611,
+       "nmse": 0.0016315734121733984,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.7899847213725083,
+       "nmse": 0.001911714661543209,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5029290691936554,
+       "nmse": 0.0017020139152980579,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.5029290691936554,
+        "nmse": 0.0017020139152980579,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.45278695127463114,
+        "nmse": 0.0004510992877955962,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.9192279393982571,
+        "nmse": 0.0018592199391580851,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.39623563871112677,
+       "nmse": 0.00039334502310875826,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3687576921484491,
+       "nmse": 0.00030374018208099437,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.40498085963849695,
+       "nmse": 0.00042826147970076434,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3871417163411875,
+       "nmse": 0.0009267641585406528,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.637510555245642,
+       "nmse": 0.0010182193580681705,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.6418173213406607,
+       "nmse": 0.0009201167560736023,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.6360684864136165,
+       "nmse": 0.0010564471502813708,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3871417163411875,
+       "nmse": 0.0009267641585406528,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.3871417163411875,
+        "nmse": 0.0009267641585406528,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.40159315867771334,
+        "nmse": 0.0002977775846671751,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.7485614923040129,
+        "nmse": 0.0010346044829548737,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.30208004788838383,
+       "nmse": 0.00029023381515661054,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.29190270186951206,
+       "nmse": 0.0002457845546872146,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.30539713705832927,
+       "nmse": 0.0003071493034379191,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.27776664808312107,
+       "nmse": 0.00047240192859657453,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.5350831076916225,
+       "nmse": 0.0009106393424480073,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.5387677429125952,
+       "nmse": 0.0008373008455213394,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.5338492445577265,
+       "nmse": 0.00093854883907925,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.27776664808312107,
+       "nmse": 0.00047240192859657453,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.27776664808312107,
+        "nmse": 0.00047240192859657453,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.31577077454887714,
+        "nmse": 0.00024616300232426977,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.6417240099502899,
+        "nmse": 0.0010166594283854984,
+        "values": 1066160
+       }
+      }
+     }
+    }
+   ],
+   "pooled": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.38386026592560896,
+      "nmse": 0.00043708500110291266,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.35219046168936713,
+      "nmse": 0.0003303249657818126,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.39385136524707187,
+      "nmse": 0.0004782877075279098,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.386957184213588,
+      "nmse": 0.000984871122499123,
+      "values": 3838176
+     }
+    },
+    "split": {
+     "all": {
+      "rmse_mm": 0.6296600126490955,
+      "nmse": 0.0011760663161254304,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.6293136469219076,
+      "nmse": 0.0010546795332779819,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.6297754255592187,
+      "nmse": 0.0012229140336490853,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.386957184213588,
+      "nmse": 0.000984871122499123,
+      "values": 3838176
+     }
+    },
+    "zones": {
+     "boundary": {
+      "model": {
+       "rmse_mm": 0.386957184213588,
+       "nmse": 0.000984871122499123,
+       "values": 3838176
+      }
+     },
+     "interior": {
+      "model": {
+       "rmse_mm": 0.3819900634331495,
+       "nmse": 0.00032558613126454654,
+       "values": 6396960
+      },
+      "split": {
+       "rmse_mm": 0.7379114127035233,
+       "nmse": 0.001214983052375566,
+       "values": 6396960
+      }
+     }
+    }
+   }
+  },
+  "the hybrid, repetition 0": {
+   "run": "p3b_hybrid_r0",
+   "units": 6,
+   "events": [
+    {
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.9133841203704269,
+       "nmse": 0.0023167493963385435,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.9491814482918548,
+       "nmse": 0.002251066486441459,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.9011357248121231,
+       "nmse": 0.0023420221093958266,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.6433940401221093,
+       "nmse": 0.0025408543655933567,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.9133759809834995,
+       "nmse": 0.00231670810629351,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.949170674707739,
+       "nmse": 0.0022510153857450634,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.9011285074514687,
+       "nmse": 0.002341984594180153,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.6433940401221093,
+       "nmse": 0.0025408543655933567,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.6433940401221093,
+        "nmse": 0.0025408543655933567,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 1.0423336066888487,
+        "nmse": 0.0022709591611171473,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 1.0423221947657653,
+        "nmse": 0.0022709094344859878,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 1.0026994805503073,
+       "nmse": 0.003084441168987598,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 1.0538994604276541,
+       "nmse": 0.003045473422599142,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.985041610033763,
+       "nmse": 0.003099574009109074,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.6398711448579364,
+       "nmse": 0.002927907540695582,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 1.0026941264645406,
+       "nmse": 0.003084408229270783,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 1.053892134206923,
+       "nmse": 0.003045431081306045,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.9850369560652248,
+       "nmse": 0.0030995447204258428,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.6398711448579364,
+       "nmse": 0.002927907540695582,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.6398711448579364,
+        "nmse": 0.002927907540695582,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 1.1674711765436807,
+        "nmse": 0.0031144518522354734,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 1.1674638190459257,
+        "nmse": 0.0031144125973043596,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.1786802527358576,
+       "nmse": 0.00011269570694247231,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.1823035181897769,
+       "nmse": 0.00010586209220778574,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.1774560585296442,
+       "nmse": 0.0001153143762290145,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.15159395860963668,
+       "nmse": 0.0001692243392081977,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.17867257390093252,
+       "nmse": 0.00011268602089018249,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.18229174180182095,
+       "nmse": 0.00010584841575421053,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.17744978212477938,
+       "nmse": 0.00011530621931491768,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.15159395860963668,
+       "nmse": 0.0001692243392081977,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.15159395860963668,
+        "nmse": 0.0001692243392081977,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.1931169991902209,
+        "nmse": 0.00010030738231657076,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.1931056314322567,
+        "nmse": 0.00010029557355309372,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.2574908491863098,
+       "nmse": 0.00019513099526116348,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.26871315550868846,
+       "nmse": 0.00019013094590995,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.2536397640455923,
+       "nmse": 0.00019706993259145867,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.1810511354865149,
+       "nmse": 0.0002205728909382625,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.2575059554840398,
+       "nmse": 0.00019515389155737837,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.2687317126191415,
+       "nmse": 0.00019015720739154522,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.2536536582769087,
+       "nmse": 0.00019709152392384242,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.1810511354865149,
+       "nmse": 0.0002205728909382625,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.1810511354865149,
+        "nmse": 0.0002205728909382625,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.29396386115800915,
+        "nmse": 0.00019013944527389412,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.2939850322363767,
+        "nmse": 0.00019016683368848456,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.775881115819662,
+       "nmse": 0.0015081931130428187,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.7598490423215801,
+       "nmse": 0.0012896584654271167,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.7811520245605702,
+       "nmse": 0.0015933498462036833,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.7275975368743918,
+       "nmse": 0.0032734953457403074,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.7758719205129909,
+       "nmse": 0.0015081573647413554,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.7598351016337029,
+       "nmse": 0.0012896111440245525,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.781144367042646,
+       "nmse": 0.0015933186076103742,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.7275975368743918,
+       "nmse": 0.0032734953457403074,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.7275975368743918,
+        "nmse": 0.0032734953457403074,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.8034597090193716,
+        "nmse": 0.001191921346156334,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.8034455014905604,
+        "nmse": 0.0011918791931847478,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.44492230807445604,
+       "nmse": 0.0006296109764590735,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.46168625566819776,
+       "nmse": 0.0006148543500206444,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.43919215316923416,
+       "nmse": 0.0006352267176200038,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.31737953102774297,
+       "nmse": 0.0006167501929295444,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.4449212958695228,
+       "nmse": 0.0006296081117134768,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.4616834508010977,
+       "nmse": 0.0006148468792351148,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.4391917687940171,
+       "nmse": 0.0006352256057362925,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.31737953102774297,
+       "nmse": 0.0006167501929295444,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.31737953102774297,
+        "nmse": 0.0006167501929295444,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.5062524235264931,
+        "nmse": 0.00063272230682916,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.5062510001964545,
+        "nmse": 0.0006327187490332562,
+        "values": 1066160
+       }
+      }
+     }
+    }
+   ],
+   "pooled": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.6755062713601082,
+      "nmse": 0.0013535626269979384,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.6961340379731566,
+      "nmse": 0.0012905414496000602,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.6684889158299565,
+      "nmse": 0.0013778848657745794,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.5015441418285841,
+      "nmse": 0.0016545195361153248,
+      "values": 3838176
+     }
+    },
+    "split": {
+     "all": {
+      "rmse_mm": 0.6755018623483978,
+      "nmse": 0.0013535449577200943,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.6961275748959423,
+      "nmse": 0.0012905174863117777,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.6684852188877253,
+      "nmse": 0.0013778696255917014,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.5015441418285841,
+      "nmse": 0.0016545195361153248,
+      "values": 3838176
+     }
+    },
+    "zones": {
+     "boundary": {
+      "model": {
+       "rmse_mm": 0.5015441418285841,
+       "nmse": 0.0016545195361153248,
+       "values": 3838176
+      }
+     },
+     "interior": {
+      "model": {
+       "rmse_mm": 0.7610295924032096,
+       "nmse": 0.0012923044937120725,
+       "values": 6396960
+      },
+      "split": {
+       "rmse_mm": 0.7610233307437451,
+       "nmse": 0.0012922832279493352,
+       "values": 6396960
+      }
+     }
+    }
+   }
+  },
+  "the hybrid, repetition 1": {
+   "run": "p3b_hybrid_r1",
+   "units": 6,
+   "events": [
+    {
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.2056346017487766,
+       "nmse": 0.00011742607196505579,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.20506730102263993,
+       "nmse": 0.00010507095282526898,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.20582335451935627,
+       "nmse": 0.00012217993231164548,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.18271833458706271,
+       "nmse": 0.00020492264946692565,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.20563424605693348,
+       "nmse": 0.00011742566573517531,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.2050681547545607,
+       "nmse": 0.00010507182768549924,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.20582259716494802,
+       "nmse": 0.00012217903315867707,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.18271833458706271,
+       "nmse": 0.00020492264946692565,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.18271833458706271,
+        "nmse": 0.00020492264946692565,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.2182323285437858,
+        "nmse": 9.954833869479408e-05,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.21823179228903306,
+        "nmse": 9.954784946201614e-05,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.2447787296704127,
+       "nmse": 0.00018381555693910309,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.2494981768870514,
+       "nmse": 0.00017068336744945374,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.2431852282563516,
+       "nmse": 0.00018891534695546016,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.19944797290970687,
+       "nmse": 0.000284466781823531,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.24476786986090987,
+       "nmse": 0.00018379924704442285,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.24948264890363223,
+       "nmse": 0.00017066212251646513,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.243175963971919,
+       "nmse": 0.00018890095354691613,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.19944797290970687,
+       "nmse": 0.000284466781823531,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.19944797290970687,
+        "nmse": 0.000284466781823531,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.2683261188550657,
+        "nmse": 0.00016451866807582136,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.2683102678753107,
+        "nmse": 0.0001644992312422949,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.2580429616976179,
+       "nmse": 0.0002350381130476851,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.2604183345351883,
+       "nmse": 0.00021601976395742132,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.257246296613856,
+       "nmse": 0.00024232602267926253,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.22774009056892008,
+       "nmse": 0.0003819249382620989,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.25804463370961994,
+       "nmse": 0.00023504115895768834,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.26041877991232376,
+       "nmse": 0.00021602050284814586,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.2572483825762593,
+       "nmse": 0.00024232995264854667,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.22774009056892008,
+       "nmse": 0.0003819249382620989,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.22774009056892008,
+        "nmse": 0.0003819249382620989,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.2746243667617303,
+        "nmse": 0.00020284767076932965,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.27462688045187267,
+        "nmse": 0.00020285138419454403,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.25273464757103,
+       "nmse": 0.0001879889092854717,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.25712255866476225,
+       "nmse": 0.00017408257952991222,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.25125498214436587,
+       "nmse": 0.0001933815564368253,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.2047805477586169,
+       "nmse": 0.0002821805204833126,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.2527231837917832,
+       "nmse": 0.00018797185571167884,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.25710579257918725,
+       "nmse": 0.00017405987760689176,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.2512453262753689,
+       "nmse": 0.0001933666932004477,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.2047805477586169,
+       "nmse": 0.0002821805204833126,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.2047805477586169,
+        "nmse": 0.0002821805204833126,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.27755835366346454,
+        "nmse": 0.0001695090702969535,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.2775416519320608,
+        "nmse": 0.00016948867091248963,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.30906266064705495,
+       "nmse": 0.00023930935043417974,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3132220491433885,
+       "nmse": 0.00021914154805272224,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.30766370209227006,
+       "nmse": 0.0002471681690909767,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.24524176861930685,
+       "nmse": 0.0003718931391548265,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.30906762443735425,
+       "nmse": 0.00023931703749005955,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.3132286014846361,
+       "nmse": 0.00021915071666155482,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.30766812699908586,
+       "nmse": 0.00024717527882783254,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.24524176861930685,
+       "nmse": 0.0003718931391548265,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.24524176861930685,
+        "nmse": 0.0003718931391548265,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.3416803331839034,
+        "nmse": 0.00021555562240818164,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.34168751706090134,
+        "nmse": 0.000215564686677946,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.4686099921026871,
+       "nmse": 0.0006984366446842964,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.4828046713057927,
+       "nmse": 0.0006723900606762358,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.4637818985109371,
+       "nmse": 0.0007083488610384882,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3491893667695358,
+       "nmse": 0.0007465750753517077,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.468601977525488,
+       "nmse": 0.0006984127543420772,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.48279318944376803,
+       "nmse": 0.0006723580800490302,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.46377508542751833,
+       "nmse": 0.0007083280495128663,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3491893667695358,
+       "nmse": 0.0007465750753517077,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.3491893667695358,
+        "nmse": 0.0007465750753517077,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.5274396564523974,
+        "nmse": 0.0006867908098127327,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.5274282633935454,
+        "nmse": 0.0006867611398267518,
+        "values": 1066160
+       }
+      }
+     }
+    }
+   ],
+   "pooled": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.30215289755483266,
+      "nmse": 0.00027081524638472565,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.3080692725290168,
+      "nmse": 0.0002527452398974169,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.300154858546144,
+      "nmse": 0.0002777891404093487,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.241192469556699,
+      "nmse": 0.0003826318027058984,
+      "values": 3838176
+     }
+    },
+    "split": {
+     "all": {
+      "rmse_mm": 0.30214880541878303,
+      "nmse": 0.00027080791099038005,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.3080631131950389,
+      "nmse": 0.00025273513355497754,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.30015147328894404,
+      "nmse": 0.0002777828744279205,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.241192469556699,
+      "nmse": 0.0003826318027058984,
+      "values": 3838176
+     }
+    },
+    "zones": {
+     "boundary": {
+      "model": {
+       "rmse_mm": 0.241192469556699,
+       "nmse": 0.0003826318027058984,
+       "values": 3838176
+      }
+     },
+     "interior": {
+      "model": {
+       "rmse_mm": 0.33342152476817444,
+       "nmse": 0.000248055597733439,
+       "values": 6396960
+      },
+      "split": {
+       "rmse_mm": 0.3334155913617128,
+       "nmse": 0.0002480467692596827,
+       "values": 6396960
+      }
+     }
+    }
+   }
+  },
+  "the hybrid, repetition 2": {
+   "run": "p3b_hybrid_r2",
+   "units": 6,
+   "events": [
+    {
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.4325363073025975,
+       "nmse": 0.0005195379556801116,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.44880595724679356,
+       "nmse": 0.0005032769791720397,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.42697534717266666,
+       "nmse": 0.0005257946668088304,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3106051868219825,
+       "nmse": 0.0005921655164537894,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.43252609553357024,
+       "nmse": 0.0005195134243800242,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.4487930015254734,
+       "nmse": 0.0005032479233091552,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.426966093521807,
+       "nmse": 0.0005257718764178693,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3106051868219825,
+       "nmse": 0.0005921655164537894,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.3106051868219825,
+        "nmse": 0.0005921655164537894,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.49138060825343544,
+        "nmse": 0.0005046983334154147,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.4913662260062174,
+        "nmse": 0.0005046687897588186,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.9347933160661285,
+       "nmse": 0.002680810452487131,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.9809525651260345,
+       "nmse": 0.002638471842863098,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.918891767297304,
+       "nmse": 0.0026972523427627212,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5992563064744078,
+       "nmse": 0.0025680148602992246,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.9347897030988643,
+       "nmse": 0.0026807897299134407,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.9809472039229794,
+       "nmse": 0.00263844300284544,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.9188887744071352,
+       "nmse": 0.0026972347725391973,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5992563064744078,
+       "nmse": 0.0025680148602992246,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.5992563064744078,
+        "nmse": 0.0025680148602992246,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 1.0875094470897457,
+        "nmse": 0.0027024356637969514,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 1.0875044781157692,
+        "nmse": 0.002702410968284016,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.22762028883706428,
+       "nmse": 0.00018288420394554035,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.2344153568075647,
+       "nmse": 0.00017503402983893942,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.2253097305591101,
+       "nmse": 0.0001858924229665249,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.18682373138355943,
+       "nmse": 0.0002570177532372459,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.2276128452322926,
+       "nmse": 0.0001828722428371409,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.23440775957128915,
+       "nmse": 0.00017502268456403485,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.22530233873007702,
+       "nmse": 0.00018588022586819614,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.18682373138355943,
+       "nmse": 0.0002570177532372459,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.18682373138355943,
+        "nmse": 0.0002570177532372459,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.2489090787006048,
+        "nmse": 0.00016663773843795783,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.24889818749588663,
+        "nmse": 0.00016662315603681177,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.40831505267550916,
+       "nmse": 0.0004906744472365197,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.41961283498931395,
+       "nmse": 0.00046363101270570194,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.40447900550290045,
+       "nmse": 0.0005011614486775096,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3206665721418115,
+       "nmse": 0.0006919217907759307,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.4082925383337493,
+       "nmse": 0.0004906203375114144,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.4195845152591208,
+       "nmse": 0.0004635684337709096,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.40445849477658946,
+       "nmse": 0.0005011106231733525,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.3206665721418115,
+       "nmse": 0.0006919217907759307,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.3206665721418115,
+        "nmse": 0.0006919217907759307,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.45283292867539837,
+        "nmse": 0.0004511909045071799,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.4528004468647509,
+        "nmse": 0.00045112617877291053,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.6592133228253643,
+       "nmse": 0.00108872586796914,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.6616047520918609,
+       "nmse": 0.000977726315221937,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.6584142495347689,
+       "nmse": 0.0011319792348718155,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5391543584828271,
+       "nmse": 0.0017974446600102735,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.6592030959240193,
+       "nmse": 0.0010886920876880374,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.6615908864580186,
+       "nmse": 0.0009776853340984395,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.6584052413873339,
+       "nmse": 0.0011319482605540742,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.5391543584828271,
+       "nmse": 0.0017974446600102735,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.5391543584828271,
+        "nmse": 0.0017974446600102735,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.7217250685836785,
+        "nmse": 0.0009617517213143811,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.7217101227769233,
+        "nmse": 0.0009617118889539277,
+        "values": 1066160
+       }
+      }
+     }
+    },
+    {
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "joints": {
+      "boundary": 12,
+      "interior": 20
+     },
+     "model": {
+      "all": {
+       "rmse_mm": 0.8693706139147237,
+       "nmse": 0.00240388584585807,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.9035905227666329,
+       "nmse": 0.0023551669196760303,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.8576606214037845,
+       "nmse": 0.0024224261863768433,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.609294535131149,
+       "nmse": 0.002273034521722122,
+       "values": 639696
+      }
+     },
+     "split": {
+      "all": {
+       "rmse_mm": 0.8693722279873907,
+       "nmse": 0.002403894771970772,
+       "values": 1705856
+      },
+      "measured": {
+       "rmse_mm": 0.9035929707590881,
+       "nmse": 0.002355179680851617,
+       "values": 426464
+      },
+      "unmeasured": {
+       "rmse_mm": 0.857661943187758,
+       "nmse": 0.0024224336530285643,
+       "values": 1279392
+      },
+      "support": {
+       "rmse_mm": 0.609294535131149,
+       "nmse": 0.002273034521722122,
+       "values": 639696
+      }
+     },
+     "zones": {
+      "boundary": {
+       "model": {
+        "rmse_mm": 0.609294535131149,
+        "nmse": 0.002273034521722122,
+        "values": 639696
+       }
+      },
+      "interior": {
+       "model": {
+        "rmse_mm": 0.993249477531769,
+        "nmse": 0.002435541903034947,
+        "values": 1066160
+       },
+       "split": {
+        "rmse_mm": 0.9932517379540825,
+        "nmse": 0.0024355529885872725,
+        "values": 1066160
+       }
+      }
+     }
+    }
+   ],
+   "pooled": {
+    "model": {
+     "all": {
+      "rmse_mm": 0.6415899324279579,
+      "nmse": 0.0012210534219532262,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.6644442406887572,
+      "nmse": 0.001175718364017118,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.6337887178408873,
+      "nmse": 0.0012385499231231964,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.4573913555587155,
+      "nmse": 0.0013760349990912207,
+      "values": 3838176
+     }
+    },
+    "split": {
+     "all": {
+      "rmse_mm": 0.6415836927715802,
+      "nmse": 0.001221029671840145,
+      "values": 10235136
+     },
+     "measured": {
+      "rmse_mm": 0.6644362894143876,
+      "nmse": 0.0011756902250017252,
+      "values": 2558784
+     },
+     "unmeasured": {
+      "rmse_mm": 0.6337830745165389,
+      "nmse": 0.0012385278668523183,
+      "values": 7676352
+     },
+     "support": {
+      "rmse_mm": 0.4573913555587155,
+      "nmse": 0.0013760349990912207,
+      "values": 3838176
+     }
+    },
+    "zones": {
+     "boundary": {
+      "model": {
+       "rmse_mm": 0.4573913555587155,
+       "nmse": 0.0013760349990912207,
+       "values": 3838176
+      }
+     },
+     "interior": {
+      "model": {
+       "rmse_mm": 0.7301343129484842,
+       "nmse": 0.0011895077693313421,
+       "values": 6396960
+      },
+      "split": {
+       "rmse_mm": 0.7301255401948109,
+       "nmse": 0.0011894791850126038,
+       "values": 6396960
+      }
+     }
+    }
+   }
+  }
+ }
+}

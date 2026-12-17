@@ -1,0 +1,31 @@
+{
+ "what": "the runs that scripts/figures/package_2.py reads (in the runs directory), and the name each has in a figure: the twelve runs of experiments/packages/package_2.yaml in `folder`, the black box of package 1 as their baseline, and the short stage-2 hybrid run that checks the damping update over an event",
+ "folder": "experiments",
+ "list": "package_2",
+ "at_once": 8,
+ "baseline": "p1_black_box_r0",
+ "shown": {"bridge": "2span", "variant": 1},
+ "series": {
+  "layers": {"title": "the layers",
+             "runs": {"3 layers, the baseline": "p1_black_box_r0", "6 layers": "p2_layers_6_r0", "8 layers": "p2_layers_8_r0"}},
+  "pool": {"title": "the pool",
+           "runs": {"pool S over the sensors, the baseline": "p1_black_box_r0", "pool A, local only": "p2_pool_A_r0", "pool C over the supports": "p2_pool_C_r0"}},
+  "sensors": {"title": "the sensors, each on its own sensor set",
+              "runs": {"8 sensors, one fixed layout, the baseline": "p1_black_box_r0", "8 sensors, a layout per run": "p2_sensors_8_varying_r0",
+                       "4 sensors, a layout per run": "p2_sensors_4_varying_r0", "16 sensors, a layout per run": "p2_sensors_16_varying_r0"}},
+  "damping": {"title": "the damping (stage 2)",
+              "runs": {"stage 1, the baseline": "p1_black_box_r0", "stage 2, design values given": "p2_damping_stage2_r0"}}
+ },
+ "sensors_on_both_sets": {
+  "trained with a layout per run": {"4": "p2_sensors_4_varying_r0", "8": "p2_sensors_8_varying_r0", "16": "p2_sensors_16_varying_r0"},
+  "trained with one fixed layout (the baseline)": {"8": "p1_black_box_r0"}
+ },
+ "falling_rate": "p2_black_box_lr_falling_r0",
+ "unseen_earthquake": {"title": "An earthquake never trained on", "run": "p2_unseen_earthquake_r0", "record": "hectormine"},
+ "unseen_structure": {"title": "A bridge never trained on", "record": "lomaprieta",
+                      "runs": {"the black box": "p2_unseen_structure_black_box_r0", "the hybrid": "p2_unseen_structure_hybrid_r0"}},
+ "damping_over_an_event": {"run": "s12_d68_hybrid_stage2", "record": "lomaprieta",
+         "versions": {"with the update, every 15 s": {}, "without: the pair of the warm-up": {"model.hybrid.damping_update": "off"}}},
+ "projection": {"file": "results/package_1_2026-12-14/projection.json", "repetition": 0,
+                "size": "the black box at the falling rate: the black-box runs at 8 epochs, the hybrid run and the falling-rate run at 12, eight at a time"}
+}

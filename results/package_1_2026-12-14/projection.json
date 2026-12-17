@@ -1,0 +1,638 @@
+{
+ "what": "what the lists of packages 2 and 3 would take, projected from the cost of package 1 and the timings beside it (timings.json in this folder). The work of a run is its epochs times the seconds of an epoch of its model in package 1, times what a batch of its config costs against that model's batch, times its windows over 288, plus what a run of package 1 took beside its epochs. With n processes at work every run advances 1 / slower(n) as fast; slower is the batch time of the black box with n at work over that with 5, straight lines between the measured points. A list is played through with at_once runs side by side; a run that ends frees its place for the next. A rough estimate made by hand: the hours are good to about a tenth",
+ "epoch_seconds_in_package_1": {
+  "black_box": 790.1,
+  "full_physics": 951.4
+ },
+ "hours_of_a_run_beside_its_epochs": {
+  "black_box": 0.0462,
+  "full_physics": 0.1538
+ },
+ "batch_against_the_baseline_of_its_model": {
+  "p1_black_box": 1.0,
+  "p1_hybrid": 1.0,
+  "p2_damping_stage2": 0.9745,
+  "p2_layers_6": 1.4409,
+  "p2_layers_8": 2.4795,
+  "p2_pool_A": 0.8966,
+  "p2_pool_C": 1.0346,
+  "p2_sensors_16_varying": 0.9916,
+  "p2_unseen_structure_black_box": 1.4432,
+  "p2_unseen_structure_hybrid": 1.4648,
+  "p3_hybrid_stage2": 1.3084
+ },
+ "taken_as_alike": {
+  "p2_sensors_8_varying": "p2_sensors_16_varying",
+  "p2_sensors_4_varying": "p2_sensors_16_varying",
+  "p2_unseen_earthquake": "p1_black_box",
+  "p2_black_box_lr_falling": "p1_black_box",
+  "p3_black_box": "p1_black_box",
+  "p3_hybrid": "p1_hybrid",
+  "p3_black_box_stage2": "p2_damping_stage2"
+ },
+ "slower_with_n_at_work": {
+  "2": 0.6624,
+  "5": 1.0,
+  "8": 1.3102,
+  "12": 1.8533
+ },
+ "hours_of_package_1": 3.268,
+ "package_2": {
+  "at the size of package 1: 11 runs, 288 windows, 12 epochs, all at once": {
+   "at_once": 11,
+   "hours": 7.4,
+   "runs": [
+    {
+     "run": "p2_layers_8",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 6.577,
+     "ends_after_h": 7.4
+    },
+    {
+     "run": "p2_unseen_structure_hybrid",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 4.799,
+     "ends_after_h": 6.23
+    },
+    {
+     "run": "p2_unseen_structure_black_box",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 3.847,
+     "ends_after_h": 5.59
+    },
+    {
+     "run": "p2_layers_6",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 3.841,
+     "ends_after_h": 5.59
+    },
+    {
+     "run": "p2_pool_C",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.771,
+     "ends_after_h": 4.64
+    },
+    {
+     "run": "p2_unseen_earthquake",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.68,
+     "ends_after_h": 4.55
+    },
+    {
+     "run": "p2_sensors_8_varying",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.658,
+     "ends_after_h": 4.52
+    },
+    {
+     "run": "p2_sensors_4_varying",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.658,
+     "ends_after_h": 4.52
+    },
+    {
+     "run": "p2_sensors_16_varying",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.658,
+     "ends_after_h": 4.52
+    },
+    {
+     "run": "p2_damping_stage2",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.613,
+     "ends_after_h": 4.46
+    },
+    {
+     "run": "p2_pool_A",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.408,
+     "ends_after_h": 4.14
+    }
+   ]
+  },
+  "at the size of package 1, eight at a time": {
+   "at_once": 8,
+   "hours": 7.14,
+   "runs": [
+    {
+     "run": "p2_layers_8",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 6.577,
+     "ends_after_h": 7.14
+    },
+    {
+     "run": "p2_unseen_structure_hybrid",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 4.799,
+     "ends_after_h": 5.88
+    },
+    {
+     "run": "p2_unseen_structure_black_box",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 3.847,
+     "ends_after_h": 4.93
+    },
+    {
+     "run": "p2_layers_6",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 3.841,
+     "ends_after_h": 4.92
+    },
+    {
+     "run": "p2_pool_C",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.771,
+     "ends_after_h": 3.63
+    },
+    {
+     "run": "p2_unseen_earthquake",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.68,
+     "ends_after_h": 3.51
+    },
+    {
+     "run": "p2_sensors_8_varying",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.658,
+     "ends_after_h": 3.48
+    },
+    {
+     "run": "p2_sensors_4_varying",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.658,
+     "ends_after_h": 3.48
+    },
+    {
+     "run": "p2_sensors_16_varying",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.658,
+     "ends_after_h": 6.31
+    },
+    {
+     "run": "p2_damping_stage2",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.613,
+     "ends_after_h": 6.28
+    },
+    {
+     "run": "p2_pool_A",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.408,
+     "ends_after_h": 6.14
+    }
+   ]
+  },
+  "the black box at the falling rate: the black-box runs at 8 epochs, the hybrid run and the falling-rate run at 12, eight at a time": {
+   "at_once": 8,
+   "hours": 5.38,
+   "runs": [
+    {
+     "run": "p2_unseen_structure_hybrid",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 4.799,
+     "ends_after_h": 5.38
+    },
+    {
+     "run": "p2_layers_8",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 4.4,
+     "ends_after_h": 5.11
+    },
+    {
+     "run": "p2_black_box_lr_falling",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.68,
+     "ends_after_h": 3.5
+    },
+    {
+     "run": "p2_unseen_structure_black_box",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 2.58,
+     "ends_after_h": 3.38
+    },
+    {
+     "run": "p2_layers_6",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 2.576,
+     "ends_after_h": 3.38
+    },
+    {
+     "run": "p2_pool_C",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 1.863,
+     "ends_after_h": 2.44
+    },
+    {
+     "run": "p2_unseen_earthquake",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 1.802,
+     "ends_after_h": 2.36
+    },
+    {
+     "run": "p2_sensors_8_varying",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 1.787,
+     "ends_after_h": 2.34
+    },
+    {
+     "run": "p2_sensors_4_varying",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 1.787,
+     "ends_after_h": 4.49
+    },
+    {
+     "run": "p2_sensors_16_varying",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 1.787,
+     "ends_after_h": 4.5
+    },
+    {
+     "run": "p2_damping_stage2",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 1.757,
+     "ends_after_h": 4.53
+    },
+    {
+     "run": "p2_pool_A",
+     "epochs": 8,
+     "windows": 288,
+     "work_h": 1.62,
+     "ends_after_h": 4.98
+    }
+   ]
+  },
+  "6 epochs for all but the falling-rate run, eight at a time": {
+   "at_once": 8,
+   "hours": 3.85,
+   "runs": [
+    {
+     "run": "p2_layers_8",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 3.311,
+     "ends_after_h": 3.85
+    },
+    {
+     "run": "p2_black_box_lr_falling",
+     "epochs": 12,
+     "windows": 288,
+     "work_h": 2.68,
+     "ends_after_h": 3.41
+    },
+    {
+     "run": "p2_unseen_structure_hybrid",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 2.477,
+     "ends_after_h": 3.19
+    },
+    {
+     "run": "p2_unseen_structure_black_box",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.947,
+     "ends_after_h": 2.55
+    },
+    {
+     "run": "p2_layers_6",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.944,
+     "ends_after_h": 2.55
+    },
+    {
+     "run": "p2_pool_C",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.409,
+     "ends_after_h": 1.85
+    },
+    {
+     "run": "p2_unseen_earthquake",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.363,
+     "ends_after_h": 1.79
+    },
+    {
+     "run": "p2_sensors_8_varying",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.352,
+     "ends_after_h": 1.77
+    },
+    {
+     "run": "p2_sensors_4_varying",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.352,
+     "ends_after_h": 3.44
+    },
+    {
+     "run": "p2_sensors_16_varying",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.352,
+     "ends_after_h": 3.45
+    },
+    {
+     "run": "p2_damping_stage2",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.329,
+     "ends_after_h": 3.47
+    },
+    {
+     "run": "p2_pool_A",
+     "epochs": 6,
+     "windows": 288,
+     "work_h": 1.227,
+     "ends_after_h": 3.75
+    }
+   ]
+  }
+ },
+ "package_3": {
+  "576 windows, 12 epochs as in package 1, eight at once (does not fit the memory)": {
+   "at_once": 8,
+   "hours": 9.45,
+   "runs": [
+    {
+     "run": "p3_hybrid_stage2",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 8.607,
+     "ends_after_h": 9.45
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 6.65,
+     "ends_after_h": 8.15
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 6.65,
+     "ends_after_h": 8.15
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 6.65,
+     "ends_after_h": 8.15
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 5.36,
+     "ends_after_h": 7.01
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 5.36,
+     "ends_after_h": 7.01
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 5.36,
+     "ends_after_h": 7.01
+    },
+    {
+     "run": "p3_black_box_stage2",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 5.225,
+     "ends_after_h": 6.85
+    }
+   ]
+  },
+  "576 windows, 12 epochs as in package 1, four at a time, hybrids and black boxes in turn": {
+   "at_once": 4,
+   "hours": 11.72,
+   "runs": [
+    {
+     "run": "p3_hybrid_stage2",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 8.607,
+     "ends_after_h": 7.64
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 5.36,
+     "ends_after_h": 4.76
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 6.65,
+     "ends_after_h": 5.9
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 5.36,
+     "ends_after_h": 4.76
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 6.65,
+     "ends_after_h": 10.51
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 5.36,
+     "ends_after_h": 9.51
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 6.65,
+     "ends_after_h": 11.37
+    },
+    {
+     "run": "p3_black_box_stage2",
+     "epochs": 12,
+     "windows": 576,
+     "work_h": 5.225,
+     "ends_after_h": 11.72
+    }
+   ]
+  },
+  "576 windows, 6 epochs, four at a time, hybrids and black boxes in turn": {
+   "at_once": 4,
+   "hours": 6.03,
+   "runs": [
+    {
+     "run": "p3_hybrid_stage2",
+     "epochs": 6,
+     "windows": 576,
+     "work_h": 4.457,
+     "ends_after_h": 3.96
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 6,
+     "windows": 576,
+     "work_h": 2.726,
+     "ends_after_h": 2.42
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 6,
+     "windows": 576,
+     "work_h": 3.479,
+     "ends_after_h": 3.09
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 6,
+     "windows": 576,
+     "work_h": 2.726,
+     "ends_after_h": 2.42
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 6,
+     "windows": 576,
+     "work_h": 3.479,
+     "ends_after_h": 5.42
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 6,
+     "windows": 576,
+     "work_h": 2.726,
+     "ends_after_h": 4.84
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 6,
+     "windows": 576,
+     "work_h": 3.479,
+     "ends_after_h": 5.92
+    },
+    {
+     "run": "p3_black_box_stage2",
+     "epochs": 6,
+     "windows": 576,
+     "work_h": 2.659,
+     "ends_after_h": 6.03
+    }
+   ]
+  },
+  "432 windows, 6 epochs, six at a time, hybrids and black boxes in turn": {
+   "at_once": 6,
+   "hours": 4.26,
+   "runs": [
+    {
+     "run": "p3_hybrid_stage2",
+     "epochs": 6,
+     "windows": 432,
+     "work_h": 3.343,
+     "ends_after_h": 3.39
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 6,
+     "windows": 432,
+     "work_h": 2.045,
+     "ends_after_h": 2.26
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 6,
+     "windows": 432,
+     "work_h": 2.609,
+     "ends_after_h": 2.82
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 6,
+     "windows": 432,
+     "work_h": 2.045,
+     "ends_after_h": 2.26
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 6,
+     "windows": 432,
+     "work_h": 2.609,
+     "ends_after_h": 2.82
+    },
+    {
+     "run": "p3_black_box",
+     "epochs": 6,
+     "windows": 432,
+     "work_h": 2.045,
+     "ends_after_h": 2.26
+    },
+    {
+     "run": "p3_hybrid",
+     "epochs": 6,
+     "windows": 432,
+     "work_h": 2.609,
+     "ends_after_h": 4.26
+    },
+    {
+     "run": "p3_black_box_stage2",
+     "epochs": 6,
+     "windows": 432,
+     "work_h": 1.994,
+     "ends_after_h": 3.85
+    }
+   ]
+  }
+ }
+}

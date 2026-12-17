@@ -1,0 +1,9 @@
+# Package 3, the stage-2 pair: the hybrid in stage 2. Its core has the design masses and
+# bars and the Rayleigh pair the model estimates from the warm-up of a window, and on
+# a validation or test event again every 15 s; there is no correction per bar.
+# Variant 4 is held back, as in p3_black_box_stage2.yaml.
+base: p3_hybrid.yaml
+overrides:
+  experiment.name: p3_hybrid_stage2
+  graph.parameter_source: design
+  experiment.hold_back_variants: true

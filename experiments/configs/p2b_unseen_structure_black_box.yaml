@@ -1,0 +1,17 @@
+# Package 2b: the unseen bridge again, with two bridges to train on. The run of
+# p2_unseen_structure_black_box.yaml with the 2-span and the 3-span to train and validate on and
+# the 1-span to test on, under the same five records as recorded, in all its versions, and with
+# the falling rate, so that it and the hybrid of p2b_unseen_structure_hybrid.yaml differ in the
+# model alone (8 epochs each, 288 windows).
+# Why these bridges: a model is given the damping pair of its bridge on the scale of its
+# training set. Fitted on the 3-span alone, that scale had the pair of the 2-span far outside its range:
+# alpha 45 to 47 and beta 207 to 216 of its standard deviations. The 1-span lies between the 2-span and the 3-span in
+# both coefficients: fitted on those two, the scale has the pair of every version of the 1-span
+# inside its range. And the networks train on the bearings of two bridges.
+base: p2_unseen_structure_black_box.yaml
+overrides:
+  experiment.name: p2b_unseen_structure_black_box
+  experiment.train.bridges: [2span, 3span]
+  experiment.val.bridges: [2span, 3span]
+  experiment.test.bridges: [1span]
+  training.optimiser.schedule: exponential

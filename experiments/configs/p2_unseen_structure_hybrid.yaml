@@ -1,0 +1,10 @@
+# Package 2, the unseen bridge on the hybrid: the run of p2_unseen_structure_black_box.yaml
+# with the hybrid in the place of the black box. The hybrid trains with the learning rate that
+# falls from 1e-3 to 1e-4 over the epochs of a run (the same factor every epoch), for 12
+# epochs, where the black box beside it trains 8 at the baseline's rate.
+base: p2_unseen_structure_black_box.yaml
+overrides:
+  experiment.name: p2_unseen_structure_hybrid
+  model.rung: full_physics
+  training.optimiser.epochs: 12
+  training.optimiser.schedule: exponential

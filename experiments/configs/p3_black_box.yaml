@@ -1,0 +1,5 @@
+# Package 3: the black box in the shared setup, three repetitions (the list names them).
+# Its learning rate is the falling one of the setup, as the hybrid's.
+base: p3_setup.yaml
+overrides:
+  experiment.name: p3_black_box

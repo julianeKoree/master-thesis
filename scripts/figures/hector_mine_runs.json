@@ -1,0 +1,29 @@
+{
+ "what": "the runs that scripts/figures/package_4s.py hector-mine reads (in the runs directory): the run of package 2 that held Hector Mine out, and the baseline of package 1 scored over its test events",
+ "folder": "experiments",
+ "record": "hectormine",
+ "held_out": {
+  "name": "trained without Hector Mine",
+  "run": "p2_unseen_earthquake_r0"
+ },
+ "baseline": {
+  "name": "the baseline, trained with Hector Mine's synthetics",
+  "run": "p1_black_box_r0"
+ },
+ "groups": [
+  "unmeasured",
+  "support"
+ ],
+ "looks": {
+  "trained without Hector Mine": {
+   "colour": "AQUA",
+   "filled": false
+  },
+  "the baseline, trained with Hector Mine's synthetics": {
+   "colour": "AQUA"
+  }
+ },
+ "titles": {
+  "by_contact": "Hector Mine as recorded on the 2-span: the run that held it out beside the baseline"
+ }
+}

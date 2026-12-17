@@ -1,0 +1,83 @@
+{
+ "what": "the runs that the diagnosis of the stage-2 hybrid reads (scripts/figures/package_3b.py stage-2; in the runs directory): the runs of package 3, each looked at over its Loma Prieta events, one version of the 2-span at a time",
+ "folder": "experiments",
+ "hybrid": "p3_hybrid_stage2_r0",
+ "floor_of_a_step": {
+  "the stage-2 hybrid": "p3_hybrid_stage2_r0",
+  "the hybrid, repetition 0": "p3_hybrid_r0",
+  "the hybrid, repetition 1": "p3_hybrid_r1",
+  "the hybrid, repetition 2": "p3_hybrid_r2"
+ },
+ "true_laws": {
+  "stage 2, the design pair": {
+   "run": "p3_hybrid_stage2_r0",
+   "pair": "given"
+  },
+  "stage 2, the pair as built": {
+   "run": "p3_hybrid_stage2_r0",
+   "pair": "actual"
+  },
+  "stage 1": {
+   "run": "p3_hybrid_r0",
+   "pair": "given"
+  }
+ },
+ "core_alone": {
+  "stage 2, design values": "p3_hybrid_stage2_r0",
+  "stage 1, values as built": "p3_hybrid_r0"
+ },
+ "by_event": {
+  "the stage-2 hybrid": "p3_hybrid_stage2_r0",
+  "the stage-2 black box": "p3_black_box_stage2_r0",
+  "the hybrid, repetition 0": "p3_hybrid_r0",
+  "the hybrid, repetition 1": "p3_hybrid_r1",
+  "the hybrid, repetition 2": "p3_hybrid_r2",
+  "the black box, repetition 0": "p3_black_box_r0",
+  "the black box, repetition 1": "p3_black_box_r1",
+  "the black box, repetition 2": "p3_black_box_r2"
+ },
+ "force_over_the_first": [
+  100,
+  300,
+  1000,
+  2000,
+  3000
+ ],
+ "limits_mm": [
+  1.0,
+  5.0,
+  20.0
+ ],
+ "training": {
+  "the stage-2 hybrid": "p3_hybrid_stage2_r0",
+  "the stage-2 black box": "p3_black_box_stage2_r0",
+  "the hybrid, repetition 0": "p3_hybrid_r0",
+  "the hybrid, repetition 1": "p3_hybrid_r1",
+  "the hybrid, repetition 2": "p3_hybrid_r2"
+ },
+ "shown": {
+  "bridge": "2span",
+  "variant": 4,
+  "record": "lomaprieta",
+  "seconds": 6.0,
+  "before_contact_s": 1.5,
+  "marked_at_mm": 5.0,
+  "chosen_on": "The stage-2 hybrid",
+  "rows": [
+   {
+    "name": "The stage-2 hybrid",
+    "core_alone": false,
+    "colour": "ORANGE"
+   },
+   {
+    "name": "Its core alone, with design values",
+    "core_alone": true,
+    "colour": "MUTED"
+   }
+  ]
+ },
+ "titles": {
+  "histories": "Stage 2 on the version it held back (variant 4 of the 2-span, Loma Prieta as recorded): where the rollout leaves the truth",
+  "marked": "a joint is first more than 5 mm off"
+ }
+}

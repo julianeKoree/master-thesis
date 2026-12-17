@@ -1,0 +1,9 @@
+# Package 2: the black box of package 1 with the learning rate of the hybrid, so that the main
+# comparison is like for like: from 1e-3 in the first epoch to 1e-4 in the twelfth, by the same
+# factor from epoch to epoch (0.811). 12 epochs, as the black box of package 1 has, which it is
+# held against.
+base: p2_setup.yaml
+overrides:
+  experiment.name: p2_black_box_lr_falling
+  training.optimiser.epochs: 12
+  training.optimiser.schedule: exponential

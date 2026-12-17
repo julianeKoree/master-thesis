@@ -1,0 +1,702 @@
+{
+ "experiment": {
+  "name": "p1_hybrid_lr_falling",
+  "hold_back_variants": false,
+  "sets": {
+   "train": {
+    "bridges": [
+     "2span"
+    ],
+    "versions": [
+     "design",
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "records": [
+     "elcentro",
+     "kerncounty",
+     "landers",
+     "hectormine"
+    ],
+    "modes": [
+     "both"
+    ],
+    "kinds": [
+     "synthetic"
+    ],
+    "unit": "windows",
+    "runs": [
+     "2span/both/design/elcentro_v0.h5",
+     "2span/both/design/elcentro_v1.h5",
+     "2span/both/design/elcentro_v2.h5",
+     "2span/both/design/elcentro_v3.h5",
+     "2span/both/design/elcentro_v4.h5",
+     "2span/both/design/elcentro_v5.h5",
+     "2span/both/design/elcentro_v6.h5",
+     "2span/both/design/elcentro_v7.h5",
+     "2span/both/design/elcentro_v8.h5",
+     "2span/both/design/elcentro_v9.h5",
+     "2span/both/design/kerncounty_v0.h5",
+     "2span/both/design/kerncounty_v1.h5",
+     "2span/both/design/kerncounty_v2.h5",
+     "2span/both/design/kerncounty_v3.h5",
+     "2span/both/design/kerncounty_v4.h5",
+     "2span/both/design/kerncounty_v5.h5",
+     "2span/both/design/kerncounty_v6.h5",
+     "2span/both/design/kerncounty_v7.h5",
+     "2span/both/design/kerncounty_v8.h5",
+     "2span/both/design/kerncounty_v9.h5",
+     "2span/both/design/landers_v0.h5",
+     "2span/both/design/landers_v1.h5",
+     "2span/both/design/landers_v2.h5",
+     "2span/both/design/landers_v3.h5",
+     "2span/both/design/landers_v4.h5",
+     "2span/both/design/landers_v5.h5",
+     "2span/both/design/landers_v6.h5",
+     "2span/both/design/landers_v7.h5",
+     "2span/both/design/landers_v8.h5",
+     "2span/both/design/landers_v9.h5",
+     "2span/both/design/hectormine_v0.h5",
+     "2span/both/design/hectormine_v1.h5",
+     "2span/both/design/hectormine_v2.h5",
+     "2span/both/design/hectormine_v3.h5",
+     "2span/both/design/hectormine_v4.h5",
+     "2span/both/design/hectormine_v5.h5",
+     "2span/both/design/hectormine_v6.h5",
+     "2span/both/design/hectormine_v7.h5",
+     "2span/both/design/hectormine_v8.h5",
+     "2span/both/design/hectormine_v9.h5",
+     "2span/both/seed0/elcentro_v0.h5",
+     "2span/both/seed0/elcentro_v1.h5",
+     "2span/both/seed0/elcentro_v2.h5",
+     "2span/both/seed0/elcentro_v3.h5",
+     "2span/both/seed0/elcentro_v4.h5",
+     "2span/both/seed0/elcentro_v5.h5",
+     "2span/both/seed0/elcentro_v6.h5",
+     "2span/both/seed0/elcentro_v7.h5",
+     "2span/both/seed0/elcentro_v8.h5",
+     "2span/both/seed0/elcentro_v9.h5",
+     "2span/both/seed0/kerncounty_v0.h5",
+     "2span/both/seed0/kerncounty_v1.h5",
+     "2span/both/seed0/kerncounty_v2.h5",
+     "2span/both/seed0/kerncounty_v3.h5",
+     "2span/both/seed0/kerncounty_v4.h5",
+     "2span/both/seed0/kerncounty_v5.h5",
+     "2span/both/seed0/kerncounty_v6.h5",
+     "2span/both/seed0/kerncounty_v7.h5",
+     "2span/both/seed0/kerncounty_v8.h5",
+     "2span/both/seed0/kerncounty_v9.h5",
+     "2span/both/seed0/landers_v0.h5",
+     "2span/both/seed0/landers_v1.h5",
+     "2span/both/seed0/landers_v2.h5",
+     "2span/both/seed0/landers_v3.h5",
+     "2span/both/seed0/landers_v4.h5",
+     "2span/both/seed0/landers_v5.h5",
+     "2span/both/seed0/landers_v6.h5",
+     "2span/both/seed0/landers_v7.h5",
+     "2span/both/seed0/landers_v8.h5",
+     "2span/both/seed0/landers_v9.h5",
+     "2span/both/seed0/hectormine_v0.h5",
+     "2span/both/seed0/hectormine_v1.h5",
+     "2span/both/seed0/hectormine_v2.h5",
+     "2span/both/seed0/hectormine_v3.h5",
+     "2span/both/seed0/hectormine_v4.h5",
+     "2span/both/seed0/hectormine_v5.h5",
+     "2span/both/seed0/hectormine_v6.h5",
+     "2span/both/seed0/hectormine_v7.h5",
+     "2span/both/seed0/hectormine_v8.h5",
+     "2span/both/seed0/hectormine_v9.h5",
+     "2span/both/seed1/elcentro_v0.h5",
+     "2span/both/seed1/elcentro_v1.h5",
+     "2span/both/seed1/elcentro_v2.h5",
+     "2span/both/seed1/elcentro_v3.h5",
+     "2span/both/seed1/elcentro_v4.h5",
+     "2span/both/seed1/elcentro_v5.h5",
+     "2span/both/seed1/elcentro_v6.h5",
+     "2span/both/seed1/elcentro_v7.h5",
+     "2span/both/seed1/elcentro_v8.h5",
+     "2span/both/seed1/elcentro_v9.h5",
+     "2span/both/seed1/kerncounty_v0.h5",
+     "2span/both/seed1/kerncounty_v1.h5",
+     "2span/both/seed1/kerncounty_v2.h5",
+     "2span/both/seed1/kerncounty_v3.h5",
+     "2span/both/seed1/kerncounty_v4.h5",
+     "2span/both/seed1/kerncounty_v5.h5",
+     "2span/both/seed1/kerncounty_v6.h5",
+     "2span/both/seed1/kerncounty_v7.h5",
+     "2span/both/seed1/kerncounty_v8.h5",
+     "2span/both/seed1/kerncounty_v9.h5",
+     "2span/both/seed1/landers_v0.h5",
+     "2span/both/seed1/landers_v1.h5",
+     "2span/both/seed1/landers_v2.h5",
+     "2span/both/seed1/landers_v3.h5",
+     "2span/both/seed1/landers_v4.h5",
+     "2span/both/seed1/landers_v5.h5",
+     "2span/both/seed1/landers_v6.h5",
+     "2span/both/seed1/landers_v7.h5",
+     "2span/both/seed1/landers_v8.h5",
+     "2span/both/seed1/landers_v9.h5",
+     "2span/both/seed1/hectormine_v0.h5",
+     "2span/both/seed1/hectormine_v1.h5",
+     "2span/both/seed1/hectormine_v2.h5",
+     "2span/both/seed1/hectormine_v3.h5",
+     "2span/both/seed1/hectormine_v4.h5",
+     "2span/both/seed1/hectormine_v5.h5",
+     "2span/both/seed1/hectormine_v6.h5",
+     "2span/both/seed1/hectormine_v7.h5",
+     "2span/both/seed1/hectormine_v8.h5",
+     "2span/both/seed1/hectormine_v9.h5",
+     "2span/both/seed2/elcentro_v0.h5",
+     "2span/both/seed2/elcentro_v1.h5",
+     "2span/both/seed2/elcentro_v2.h5",
+     "2span/both/seed2/elcentro_v3.h5",
+     "2span/both/seed2/elcentro_v4.h5",
+     "2span/both/seed2/elcentro_v5.h5",
+     "2span/both/seed2/elcentro_v6.h5",
+     "2span/both/seed2/elcentro_v7.h5",
+     "2span/both/seed2/elcentro_v8.h5",
+     "2span/both/seed2/elcentro_v9.h5",
+     "2span/both/seed2/kerncounty_v0.h5",
+     "2span/both/seed2/kerncounty_v1.h5",
+     "2span/both/seed2/kerncounty_v2.h5",
+     "2span/both/seed2/kerncounty_v3.h5",
+     "2span/both/seed2/kerncounty_v4.h5",
+     "2span/both/seed2/kerncounty_v5.h5",
+     "2span/both/seed2/kerncounty_v6.h5",
+     "2span/both/seed2/kerncounty_v7.h5",
+     "2span/both/seed2/kerncounty_v8.h5",
+     "2span/both/seed2/kerncounty_v9.h5",
+     "2span/both/seed2/landers_v0.h5",
+     "2span/both/seed2/landers_v1.h5",
+     "2span/both/seed2/landers_v2.h5",
+     "2span/both/seed2/landers_v3.h5",
+     "2span/both/seed2/landers_v4.h5",
+     "2span/both/seed2/landers_v5.h5",
+     "2span/both/seed2/landers_v6.h5",
+     "2span/both/seed2/landers_v7.h5",
+     "2span/both/seed2/landers_v8.h5",
+     "2span/both/seed2/landers_v9.h5",
+     "2span/both/seed2/hectormine_v0.h5",
+     "2span/both/seed2/hectormine_v1.h5",
+     "2span/both/seed2/hectormine_v2.h5",
+     "2span/both/seed2/hectormine_v3.h5",
+     "2span/both/seed2/hectormine_v4.h5",
+     "2span/both/seed2/hectormine_v5.h5",
+     "2span/both/seed2/hectormine_v6.h5",
+     "2span/both/seed2/hectormine_v7.h5",
+     "2span/both/seed2/hectormine_v8.h5",
+     "2span/both/seed2/hectormine_v9.h5",
+     "2span/both/seed3/elcentro_v0.h5",
+     "2span/both/seed3/elcentro_v1.h5",
+     "2span/both/seed3/elcentro_v2.h5",
+     "2span/both/seed3/elcentro_v3.h5",
+     "2span/both/seed3/elcentro_v4.h5",
+     "2span/both/seed3/elcentro_v5.h5",
+     "2span/both/seed3/elcentro_v6.h5",
+     "2span/both/seed3/elcentro_v7.h5",
+     "2span/both/seed3/elcentro_v8.h5",
+     "2span/both/seed3/elcentro_v9.h5",
+     "2span/both/seed3/kerncounty_v0.h5",
+     "2span/both/seed3/kerncounty_v1.h5",
+     "2span/both/seed3/kerncounty_v2.h5",
+     "2span/both/seed3/kerncounty_v3.h5",
+     "2span/both/seed3/kerncounty_v4.h5",
+     "2span/both/seed3/kerncounty_v5.h5",
+     "2span/both/seed3/kerncounty_v6.h5",
+     "2span/both/seed3/kerncounty_v7.h5",
+     "2span/both/seed3/kerncounty_v8.h5",
+     "2span/both/seed3/kerncounty_v9.h5",
+     "2span/both/seed3/landers_v0.h5",
+     "2span/both/seed3/landers_v1.h5",
+     "2span/both/seed3/landers_v2.h5",
+     "2span/both/seed3/landers_v3.h5",
+     "2span/both/seed3/landers_v4.h5",
+     "2span/both/seed3/landers_v5.h5",
+     "2span/both/seed3/landers_v6.h5",
+     "2span/both/seed3/landers_v7.h5",
+     "2span/both/seed3/landers_v8.h5",
+     "2span/both/seed3/landers_v9.h5",
+     "2span/both/seed3/hectormine_v0.h5",
+     "2span/both/seed3/hectormine_v1.h5",
+     "2span/both/seed3/hectormine_v2.h5",
+     "2span/both/seed3/hectormine_v3.h5",
+     "2span/both/seed3/hectormine_v4.h5",
+     "2span/both/seed3/hectormine_v5.h5",
+     "2span/both/seed3/hectormine_v6.h5",
+     "2span/both/seed3/hectormine_v7.h5",
+     "2span/both/seed3/hectormine_v8.h5",
+     "2span/both/seed3/hectormine_v9.h5",
+     "2span/both/seed4/elcentro_v0.h5",
+     "2span/both/seed4/elcentro_v1.h5",
+     "2span/both/seed4/elcentro_v2.h5",
+     "2span/both/seed4/elcentro_v3.h5",
+     "2span/both/seed4/elcentro_v4.h5",
+     "2span/both/seed4/elcentro_v5.h5",
+     "2span/both/seed4/elcentro_v6.h5",
+     "2span/both/seed4/elcentro_v7.h5",
+     "2span/both/seed4/elcentro_v8.h5",
+     "2span/both/seed4/elcentro_v9.h5",
+     "2span/both/seed4/kerncounty_v0.h5",
+     "2span/both/seed4/kerncounty_v1.h5",
+     "2span/both/seed4/kerncounty_v2.h5",
+     "2span/both/seed4/kerncounty_v3.h5",
+     "2span/both/seed4/kerncounty_v4.h5",
+     "2span/both/seed4/kerncounty_v5.h5",
+     "2span/both/seed4/kerncounty_v6.h5",
+     "2span/both/seed4/kerncounty_v7.h5",
+     "2span/both/seed4/kerncounty_v8.h5",
+     "2span/both/seed4/kerncounty_v9.h5",
+     "2span/both/seed4/landers_v0.h5",
+     "2span/both/seed4/landers_v1.h5",
+     "2span/both/seed4/landers_v2.h5",
+     "2span/both/seed4/landers_v3.h5",
+     "2span/both/seed4/landers_v4.h5",
+     "2span/both/seed4/landers_v5.h5",
+     "2span/both/seed4/landers_v6.h5",
+     "2span/both/seed4/landers_v7.h5",
+     "2span/both/seed4/landers_v8.h5",
+     "2span/both/seed4/landers_v9.h5",
+     "2span/both/seed4/hectormine_v0.h5",
+     "2span/both/seed4/hectormine_v1.h5",
+     "2span/both/seed4/hectormine_v2.h5",
+     "2span/both/seed4/hectormine_v3.h5",
+     "2span/both/seed4/hectormine_v4.h5",
+     "2span/both/seed4/hectormine_v5.h5",
+     "2span/both/seed4/hectormine_v6.h5",
+     "2span/both/seed4/hectormine_v7.h5",
+     "2span/both/seed4/hectormine_v8.h5",
+     "2span/both/seed4/hectormine_v9.h5"
+    ],
+    "units": 2880
+   },
+   "val": {
+    "bridges": [
+     "2span"
+    ],
+    "versions": [
+     "design",
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "records": [
+     "lomaprieta"
+    ],
+    "modes": [
+     "both"
+    ],
+    "kinds": [
+     "recorded"
+    ],
+    "unit": "events",
+    "runs": [
+     "2span/both/design/lomaprieta_recorded.h5",
+     "2span/both/seed0/lomaprieta_recorded.h5",
+     "2span/both/seed1/lomaprieta_recorded.h5",
+     "2span/both/seed2/lomaprieta_recorded.h5",
+     "2span/both/seed3/lomaprieta_recorded.h5",
+     "2span/both/seed4/lomaprieta_recorded.h5"
+    ],
+    "units": 6
+   },
+   "test": {
+    "bridges": [],
+    "versions": [],
+    "records": [],
+    "modes": [],
+    "kinds": [
+     "recorded"
+    ],
+    "unit": "events",
+    "runs": [],
+    "units": 0
+   },
+   "held_back": {
+    "bridges": [],
+    "versions": [],
+    "records": [],
+    "modes": [],
+    "kinds": [
+     "recorded"
+    ],
+    "unit": "events",
+    "runs": [],
+    "units": 0
+   }
+  },
+  "units_in_use": 288,
+  "subset_size": 288,
+  "normaliser": {
+   "hash": "51c71c8e542e",
+   "fitted_on": "data_set",
+   "centre_histories": false,
+   "parameter_source": "as_built"
+  }
+ },
+ "stage": {
+  "parameter_source": "as_built",
+  "number": 1
+ },
+ "normaliser": "51c71c8e542e",
+ "repetition": 0,
+ "state_noise_m": 0.004633419527149311,
+ "weights": 94275,
+ "inputs": {
+  "joint": 60,
+  "bearing": 9,
+  "member": 8,
+  "support": 4,
+  "globals": 4
+ },
+ "sensors": {
+  "2span": [
+   1,
+   4,
+   8,
+   12,
+   19,
+   22,
+   27,
+   30
+  ]
+ },
+ "device": {
+  "training": "cpu",
+  "rollout": "cpu",
+  "threads": 1,
+  "seconds_per_batch": {},
+  "seconds_per_rollout_step": {}
+ },
+ "commit": "978d913",
+ "seeds": {
+  "master_seed": 42,
+  "streams": {
+   "sensor_layout": 2684470948,
+   "state_noise": 4091952314,
+   "sensor_noise": 233227757,
+   "torch_init": 3276785861,
+   "shuffle": 3644269654,
+   "record_synthesis": 1206282609,
+   "variants": 3543069911,
+   "subset": 3479688010,
+   "checks": 877132087
+  }
+ },
+ "config": {
+  "data": {
+   "geometry": "2span",
+   "mode": "both",
+   "variant_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "spread": 0.1,
+   "bearing_spread": {
+    "elastomer": 0.2,
+    "buffer": 0.2,
+    "gap": 0.2,
+    "substructure": 0.2,
+    "pier_spring": 0.1
+   },
+   "train_records": [
+    "elcentro",
+    "kerncounty",
+    "landers",
+    "hectormine"
+   ],
+   "val_records": [
+    "lomaprieta"
+   ],
+   "test_records": [
+    "tohoku",
+    "sanfernando"
+   ],
+   "window_s": 15.0,
+   "window_stride_s": 15.0,
+   "history": 9,
+   "tail_s": 0.0,
+   "train_unit": "windows",
+   "eval_unit": "events",
+   "subset_size": 288,
+   "oversample_contact": true,
+   "oversample_max_repeat": 10,
+   "centre_histories": false,
+   "normaliser_fit": "data_set"
+  },
+  "experiment": {
+   "name": "p1_hybrid_lr_falling",
+   "train": {
+    "bridges": [
+     "2span"
+    ],
+    "versions": [
+     "design",
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "records": [
+     "elcentro",
+     "kerncounty",
+     "landers",
+     "hectormine"
+    ],
+    "modes": [
+     "both"
+    ],
+    "kinds": [
+     "synthetic"
+    ]
+   },
+   "val": {
+    "bridges": [
+     "2span"
+    ],
+    "versions": [
+     "design",
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "records": [
+     "lomaprieta"
+    ],
+    "modes": [
+     "both"
+    ],
+    "kinds": [
+     "recorded"
+    ]
+   },
+   "test": {
+    "bridges": [],
+    "versions": [],
+    "records": [],
+    "modes": [],
+    "kinds": [
+     "recorded"
+    ]
+   },
+   "hold_back_variants": false,
+   "held_back_versions": [
+    4
+   ]
+  },
+  "sensors": {
+   "layout": "even",
+   "n": 8,
+   "per_zone": null,
+   "jitter_panels": 1,
+   "zones": "span_x_chord",
+   "layout_seed": 0,
+   "draw": "fixed",
+   "exclude_supports": true
+  },
+  "damping": {
+   "ratio": 0.02,
+   "anchor_modes": [
+    1,
+    2
+   ],
+   "anchor_ratio_min": 1.3,
+   "anchor_fallback_factor": 5.0,
+   "anchor_rule_decided_on": "design"
+  },
+  "bearings": {
+   "d_ref": 0.003,
+   "gap": 0.04,
+   "pier_slide_hz": 3.0671622884349077,
+   "spring_support": 1,
+   "substructure": {
+    "enabled": true,
+    "vertical": 1800000000.0,
+    "abutment_horizontal": 430000000.0
+   }
+  },
+  "excitation": {
+   "generator": "phase_random",
+   "envelope": "imposed",
+   "versions_per_record": 10,
+   "run_s": 180.0,
+   "envelope_window_s": 1.0,
+   "taper_s": 0.5,
+   "min_gap_s": 5.0,
+   "pga_h_levels_g": [
+    0.7
+   ],
+   "pga_v_cap_g": 1.0,
+   "safeguard_min_contact_share": 0.02
+  },
+  "time": {
+   "model_dt": 0.0015,
+   "sim_substeps": 1,
+   "min_steps_per_contact": 8,
+   "min_share_of_landings": 0.98
+  },
+  "storage": {
+   "data_dir": null,
+   "runs_dir": null,
+   "cache": "ssd",
+   "min_free_gb": 200.0
+  },
+  "graph": {
+   "parameter_source": "as_built",
+   "bearing_source": "as_built",
+   "state_history": "displacements",
+   "closing_from": "contact",
+   "globals": true,
+   "hop_distance": true,
+   "live_edge_features": false,
+   "live_bearing_state": false
+  },
+  "model": {
+   "rung": "full_physics",
+   "mp_variant": "S",
+   "builder": "mpnn_v0",
+   "layers": 3,
+   "width": 48,
+   "temporal_pool": "multiscale",
+   "correction_hook": "off",
+   "hybrid": {
+    "inner_iterations": 2,
+    "support_force": "difference"
+   }
+  },
+  "training": {
+   "state_noise": "share",
+   "state_noise_share": 0.28,
+   "state_noise_probe_epochs": 3,
+   "noise_source": "random_walk",
+   "rollout_finetune": 0,
+   "repetition": 0,
+   "loss_weights": {
+    "support": 0.0,
+    "bearing": 0.0,
+    "force": 0.0,
+    "damping": 0.1
+   },
+   "support_radius": 1,
+   "optimiser": {
+    "lr": 0.001,
+    "schedule": "exponential",
+    "lr_final": 0.0001,
+    "batch_size": 256,
+    "epochs": 12,
+    "patience": 10,
+    "grad_clip": 1.0
+   },
+   "validation": {
+    "select_on": "unmeasured",
+    "every_epochs": 1,
+    "rollout_steps": null
+   }
+  },
+  "infra": {
+   "device": "cpu",
+   "threads": 1
+  }
+ },
+ "cost": {
+  "wall_seconds": 11762.973032951355,
+  "epochs": 12,
+  "seconds_per_epoch": [
+   962.241003036499,
+   955.4720261096954,
+   930.8341498374939,
+   953.2331609725952,
+   1029.1781759262085,
+   949.5439560413361,
+   945.0904428958893,
+   945.2335450649261,
+   921.4967219829559,
+   921.7879917621613,
+   855.68452501297,
+   839.3417739868164
+  ],
+  "best_epoch": 11,
+  "samples_per_second": 3424.149907869381,
+  "device": {
+   "training": "cpu",
+   "rollout": "cpu",
+   "threads": 1
+  },
+  "peak_memory_mb": {
+   "process": 8841.234375,
+   "mps": null
+  },
+  "learning_curve": [
+   {
+    "epoch": 1,
+    "nmse": 0.13563564036737955,
+    "rmse_mm": 6.632460263466846
+   },
+   {
+    "epoch": 2,
+    "nmse": 0.08109248767671634,
+    "rmse_mm": 5.128354724581176
+   },
+   {
+    "epoch": 3,
+    "nmse": 0.07207395866593555,
+    "rmse_mm": 4.834782414910861
+   },
+   {
+    "epoch": 4,
+    "nmse": 0.11896847063897491,
+    "rmse_mm": 6.2116029134924275
+   },
+   {
+    "epoch": 5,
+    "nmse": 0.1472907414010194,
+    "rmse_mm": 6.911550248077747
+   },
+   {
+    "epoch": 6,
+    "nmse": 0.055670146893462884,
+    "rmse_mm": 4.249119344801323
+   },
+   {
+    "epoch": 7,
+    "nmse": 0.010047724683124266,
+    "rmse_mm": 1.805184554194737
+   },
+   {
+    "epoch": 8,
+    "nmse": 0.055735542243612615,
+    "rmse_mm": 4.251614318382237
+   },
+   {
+    "epoch": 9,
+    "nmse": 0.004945672012917779,
+    "rmse_mm": 1.2664860232952047
+   },
+   {
+    "epoch": 10,
+    "nmse": 0.0011912786181018974,
+    "rmse_mm": 0.6215762600762663
+   },
+   {
+    "epoch": 11,
+    "nmse": 0.0005917608963209373,
+    "rmse_mm": 0.4380875159500683
+   },
+   {
+    "epoch": 12,
+    "nmse": 0.0025485922535654587,
+    "rmse_mm": 0.9091549863621646
+   }
+  ]
+ }
+}

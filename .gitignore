@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+build/
+dist/
+
+# Generated data, weights, checkpoints and runs never go into the repository. The code writes
+# them to folders beside the repository (see README); these lines catch a stray copy.
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+!data/seismic_records/processed/*.npz
+runs/
+checkpoints/
+events.out.tfevents.*
+*.log
+*.out
+
+# Figures and animations that the scripts draw (their numbers are kept as JSON)
+results/figures/**/*.png
+*.gif
+/data/*
+!/data/seismic_records/
+
+# macOS, editors
+.DS_Store
+.idea/
+.vscode/
+
+# local secrets, never committed
+.env
+.env.*

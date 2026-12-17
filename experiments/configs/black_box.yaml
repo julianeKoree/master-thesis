@@ -1,0 +1,16 @@
+# The first black box: the baseline on a small subset of the 2-span's training windows, in
+# stage 1. It needs the generated data set; the recorded run took about 54 minutes on one core.
+#     python experiments/run.py experiments/configs/black_box.yaml
+# What differs from the baseline, and why:
+# - the state noise is a value in metres, the one this run was trained with
+#   (results/black_box_2026-12-14/): the best value of a search, 0.2816 of the displacement
+#   scale of the normaliser. The baseline's rule is 0.28 of that scale, which is 4.63 mm; this
+#   file sets the value itself, so that it describes the run that was recorded;
+# - the device is the CPU, so that runs side by side do not share the GPU.
+base: baseline.yaml
+overrides:
+  experiment.name: black_box
+  data.subset_size: 96                          # 96 of the 2,880 training windows of 15 s
+  training.state_noise: 4.66e-3                 # [m]
+  training.optimiser.epochs: 10
+  infra.device: cpu

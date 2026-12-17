@@ -1,0 +1,22 @@
+# Package 3: the main comparison. The black box against the hybrid in the same setup, the
+# baseline setup with the falling rate, three repetitions each, at twice the data of package 1
+# (576 windows, 6 epochs), with a stage-2 pair that holds variant 4 back. Four runs at a time,
+# hybrids and black boxes in turn: eight at once would hold about 55 GB, more than the 48 GB of the
+# machine named in the README. Package 3 has the final evaluation: San Fernando is simulated and scored once,
+# when the list has ended, and not before (`final_records`; the Tohoku record listed in the baseline was never
+# used and is not in the repository).
+#     python experiments/batch.py start experiments/packages/package_3.yaml
+#     python experiments/batch.py final experiments/packages/package_3.yaml     # once, when all eight have ended
+name: package_3
+at_once: 4
+final_records: [sanfernando]            # the test record of the final evaluation
+apart_s: 60                             # a run takes most memory while it loads its 576 windows: the loads do not coincide
+runs:
+  - p3_hybrid_stage2.yaml               # the stage-2 pair: its hybrid is the longest run, so it stands first
+  - {config: p3_black_box.yaml, repetitions: [0]}
+  - {config: p3_hybrid.yaml, repetitions: [0]}
+  - {config: p3_black_box.yaml, repetitions: [1]}
+  - {config: p3_hybrid.yaml, repetitions: [1]}
+  - {config: p3_black_box.yaml, repetitions: [2]}
+  - {config: p3_hybrid.yaml, repetitions: [2]}
+  - p3_black_box_stage2.yaml

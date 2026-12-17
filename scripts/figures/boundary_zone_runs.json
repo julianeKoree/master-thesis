@@ -1,0 +1,42 @@
+{
+ "what": "the runs that scripts/figures/package_4s.py boundary-zone reads (in the runs directory): the six stage-1 runs of package 3b, and what each is called in a figure",
+ "folder": "experiments",
+ "runs": {
+  "the black box, repetition 0": "p3b_black_box_r0",
+  "the black box, repetition 1": "p3b_black_box_r1",
+  "the black box, repetition 2": "p3b_black_box_r2",
+  "the hybrid, repetition 0": "p3b_hybrid_r0",
+  "the hybrid, repetition 1": "p3b_hybrid_r1",
+  "the hybrid, repetition 2": "p3b_hybrid_r2"
+ },
+ "processes": 6,
+ "looks": {
+  "the black box, repetition 0": {
+   "colour": "AQUA",
+   "line": "-"
+  },
+  "the black box, repetition 1": {
+   "colour": "AQUA",
+   "line": "--"
+  },
+  "the black box, repetition 2": {
+   "colour": "AQUA",
+   "line": ":"
+  },
+  "the hybrid, repetition 0": {
+   "colour": "ORANGE",
+   "line": "-"
+  },
+  "the hybrid, repetition 1": {
+   "colour": "ORANGE",
+   "line": "--"
+  },
+  "the hybrid, repetition 2": {
+   "colour": "ORANGE",
+   "line": ":"
+  }
+ },
+ "titles": {
+  "boundary_zone": "The split with each run's own boundary zone, on its validation events"
+ }
+}

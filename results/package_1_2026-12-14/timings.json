@@ -1,0 +1,579 @@
+{
+ "what": "timings of 2026-12-14 (experiments/run.py <config> --timing 150 --out): training batches and one validation over the six validation events, timed without training (vsgnn.train.timing). one_at_a_time, four_at_once and eight_at_once ran beside the four runs of package 1, on 24 windows each (--set data.subset_size=24); processes_at_work counts those four runs and the timings that ran at once. at_576_windows are the black box and the hybrid of package 3 with all their windows in memory, both at once on a machine that did nothing else, after package 1 had ended; resident_gb is what `ps` gave for the process every 5 s (it rises once more when the validation begins), peak_memory_gb what the process itself recorded (the most it held, while it loaded its windows)",
+ "one_at_a_time": [
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.07056022083386779,
+   "samples_per_second": 3628.106558832141,
+   "validation_seconds": 40.11955441581085,
+   "validation_rollout_seconds": 24.749784415587783,
+   "validation_one_step_seconds": 15.36977000022307,
+   "peak_memory_gb": 1.71038818359375,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_hybrid",
+   "model": "full_physics",
+   "stage": 1,
+   "weights": 94275,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.07851412250039479,
+   "samples_per_second": 3260.559907533995,
+   "validation_seconds": 97.38857937511057,
+   "validation_rollout_seconds": 78.49152437504381,
+   "validation_one_step_seconds": 18.897055000066757,
+   "peak_memory_gb": 2.1358795166015625,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p2_damping_stage2",
+   "model": "black_box",
+   "stage": 2,
+   "weights": 89668,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.06875907638731102,
+   "samples_per_second": 3723.1448333887583,
+   "validation_seconds": 39.61627387534827,
+   "validation_rollout_seconds": 25.009372000116855,
+   "validation_one_step_seconds": 14.606901875231415,
+   "peak_memory_gb": 1.72955322265625,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p2_layers_6",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 160228,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.10167322916599611,
+   "samples_per_second": 2517.8702604403697,
+   "validation_seconds": 64.33500574994832,
+   "validation_rollout_seconds": 37.73350479081273,
+   "validation_one_step_seconds": 26.601500959135592,
+   "peak_memory_gb": 1.7735443115234375,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p2_layers_8",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 207268,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.17495752805533507,
+   "samples_per_second": 1463.2122598293286,
+   "validation_seconds": 88.66963674966246,
+   "validation_rollout_seconds": 53.69323845766485,
+   "validation_one_step_seconds": 34.97639829199761,
+   "peak_memory_gb": 1.836761474609375,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p2_pool_A",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 68356,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.06326479138496022,
+   "samples_per_second": 4046.4845358022985,
+   "validation_seconds": 31.68884287495166,
+   "validation_rollout_seconds": 19.038596791680902,
+   "validation_one_step_seconds": 12.650246083270758,
+   "peak_memory_gb": 1.6323699951171875,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p2_pool_C",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.07300164833354453,
+   "samples_per_second": 3506.770132509009,
+   "validation_seconds": 39.64183720899746,
+   "validation_rollout_seconds": 24.72789491713047,
+   "validation_one_step_seconds": 14.913942291866988,
+   "peak_memory_gb": 1.718658447265625,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p2_sensors_16_varying",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.0699647841664652,
+   "samples_per_second": 3658.9836308350004,
+   "validation_seconds": 39.76937320828438,
+   "validation_rollout_seconds": 25.154191582929343,
+   "validation_one_step_seconds": 14.615181625355035,
+   "peak_memory_gb": 1.7213287353515625,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p2_unseen_structure_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.10183464277846117,
+   "samples_per_second": 2513.87929505406,
+   "validation_seconds": 50.215769125148654,
+   "validation_rollout_seconds": 30.76629437506199,
+   "validation_one_step_seconds": 19.449474750086665,
+   "peak_memory_gb": 1.9887847900390625,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p2_unseen_structure_hybrid",
+   "model": "full_physics",
+   "stage": 1,
+   "weights": 94275,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.11500726083293557,
+   "samples_per_second": 2225.9464154343827,
+   "validation_seconds": 124.15518674999475,
+   "validation_rollout_seconds": 96.91130833281204,
+   "validation_one_step_seconds": 27.243878417182714,
+   "peak_memory_gb": 2.4662322998046875,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p3_hybrid_stage2",
+   "model": "full_physics",
+   "stage": 2,
+   "weights": 94275,
+   "processes_at_work": 5,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.10273004666902125,
+   "samples_per_second": 2491.9681076831253,
+   "validation_seconds": 112.04347841721028,
+   "validation_rollout_seconds": 78.40551324980333,
+   "validation_one_step_seconds": 33.637965167406946,
+   "peak_memory_gb": 2.197021484375,
+   "commit": "467d5f0"
+  }
+ ],
+ "four_at_once": [
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 8,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.09276403986383229,
+   "samples_per_second": 2759.690073608056,
+   "validation_seconds": 47.30948220798746,
+   "validation_rollout_seconds": 27.149709875229746,
+   "validation_one_step_seconds": 20.15977233275771,
+   "peak_memory_gb": 1.713348388671875,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 8,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.09218830485983441,
+   "samples_per_second": 2776.9249080914256,
+   "validation_seconds": 47.090724292211235,
+   "validation_rollout_seconds": 27.017283625435084,
+   "validation_one_step_seconds": 20.07344066677615,
+   "peak_memory_gb": 1.712982177734375,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 8,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.0925314894442757,
+   "samples_per_second": 2766.6257350603687,
+   "validation_seconds": 47.144210833124816,
+   "validation_rollout_seconds": 27.09804983297363,
+   "validation_one_step_seconds": 20.046161000151187,
+   "peak_memory_gb": 1.721588134765625,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 8,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.09229497083307554,
+   "samples_per_second": 2773.7155956525626,
+   "validation_seconds": 47.185468750074506,
+   "validation_rollout_seconds": 27.069499582983553,
+   "validation_one_step_seconds": 20.115969167090952,
+   "peak_memory_gb": 1.7313232421875,
+   "commit": "467d5f0"
+  }
+ ],
+ "eight_at_once": [
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 12,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.13124092736281454,
+   "samples_per_second": 1950.6110261800418,
+   "validation_seconds": 66.77831316692755,
+   "validation_rollout_seconds": 37.34149858402088,
+   "validation_one_step_seconds": 29.436814582906663,
+   "peak_memory_gb": 1.6987457275390625,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 12,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.13291219680259625,
+   "samples_per_second": 1926.0835811796574,
+   "validation_seconds": 67.53316354099661,
+   "validation_rollout_seconds": 38.935214166063815,
+   "validation_one_step_seconds": 28.597949374932796,
+   "peak_memory_gb": 1.70867919921875,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 12,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.1301671694436421,
+   "samples_per_second": 1966.701750481247,
+   "validation_seconds": 66.80254991585389,
+   "validation_rollout_seconds": 37.403050791006535,
+   "validation_one_step_seconds": 29.399499124847353,
+   "peak_memory_gb": 1.7411651611328125,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 12,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.12975951888598503,
+   "samples_per_second": 1972.8803111927218,
+   "validation_seconds": 66.7030786247924,
+   "validation_rollout_seconds": 37.291190415620804,
+   "validation_one_step_seconds": 29.411888209171593,
+   "peak_memory_gb": 1.73187255859375,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 12,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.13003581250086427,
+   "samples_per_second": 1968.6884334136685,
+   "validation_seconds": 65.90753933275118,
+   "validation_rollout_seconds": 36.2850516657345,
+   "validation_one_step_seconds": 29.622487667016685,
+   "peak_memory_gb": 1.7001190185546875,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 12,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.1310510388870413,
+   "samples_per_second": 1953.437394881377,
+   "validation_seconds": 65.43365995818749,
+   "validation_rollout_seconds": 36.13037258340046,
+   "validation_one_step_seconds": 29.303287374787033,
+   "peak_memory_gb": 1.73419189453125,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 12,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.12922655430622398,
+   "samples_per_second": 1981.0169927874506,
+   "validation_seconds": 65.77532324986532,
+   "validation_rollout_seconds": 36.49073787499219,
+   "validation_one_step_seconds": 29.28458537487313,
+   "peak_memory_gb": 1.6891021728515625,
+   "commit": "467d5f0"
+  },
+  {
+   "config": "p1_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 12,
+   "windows_in_memory": 24,
+   "batch_size": 256,
+   "batches_timed": 300,
+   "seconds_per_batch": 0.13177372235960016,
+   "samples_per_second": 1942.7242049169413,
+   "validation_seconds": 66.82433162489906,
+   "validation_rollout_seconds": 37.72127025015652,
+   "validation_one_step_seconds": 29.103061374742538,
+   "peak_memory_gb": 1.6898956298828125,
+   "commit": "467d5f0"
+  }
+ ],
+ "at_576_windows": [
+  {
+   "config": "p3_black_box",
+   "model": "black_box",
+   "stage": 1,
+   "weights": 89668,
+   "processes_at_work": 2,
+   "windows_in_memory": 576,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.04674027749958138,
+   "samples_per_second": 5477.074884767058,
+   "validation_seconds": 33.15205750009045,
+   "validation_rollout_seconds": 21.898715666029602,
+   "validation_one_step_seconds": 11.253341834060848,
+   "peak_memory_gb": 13.059417724609375,
+   "commit": "e0f9862",
+   "resident_gb": [
+    {
+     "at": "19:48:14",
+     "gb": 0.01458740234375
+    },
+    {
+     "at": "19:48:19",
+     "gb": 1.8413543701171875
+    },
+    {
+     "at": "19:48:24",
+     "gb": 5.0764617919921875
+    },
+    {
+     "at": "19:48:29",
+     "gb": 5.1062164306640625
+    },
+    {
+     "at": "19:48:34",
+     "gb": 5.1832275390625
+    },
+    {
+     "at": "19:48:39",
+     "gb": 5.1832275390625
+    },
+    {
+     "at": "19:48:44",
+     "gb": 5.1832122802734375
+    },
+    {
+     "at": "19:48:49",
+     "gb": 5.1832122802734375
+    },
+    {
+     "at": "19:48:54",
+     "gb": 5.8921661376953125
+    },
+    {
+     "at": "19:48:59",
+     "gb": 5.8921661376953125
+    }
+   ]
+  },
+  {
+   "config": "p3_hybrid",
+   "model": "full_physics",
+   "stage": 1,
+   "weights": 94275,
+   "processes_at_work": 2,
+   "windows_in_memory": 576,
+   "batch_size": 256,
+   "batches_timed": 150,
+   "seconds_per_batch": 0.05548806806094944,
+   "samples_per_second": 4613.604490947556,
+   "validation_seconds": 76.50973954191431,
+   "validation_rollout_seconds": 62.582904499955475,
+   "validation_one_step_seconds": 13.926835041958839,
+   "peak_memory_gb": 19.26641845703125,
+   "commit": "e0f9862",
+   "resident_gb": [
+    {
+     "at": "19:48:14",
+     "gb": 0.0159454345703125
+    },
+    {
+     "at": "19:48:19",
+     "gb": 1.8697967529296875
+    },
+    {
+     "at": "19:48:24",
+     "gb": 4.253570556640625
+    },
+    {
+     "at": "19:48:29",
+     "gb": 6.4912872314453125
+    },
+    {
+     "at": "19:48:34",
+     "gb": 8.472213745117188
+    },
+    {
+     "at": "19:48:39",
+     "gb": 8.472213745117188
+    },
+    {
+     "at": "19:48:44",
+     "gb": 8.5491943359375
+    },
+    {
+     "at": "19:48:49",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:48:54",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:48:59",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:04",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:09",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:14",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:19",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:24",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:29",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:34",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:39",
+     "gb": 8.549163818359375
+    },
+    {
+     "at": "19:49:44",
+     "gb": 9.44488525390625
+    },
+    {
+     "at": "19:49:49",
+     "gb": 9.444900512695312
+    },
+    {
+     "at": "19:49:54",
+     "gb": 9.444931030273438
+    }
+   ]
+  }
+ ],
+ "resident_gb_during_package_1": {
+  "what": "what ps gave for the four runs of package 1 (288 windows each) while they trained, read twice by hand, with the time since the start of the package (16:18:09); what each process recorded as its peak is in its results.json (cost.peak_memory_mb)",
+  "after_14_min_40_s": {
+   "p1_black_box_r0": 2.74,
+   "p1_hybrid_r0": 4.27,
+   "p1_hybrid_lr_falling_r0": 4.62,
+   "p1_hybrid_lr_low_r0": 4.31
+  },
+  "after_1_h_36_min": {
+   "p1_black_box_r0": 2.38,
+   "p1_hybrid_r0": 5.34,
+   "p1_hybrid_lr_falling_r0": 4.8,
+   "p1_hybrid_lr_low_r0": 4.69
+  }
+ }
+}

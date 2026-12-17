@@ -1,0 +1,11 @@
+# Package 1: the black box beside three versions of the hybrid's baseline that differ only in
+# the learning rate: the baseline's, one that falls over the epochs, and a lower constant one;
+# one repetition each, 288 windows and 12 epochs. Four runs side by side, one core each.
+#     python experiments/batch.py start experiments/packages/package_1.yaml
+name: package_1
+at_once: 4
+runs:
+  - p1_black_box.yaml
+  - p1_hybrid.yaml
+  - p1_hybrid_lr_falling.yaml
+  - p1_hybrid_lr_low.yaml

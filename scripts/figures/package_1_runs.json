@@ -1,0 +1,7 @@
+{
+ "what": "the runs that scripts/figures/package_1.py reads (in the runs directory): the four runs of experiments/packages/package_1.yaml in `folder`, the first black box beside them, and the hybrid whose rollout is drawn",
+ "folder": "experiments",
+ "runs": ["p1_black_box_r0", "p1_hybrid_r0", "p1_hybrid_lr_falling_r0", "p1_hybrid_lr_low_r0"],
+ "first_black_box": "s8_bb_stage1",
+ "shown_hybrid": "p1_hybrid_lr_falling_r0"
+}

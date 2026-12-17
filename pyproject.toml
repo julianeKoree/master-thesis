@@ -1,0 +1,32 @@
+[project]
+name = "vsgnn"
+version = "0.1.0"
+description = "Physics-guided graph neural networks for virtual sensing of Warren truss bridges with nonlinear bearings (MSc thesis, ETH Zurich)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12,<3.13"
+# The versions the thesis was made with. The full pinned environment is requirements.txt.
+dependencies = [
+    "numpy==2.5.2",
+    "scipy==1.18.1",
+    "openseespy==3.8.0.0",
+    "torch==2.14.0",
+    "torch-geometric==2.8.0.post1",
+    "h5py",
+    "pyyaml",
+    "tensorboard",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+notebooks = ["ipykernel", "nbclient"]
+
+[project.scripts]
+vsgnn = "vsgnn.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

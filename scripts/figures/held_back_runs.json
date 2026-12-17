@@ -1,0 +1,36 @@
+{
+ "what": "the runs that scripts/figures/package_4s.py held-back reads (in the runs directory): the stage-2 pair of package 3, the further versions of the 2-span that neither trained on (5 to 9), and what each is called in a figure",
+ "folder": "experiments",
+ "runs": {
+  "the stage-2 hybrid": "p3_hybrid_stage2_r0",
+  "the stage-2 black box": "p3_black_box_stage2_r0"
+ },
+ "further_versions": [
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "processes": 5,
+ "leaves": {
+  "run": "the stage-2 hybrid",
+  "role": "held_back",
+  "limits_mm": [
+   1.0,
+   5.0,
+   20.0
+  ]
+ },
+ "looks": {
+  "the stage-2 hybrid": {
+   "colour": "ORANGE"
+  },
+  "the stage-2 black box": {
+   "colour": "AQUA"
+  }
+ },
+ "titles": {
+  "versions": "Stage 2 on the versions of the 2-span neither run trained on (Loma Prieta as recorded): variant 4, and the further ones"
+ }
+}

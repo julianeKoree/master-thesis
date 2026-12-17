@@ -1,0 +1,27 @@
+{
+ "what": "the runs that scripts/figures/package_3.py package-3 reads (in the runs directory), and what each is called in a figure: the eight runs of the list `list` in `folder`",
+ "folder": "experiments",
+ "list": "experiments/packages/package_3.yaml",
+ "records": "package_3_2026-12-15",
+ "events": {"validation": "Loma Prieta as recorded (the validation events)", "final": "San Fernando as recorded (the final evaluation)"},
+ "comparison": {
+  "the black box": ["p3_black_box_r0", "p3_black_box_r1", "p3_black_box_r2"],
+  "the hybrid": ["p3_hybrid_r0", "p3_hybrid_r1", "p3_hybrid_r2"]
+ },
+ "shown": {"bridge": "2span", "variant": 1, "final_record": "sanfernando", "chosen_on": "the black box",
+           "runs": {"the black box": "p3_black_box_r0", "the hybrid": "p3_hybrid_r0"}},
+ "stage_2": {"held_back": {"variant": 4, "record": "lomaprieta"}, "chosen_on": "the hybrid",
+             "runs": {"the black box": {"run": "p3_black_box_stage2_r0", "estimate": "the black box: its estimate at every step"},
+                      "the hybrid": {"run": "p3_hybrid_stage2_r0", "estimate": "the hybrid: its estimate at every step",
+                                     "core": "the hybrid: the pair its core runs on"}}},
+ "projection": {"file": "results/package_1_2026-12-14/projection.json",
+                "size": "576 windows, 6 epochs, four at a time, hybrids and black boxes in turn"},
+ "titles": {
+  "comparison": "Package 3, the main comparison: rollout over whole events, the kept checkpoints of three repetitions",
+  "histories": "Variant 1 of the 2-span, San Fernando as recorded: the rollouts of the two models (repetition 0 of each)",
+  "rows": {"the black box": "The black box", "the hybrid": "The hybrid"},
+  "damping_pair": "Stage 2 on the variant the two runs held back (variant 4 of the 2-span, Loma Prieta as recorded): the damping pair",
+  "damping_axis": "the pair over the true value",
+  "schedule": "Package 3: its runs, each from its start to its end"
+ }
+}

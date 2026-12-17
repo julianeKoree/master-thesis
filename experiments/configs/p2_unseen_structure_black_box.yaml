@@ -1,0 +1,15 @@
+# Package 2: the side studies, on the black box only, one series each, one change from
+# the black box of package 1 cut after its eighth epoch (p2_setup.yaml).
+# The unseen bridge, which runs on both models: trained on the 3-span, validated on Loma
+# Prieta on the 3-span, tested on the 2-span under the five train and validation records as
+# recorded, in all its versions. The normaliser is fitted on the model's own training set.
+base: p2_setup.yaml
+overrides:
+  experiment.name: p2_unseen_structure_black_box
+  data.normaliser_fit: training_set
+  experiment.train.bridges: [3span]
+  experiment.val.bridges: [3span]
+  experiment.test.bridges: [2span]
+  experiment.test.versions: [design, 0, 1, 2, 3, 4]
+  experiment.test.records: [elcentro, kerncounty, landers, hectormine, lomaprieta]
+  experiment.test.modes: [both]

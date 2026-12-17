@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis and this repository."
+title: "Code for the Master's thesis \"Physics-Guided Graph Neural Networks for Virtual Sensing in Structural Dynamics\""
+type: software
+authors:
+  - family-names: Eckinger
+    given-names: Julian
+    affiliation: "ETH Zürich, Institute of Structural Engineering (IBK)"
+version: thesis-submission
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/julianeKoree/master-thesis"
+url: "https://github.com/julianeKoree/master-thesis/releases/tag/thesis-submission"
+keywords:
+  - graph neural networks
+  - virtual sensing
+  - structural dynamics
+  - physics-guided machine learning
+  - OpenSees
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Physics-Guided Graph Neural Networks for Virtual Sensing in Structural Dynamics"
+  authors:
+    - family-names: Eckinger
+      given-names: Julian
+  institution:
+    name: "ETH Zürich, Institute of Structural Engineering (IBK)"
+  year: 2026
+references:
+  - type: article
+    title: "PiGGO: Physics-Guided Learnable Graph Kalman Filters for Virtual Sensing of Nonlinear Dynamic Structures under Uncertainty"
+    authors:
+      - family-names: Haywood-Alexander
+        given-names: Marcus
+      - family-names: Duthé
+        given-names: Gregory
+      - family-names: Chatzi
+        given-names: Eleni
+    year: 2026
+    notes: "arXiv preprint arXiv:2604.26593"

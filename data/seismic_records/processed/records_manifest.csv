@@ -1,0 +1,7 @@
+tag,event,date,mag,station,source,dt,npts,duration_s,native_dt,pga_h1_ms2,pga_h2_ms2,pga_v_ms2
+elcentro,Imperial Valley (El Centro),1940-05-18,6.9,El Centro #117,Caltech EERL Vol II,0.005,10693,53.46,0.02,3.4170499999999997,2.10142,2.06334
+kerncounty,Kern County (Taft),1952-07-21,7.3,Taft Lincoln School,Caltech EERL Vol II,0.005,10849,54.24,0.02,1.5270500000000002,1.7594,1.0283799999999998
+sanfernando,San Fernando (Pacoima Dam),1971-02-09,6.6,Pacoima Dam,Caltech EERL Vol II,0.005,4093,20.46,0.02,11.48062,10.54946,6.95971
+hectormine,Hector Mine,1999-10-16,7.1,Joshua Tree Fire Station,CSMIP/CDMG .V2,0.005,9999,49.99,0.01,1.8597139999999999,1.4298359999999999,1.1878140000000001
+landers,Landers,1992-06-28,7.3,Joshua Tree,CSMIP/CDMG .V2,0.005,15997,79.98,0.02,2.78377,2.68308,1.77733
+lomaprieta,Loma Prieta,1989-10-17,6.9,Corralitos,CSMIP/CDMG .V2,0.005,7997,39.98,0.02,4.693840000000001,6.176950000000001,4.31056

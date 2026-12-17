@@ -1,0 +1,7 @@
+# Package 1: the hybrid of p1_hybrid.yaml with a lower constant learning rate: 3e-4 where the
+# baseline has 1e-3, under the same rule (`schedule: plateau`): like the baseline's it is halved
+# on the sixth epoch in a row without a better validation rollout.
+base: p1_hybrid.yaml
+overrides:
+  experiment.name: p1_hybrid_lr_low
+  training.optimiser.lr: 3.0e-4

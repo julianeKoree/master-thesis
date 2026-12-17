@@ -1,0 +1,16 @@
+# Package 3b: the six stage-1 runs of package 3, continued. The three black boxes and three
+# hybrids of package 3's main comparison continue from where they ended, 6 more epochs each at
+# the rate they ended on (1e-4, held constant), all six side by side. The kept checkpoint is the
+# best of all 12 epochs on Loma Prieta, as before. The continued runs are scored once more on San
+# Fernando, which is the second time this test record is used; the checkpoint is never chosen on San
+# Fernando. Each run goes on from its run of package 3 in the same folder of runs, and leaves
+# that run and its records as they are.
+#     python experiments/batch.py start experiments/packages/package_3b.yaml
+#     python experiments/batch.py final experiments/packages/package_3b.yaml    # once, when all six have ended
+name: package_3b
+at_once: 6
+final_records: [sanfernando]            # scored once more on San Fernando; the Tohoku record was never used
+apart_s: 60                             # a run takes most memory while it loads its 576 windows: the loads do not coincide
+runs:                                   # the hybrids first: they hold more while they load
+  - {config: p3b_hybrid.yaml, repetitions: [0, 1, 2]}
+  - {config: p3b_black_box.yaml, repetitions: [0, 1, 2]}

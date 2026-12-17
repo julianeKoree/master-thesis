@@ -1,0 +1,10 @@
+# Package 2b: the unseen bridge again: both models trained on the 2-span and the 3-span and
+# tested on the 1-span, at the size of package 2 (288 windows, 8 epochs), both with the falling
+# rate. Two runs side by side.
+#     python experiments/batch.py start experiments/packages/package_2b.yaml
+name: package_2b
+at_once: 2
+apart_s: 30                             # a run takes most memory while it loads its 288 windows
+runs:
+  - p2b_unseen_structure_hybrid.yaml    # the longer of the two
+  - p2b_unseen_structure_black_box.yaml

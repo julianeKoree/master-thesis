@@ -1,0 +1,4094 @@
+{
+ "generated": "2026-12-13",
+ "commit": "e68535f",
+ "runs": 270,
+ "runs_with_a_warning": 151,
+ "what": "modes",
+ "model_dt": 0.002,
+ "pga_v_cap_g": 1.0,
+ "pga_h_g": 0.7,
+ "envelope": "imposed",
+ "damping_ratio": 0.02,
+ "min_steps": 10,
+ "safeguard": 0.02,
+ "hard_contact": "peak force above 0.5 F_ref",
+ "bridges": [
+  "design",
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "groups": [
+  {
+   "geometry": "1span",
+   "mode": "horizontal",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.01034379559313157,
+   "share_contact": 0.01034379559313157,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 6,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.011335153941117055,
+     "share_contact": 0.011335153941117055,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.013729377875874452,
+     "share_contact": 0.013729377875874452,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.00998840297781602,
+     "share_contact": 0.00998840297781602,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.0076689985410197895,
+     "share_contact": 0.0076689985410197895,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.012120758669709327,
+     "share_contact": 0.012120758669709327,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.0072200815532527775,
+     "share_contact": 0.0072200815532527775,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "horizontal",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.04224278849108317,
+   "share_contact": 0.04224278849108317,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04218133549647874,
+     "share_contact": 0.04218133549647874,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04874451532023155,
+     "share_contact": 0.04874451532023155,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.035286309501862026,
+     "share_contact": 0.035286309501862026,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03543379668891265,
+     "share_contact": 0.03543379668891265,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.05084620773570296,
+     "share_contact": 0.05084620773570296,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.040964566203311084,
+     "share_contact": 0.040964566203311084,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "horizontal",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.034211864336142296,
+   "share_contact": 0.034211864336142296,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.0345827811257533,
+     "share_contact": 0.0345827811257533,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.0371333550048761,
+     "share_contact": 0.0371333550048761,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03163211722637593,
+     "share_contact": 0.03163211722637593,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03373258983271236,
+     "share_contact": 0.03373258983271236,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03683328748968518,
+     "share_contact": 0.03683328748968518,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03135705533745092,
+     "share_contact": 0.03135705533745092,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "horizontal",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.04137328639248947,
+   "share_contact": 0.04137328639248947,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03960633701392223,
+     "share_contact": 0.03960633701392223,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04476716274603937,
+     "share_contact": 0.04476716274603937,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03704592734837574,
+     "share_contact": 0.03704592734837574,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04128660585693711,
+     "share_contact": 0.04128660585693711,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04520723315730517,
+     "share_contact": 0.04520723315730517,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.040326452232357174,
+     "share_contact": 0.040326452232357174,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "horizontal",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.016415720407516717,
+   "share_contact": 0.016415720407516717,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 4,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.013205942674203391,
+     "share_contact": 0.013205942674203391,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.021359611825321395,
+     "share_contact": 0.021359611825321395,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.010154569556300334,
+     "share_contact": 0.010154569556300334,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.014056325346405883,
+     "share_contact": 0.014056325346405883,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.022860287129208144,
+     "share_contact": 0.022860287129208144,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.016857585913661148,
+     "share_contact": 0.016857585913661148,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "vertical",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.0035476911949920815,
+   "share_pounding": 0.0,
+   "share_contact": 0.0035476911949920815,
+   "max_lift_mm": 20.40095011280101,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 6,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.004451760128689536,
+     "share_pounding": 0.0,
+     "share_contact": 0.004451760128689536,
+     "max_lift_mm": 13.581509211244539,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.002169765440873892,
+     "share_pounding": 0.0,
+     "share_contact": 0.002169765440873892,
+     "max_lift_mm": 3.0332305327878313,
+     "below_safeguard": true
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.004152482136844862,
+     "share_pounding": 0.0,
+     "share_contact": 0.004152482136844862,
+     "max_lift_mm": 11.394533466824102,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.004489169877670121,
+     "share_pounding": 0.0,
+     "share_contact": 0.004489169877670121,
+     "max_lift_mm": 20.40095011280101,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0022819946878156446,
+     "share_pounding": 0.0,
+     "share_contact": 0.0022819946878156446,
+     "max_lift_mm": 1.9753377976586122,
+     "below_safeguard": true
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.003740974898058434,
+     "share_pounding": 0.0,
+     "share_contact": 0.003740974898058434,
+     "max_lift_mm": 8.043966195310725,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "vertical",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.015234197362437472,
+   "share_pounding": 0.0,
+   "share_contact": 0.015234197362437472,
+   "max_lift_mm": 95.50349743952786,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 4,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.014011282769809372,
+     "share_pounding": 0.0,
+     "share_contact": 0.014011282769809372,
+     "max_lift_mm": 57.38088351174922,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.020168872829172967,
+     "share_pounding": 0.0,
+     "share_contact": 0.020168872829172967,
+     "max_lift_mm": 57.96719516861878,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.008812359426274842,
+     "share_pounding": 0.0,
+     "share_contact": 0.008812359426274842,
+     "max_lift_mm": 40.50608059364237,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.010324103093543749,
+     "share_pounding": 0.0,
+     "share_contact": 0.010324103093543749,
+     "max_lift_mm": 72.97283836350348,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.022233693447881717,
+     "share_pounding": 0.0,
+     "share_contact": 0.022233693447881717,
+     "max_lift_mm": 95.50349743952786,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.015854872607942185,
+     "share_pounding": 0.0,
+     "share_contact": 0.015854872607942185,
+     "max_lift_mm": 93.45969686154923,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "vertical",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.01452410125611596,
+   "share_pounding": 0.0,
+   "share_contact": 0.01452410125611596,
+   "max_lift_mm": 91.42004410054268,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 6,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.01607861768898002,
+     "share_pounding": 0.0,
+     "share_contact": 0.01607861768898002,
+     "max_lift_mm": 42.080640709172314,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.016628741466830035,
+     "share_pounding": 0.0,
+     "share_contact": 0.016628741466830035,
+     "max_lift_mm": 58.86680834042676,
+     "below_safeguard": true
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.01610362331524593,
+     "share_pounding": 0.0,
+     "share_contact": 0.01610362331524593,
+     "max_lift_mm": 45.85707798205757,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.008501912930409342,
+     "share_pounding": 0.0,
+     "share_contact": 0.008501912930409342,
+     "max_lift_mm": 36.44549004248829,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.01457828011302543,
+     "share_pounding": 0.0,
+     "share_contact": 0.01457828011302543,
+     "max_lift_mm": 91.42004410054268,
+     "below_safeguard": true
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.015253432022204996,
+     "share_pounding": 0.0,
+     "share_contact": 0.015253432022204996,
+     "max_lift_mm": 50.49066112160038,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "vertical",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.023937163279458048,
+   "share_pounding": 0.0,
+   "share_contact": 0.023937163279458048,
+   "max_lift_mm": 142.7637037534857,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 1,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.020163226116178587,
+     "share_pounding": 0.0,
+     "share_contact": 0.020163226116178587,
+     "max_lift_mm": 100.37930081072463,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.02372379580732917,
+     "share_pounding": 0.0,
+     "share_contact": 0.02372379580732917,
+     "max_lift_mm": 89.00037057340717,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.019323091694671148,
+     "share_pounding": 0.0,
+     "share_contact": 0.019323091694671148,
+     "max_lift_mm": 90.86758108328358,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.023843815010401663,
+     "share_pounding": 0.0,
+     "share_contact": 0.023843815010401663,
+     "max_lift_mm": 142.7637037534857,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.030044807169147064,
+     "share_pounding": 0.0,
+     "share_contact": 0.030044807169147064,
+     "max_lift_mm": 106.64627290391098,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.026524243879020644,
+     "share_pounding": 0.0,
+     "share_contact": 0.026524243879020644,
+     "max_lift_mm": 110.98614833888652,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "vertical",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.00265119303686659,
+   "share_pounding": 0.0,
+   "share_contact": 0.00265119303686659,
+   "max_lift_mm": 10.684599981983736,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 6,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.004201890850882897,
+     "share_pounding": 0.0,
+     "share_contact": 0.004201890850882897,
+     "max_lift_mm": 10.684599981983736,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0028012605672552648,
+     "share_pounding": 0.0,
+     "share_contact": 0.0028012605672552648,
+     "max_lift_mm": 8.793970883651266,
+     "below_safeguard": true
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0029013055875143816,
+     "share_pounding": 0.0,
+     "share_contact": 0.0029013055875143816,
+     "max_lift_mm": 8.079646292895184,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.00235105797608924,
+     "share_pounding": 0.0,
+     "share_contact": 0.00235105797608924,
+     "max_lift_mm": 0.8677936399531704,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0012505627532389575,
+     "share_pounding": 0.0,
+     "share_contact": 0.0012505627532389575,
+     "max_lift_mm": 0.9268101899947835,
+     "below_safeguard": true
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0024010804862187986,
+     "share_pounding": 0.0,
+     "share_contact": 0.0024010804862187986,
+     "max_lift_mm": 5.319199572751958,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "both",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.0003179828663349669,
+   "share_pounding": 0.010393675258439017,
+   "share_contact": 0.010711658124773983,
+   "max_lift_mm": 4.917297092251484,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 6,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0006359657326699338,
+     "share_pounding": 0.011335153941117055,
+     "share_contact": 0.011971119673786989,
+     "max_lift_mm": 0.6939958788877975,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.013766787624855037,
+     "share_contact": 0.013766787624855037,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0012719314653398676,
+     "share_pounding": 0.010025812726796602,
+     "share_contact": 0.01129774419213647,
+     "max_lift_mm": 4.917297092251484,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.007706408290000374,
+     "share_contact": 0.007706408290000374,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.012232987916651079,
+     "share_contact": 0.012232987916651079,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.007294901051213947,
+     "share_contact": 0.007294901051213947,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "both",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.008689453437065989,
+   "share_pounding": 0.04036847215564814,
+   "share_contact": 0.04802551528335976,
+   "max_lift_mm": 56.57435821835866,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.008554256848936249,
+     "share_pounding": 0.038826001991077025,
+     "share_contact": 0.046200361343608276,
+     "max_lift_mm": 42.201404192568,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.01227830832196453,
+     "share_pounding": 0.046790310091810776,
+     "share_contact": 0.05799933630765827,
+     "max_lift_mm": 56.57435821835866,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.008591128645698906,
+     "share_pounding": 0.0333689760702039,
+     "share_contact": 0.040595848235684524,
+     "max_lift_mm": 34.7456905242994,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.006046974669075624,
+     "share_pounding": 0.03473323255042218,
+     "share_contact": 0.039747796910143435,
+     "max_lift_mm": 32.54308427607005,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.007005641384904686,
+     "share_pounding": 0.05014564359721249,
+     "share_contact": 0.056413849046864056,
+     "max_lift_mm": 21.99068855937912,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.009660410751815935,
+     "share_pounding": 0.038346668633162495,
+     "share_contact": 0.04719589985619999,
+     "max_lift_mm": 42.21078894639363,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "both",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.003675827061088745,
+   "share_pounding": 0.03392846723846199,
+   "share_contact": 0.037483433772598836,
+   "max_lift_mm": 24.058548092235704,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0055762546572978924,
+     "share_pounding": 0.03465779800455102,
+     "share_contact": 0.040234052661848915,
+     "max_lift_mm": 15.113658845220447,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.004200945212672852,
+     "share_pounding": 0.03670825935835563,
+     "share_contact": 0.04085919331849666,
+     "max_lift_mm": 6.924308500154101,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0064014403240729165,
+     "share_pounding": 0.03075692030706909,
+     "share_contact": 0.03715836063114201,
+     "max_lift_mm": 24.058548092235704,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0005501237778500163,
+     "share_pounding": 0.03368257858018054,
+     "share_contact": 0.03423270235803056,
+     "max_lift_mm": 1.1165153666251204,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0034507764246955565,
+     "share_pounding": 0.03640819184316471,
+     "share_contact": 0.039183816358680706,
+     "max_lift_mm": 13.292304424747579,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0018754219699432372,
+     "share_pounding": 0.03135705533745092,
+     "share_contact": 0.03323247730739416,
+     "max_lift_mm": 4.623663044300268,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "both",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.015655838267456125,
+   "share_pounding": 0.041139915719848506,
+   "share_contact": 0.054595401930975625,
+   "max_lift_mm": 29.33042895806457,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.011601856297007522,
+     "share_pounding": 0.04056649063850216,
+     "share_contact": 0.050048007681228995,
+     "max_lift_mm": 18.97332547795852,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.019043046887502,
+     "share_pounding": 0.04656745079212674,
+     "share_contact": 0.06329012642022723,
+     "max_lift_mm": 28.800154077351017,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.009441510641702672,
+     "share_pounding": 0.03648583773403745,
+     "share_contact": 0.04388702192350776,
+     "max_lift_mm": 20.414656833902846,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.014562329972795647,
+     "share_pounding": 0.039446311409825574,
+     "share_contact": 0.05144823171707473,
+     "max_lift_mm": 16.705390062701582,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.02884461513842215,
+     "share_pounding": 0.04500720115218435,
+     "share_contact": 0.07157145143222916,
+     "max_lift_mm": 29.33042895806457,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.010441670667306769,
+     "share_pounding": 0.038766202592414784,
+     "share_contact": 0.047327572411585854,
+     "max_lift_mm": 26.67336773150754,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "1span",
+   "mode": "both",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.0013839561135844463,
+   "share_pounding": 0.016382372067430345,
+   "share_contact": 0.01776632818101479,
+   "max_lift_mm": 4.935643404215265,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 4,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.002000900405182332,
+     "share_pounding": 0.013155920164073832,
+     "share_contact": 0.015156820569256164,
+     "max_lift_mm": 2.039019391490373,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0025511480166074733,
+     "share_pounding": 0.021359611825321395,
+     "share_contact": 0.023910759841928867,
+     "max_lift_mm": 4.935643404215265,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0017507878545345405,
+     "share_pounding": 0.010154569556300334,
+     "share_contact": 0.011905357410834875,
+     "max_lift_mm": 1.237021648584624,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.013906257816017207,
+     "share_contact": 0.013906257816017207,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.0229103096393377,
+     "share_contact": 0.0229103096393377,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.002000900405182332,
+     "share_pounding": 0.016807563403531588,
+     "share_contact": 0.01880846380871392,
+     "max_lift_mm": 3.807980031378341,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "horizontal",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.01844300624742808,
+   "share_contact": 0.01844300624742808,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 4,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.015562455575923086,
+     "share_contact": 0.015562455575923086,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.013430099884029777,
+     "share_contact": 0.013430099884029777,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.023381093112865212,
+     "share_contact": 0.023381093112865212,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.02259548838427294,
+     "share_contact": 0.02259548838427294,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.0179192697616999,
+     "share_contact": 0.0179192697616999,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.01776963076577756,
+     "share_contact": 0.01776963076577756,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "horizontal",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.07724641421776483,
+   "share_contact": 0.07724641421776483,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.07274805501272077,
+     "share_contact": 0.07274805501272077,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.06334574683824343,
+     "share_contact": 0.06334574683824343,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.09431805611887467,
+     "share_contact": 0.09431805611887467,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.08557944028612514,
+     "share_contact": 0.08557944028612514,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.07363297813502452,
+     "share_contact": 0.07363297813502452,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.07385420891560046,
+     "share_contact": 0.07385420891560046,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "horizontal",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.032824052078384305,
+   "share_contact": 0.032824052078384305,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.027131104498512165,
+     "share_contact": 0.027131104498512165,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.02933159960991223,
+     "share_contact": 0.02933159960991223,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04000900202545573,
+     "share_contact": 0.04000900202545573,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.038908754469755696,
+     "share_contact": 0.038908754469755696,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.031607111600110024,
+     "share_contact": 0.031607111600110024,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.029956740266559975,
+     "share_contact": 0.029956740266559975,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "horizontal",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.0433336000426735,
+   "share_contact": 0.0433336000426735,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04056649063850216,
+     "share_contact": 0.04056649063850216,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04436709873579773,
+     "share_contact": 0.04436709873579773,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04820771323411746,
+     "share_contact": 0.04820771323411746,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04684749559929589,
+     "share_contact": 0.04684749559929589,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03900624099855977,
+     "share_contact": 0.03900624099855977,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.041006561049767964,
+     "share_contact": 0.041006561049767964,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "horizontal",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.0197922398412619,
+   "share_contact": 0.0197922398412619,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 4,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.01730778850482717,
+     "share_contact": 0.01730778850482717,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.01910859886949127,
+     "share_contact": 0.01910859886949127,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.024260917412835776,
+     "share_contact": 0.024260917412835776,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.023360512230503727,
+     "share_contact": 0.023360512230503727,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.016857585913661148,
+     "share_contact": 0.016857585913661148,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.017858036116252314,
+     "share_contact": 0.017858036116252314,
+     "max_lift_mm": 0.0,
+     "below_safeguard": true
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "vertical",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.05749878418315813,
+   "share_pounding": 0.0,
+   "share_contact": 0.05749878418315813,
+   "max_lift_mm": 104.19742520990918,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.059294452134226176,
+     "share_pounding": 0.0,
+     "share_contact": 0.059294452134226176,
+     "max_lift_mm": 79.2059391735983,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.06105271033631365,
+     "share_pounding": 0.0,
+     "share_contact": 0.06105271033631365,
+     "max_lift_mm": 104.19742520990918,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.04840821518087614,
+     "share_pounding": 0.0,
+     "share_contact": 0.04840821518087614,
+     "max_lift_mm": 62.04870751664088,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.060454154352624294,
+     "share_pounding": 0.0,
+     "share_contact": 0.060454154352624294,
+     "max_lift_mm": 71.38549711604185,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.05963113987505144,
+     "share_pounding": 0.0,
+     "share_contact": 0.05963113987505144,
+     "max_lift_mm": 69.8163905743151,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.056152033219857095,
+     "share_pounding": 0.0,
+     "share_contact": 0.056152033219857095,
+     "max_lift_mm": 52.00580282969634,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "vertical",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.18754839423325098,
+   "share_pounding": 0.0,
+   "share_contact": 0.18754839423325098,
+   "max_lift_mm": 211.63167231228903,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.18675565060285387,
+     "share_pounding": 0.0,
+     "share_contact": 0.18675565060285387,
+     "max_lift_mm": 174.90358397372,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.21039047232771654,
+     "share_pounding": 0.0,
+     "share_contact": 0.21039047232771654,
+     "max_lift_mm": 192.13914603728827,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.1855757531064489,
+     "share_pounding": 0.0,
+     "share_contact": 0.1855757531064489,
+     "max_lift_mm": 211.63167231228903,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.18977913793739168,
+     "share_pounding": 0.0,
+     "share_contact": 0.18977913793739168,
+     "max_lift_mm": 164.7264974466334,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.195752369012942,
+     "share_pounding": 0.0,
+     "share_contact": 0.195752369012942,
+     "max_lift_mm": 181.99342418061764,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.15703698241215294,
+     "share_pounding": 0.0,
+     "share_contact": 0.15703698241215294,
+     "max_lift_mm": 140.93375885271132,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "vertical",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.14053161961441324,
+   "share_pounding": 0.0,
+   "share_contact": 0.14053161961441324,
+   "max_lift_mm": 194.34745408400528,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.1426821034732815,
+     "share_pounding": 0.0,
+     "share_contact": 0.1426821034732815,
+     "max_lift_mm": 171.0343696466444,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.15075892075717037,
+     "share_pounding": 0.0,
+     "share_contact": 0.15075892075717037,
+     "max_lift_mm": 194.34745408400528,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.13665574754319723,
+     "share_pounding": 0.0,
+     "share_contact": 0.13665574754319723,
+     "max_lift_mm": 141.83330032125332,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.14263209222074966,
+     "share_pounding": 0.0,
+     "share_contact": 0.14263209222074966,
+     "max_lift_mm": 171.11423849098813,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.14325723287739742,
+     "share_pounding": 0.0,
+     "share_contact": 0.14325723287739742,
+     "max_lift_mm": 166.88304631344275,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.1272036208146833,
+     "share_pounding": 0.0,
+     "share_contact": 0.1272036208146833,
+     "max_lift_mm": 185.09860023323088,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "vertical",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.12684696218061556,
+   "share_pounding": 0.0,
+   "share_contact": 0.12684696218061556,
+   "max_lift_mm": 223.37587238523625,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.11097775644103057,
+     "share_pounding": 0.0,
+     "share_contact": 0.11097775644103057,
+     "max_lift_mm": 199.13204588207037,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.11681869099055849,
+     "share_pounding": 0.0,
+     "share_contact": 0.11681869099055849,
+     "max_lift_mm": 223.37587238523625,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.14178268522963675,
+     "share_pounding": 0.0,
+     "share_contact": 0.14178268522963675,
+     "max_lift_mm": 196.8568806313125,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.12914066250600095,
+     "share_pounding": 0.0,
+     "share_contact": 0.12914066250600095,
+     "max_lift_mm": 205.91316095887416,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.14546327412385981,
+     "share_pounding": 0.0,
+     "share_contact": 0.14546327412385981,
+     "max_lift_mm": 200.75741302777502,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.11689870379260682,
+     "share_pounding": 0.0,
+     "share_contact": 0.11689870379260682,
+     "max_lift_mm": 206.56010883676234,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "vertical",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.07943574608573858,
+   "share_pounding": 0.0,
+   "share_contact": 0.07943574608573858,
+   "max_lift_mm": 114.63562151316756,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.07813516082237007,
+     "share_pounding": 0.0,
+     "share_contact": 0.07813516082237007,
+     "max_lift_mm": 90.16781573483452,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.08323745685558501,
+     "share_pounding": 0.0,
+     "share_contact": 0.08323745685558501,
+     "max_lift_mm": 78.58716916477611,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.08783952778750438,
+     "share_pounding": 0.0,
+     "share_contact": 0.08783952778750438,
+     "max_lift_mm": 110.89404167248047,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.08283727677454855,
+     "share_pounding": 0.0,
+     "share_contact": 0.08283727677454855,
+     "max_lift_mm": 108.1328336140292,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.09149117102696214,
+     "share_pounding": 0.0,
+     "share_contact": 0.09149117102696214,
+     "max_lift_mm": 114.63562151316756,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.05307388324746136,
+     "share_pounding": 0.0,
+     "share_contact": 0.05307388324746136,
+     "max_lift_mm": 60.098934140618944,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "both",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.04120683850211365,
+   "share_pounding": 0.015662214906537977,
+   "share_contact": 0.04960532714825484,
+   "max_lift_mm": 70.56080406798773,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.040477348396992255,
+     "share_pounding": 0.012382626912573417,
+     "share_contact": 0.045714713254274064,
+     "max_lift_mm": 64.95947869966588,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.040402528899031086,
+     "share_pounding": 0.010886236953350044,
+     "share_contact": 0.04702405446859451,
+     "max_lift_mm": 68.93659030270584,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.03797089521529311,
+     "share_pounding": 0.021061688676068984,
+     "share_contact": 0.052111780329953984,
+     "max_lift_mm": 58.32549530711397,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.03789607571733194,
+     "share_pounding": 0.01877969398825334,
+     "share_contact": 0.04724851296247802,
+     "max_lift_mm": 69.43257899103588,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.042572294339904976,
+     "share_pounding": 0.014702031349369645,
+     "share_contact": 0.050914668362575285,
+     "max_lift_mm": 67.47312795660773,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.04792188844412854,
+     "share_pounding": 0.016161011559612436,
+     "share_contact": 0.05461823351165314,
+     "max_lift_mm": 70.56080406798773,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "both",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.1781952484544572,
+   "share_pounding": 0.05847252436611236,
+   "share_contact": 0.19817976229981688,
+   "max_lift_mm": 191.27616277316238,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.18365841967479074,
+     "share_pounding": 0.052468566793259834,
+     "share_contact": 0.20014011282769809,
+     "max_lift_mm": 163.4919923278867,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.1808561631208289,
+     "share_pounding": 0.047048412669149366,
+     "share_contact": 0.19549426643560341,
+     "max_lift_mm": 191.27616277316238,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.1638213930164817,
+     "share_pounding": 0.07805759374654327,
+     "share_contact": 0.19715349728992293,
+     "max_lift_mm": 180.18078179580795,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.17672652188341137,
+     "share_pounding": 0.05899487482024999,
+     "share_contact": 0.19807529220898934,
+     "max_lift_mm": 163.8057273710582,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.18948416356329043,
+     "share_pounding": 0.05615574646952546,
+     "share_contact": 0.20556026695180857,
+     "max_lift_mm": 174.73699994742267,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.17462482946793997,
+     "share_pounding": 0.05810995169794624,
+     "share_contact": 0.19265513808487889,
+     "max_lift_mm": 156.62220284714545,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "both",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.12818300784343145,
+   "share_pounding": 0.026722679269502305,
+   "share_contact": 0.14410325656606068,
+   "max_lift_mm": 179.59860428222476,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.13332999924983122,
+     "share_pounding": 0.02225500737665975,
+     "share_contact": 0.1460078517666475,
+     "max_lift_mm": 169.0066208850142,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.13160461103748344,
+     "share_pounding": 0.022755119901977944,
+     "share_contact": 0.14283213723087695,
+     "max_lift_mm": 179.59860428222476,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.11635117901527844,
+     "share_pounding": 0.032782376034607784,
+     "share_contact": 0.13795604010902454,
+     "max_lift_mm": 142.08979110402225,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.1312545322697607,
+     "share_pounding": 0.03370758420644645,
+     "share_contact": 0.15300942712110224,
+     "max_lift_mm": 156.1638656389685,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.12762871646120377,
+     "share_pounding": 0.02345527743742342,
+     "share_contact": 0.14183191218024055,
+     "max_lift_mm": 158.76540407022847,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.12892900902703108,
+     "share_pounding": 0.025380710659898477,
+     "share_contact": 0.1429821709884724,
+     "max_lift_mm": 150.23091867938786,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "both",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.10679708753400544,
+   "share_pounding": 0.033738731530378194,
+   "share_contact": 0.12431989118258921,
+   "max_lift_mm": 148.07900143781697,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.11081773083693391,
+     "share_pounding": 0.02940470475276044,
+     "share_contact": 0.1252200352056329,
+     "max_lift_mm": 129.69006641680824,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.11873899823971835,
+     "share_pounding": 0.03652584413506161,
+     "share_contact": 0.13314130260841733,
+     "max_lift_mm": 148.07900143781697,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.09285485677708433,
+     "share_pounding": 0.04120659305488878,
+     "share_contact": 0.11877900464074252,
+     "max_lift_mm": 126.61329859425562,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.10201632261161786,
+     "share_pounding": 0.03612578012481997,
+     "share_contact": 0.12221955512882061,
+     "max_lift_mm": 133.01462712497846,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.11497839654344695,
+     "share_pounding": 0.02824451912305969,
+     "share_contact": 0.12874059849575933,
+     "max_lift_mm": 125.83279608358822,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.10137622019523124,
+     "share_pounding": 0.030924947991678668,
+     "share_contact": 0.11781885101616259,
+     "max_lift_mm": 133.1467220645433,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "2span",
+   "mode": "both",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.054407816850916245,
+   "share_pounding": 0.01844996915278542,
+   "share_contact": 0.06600470211595218,
+   "max_lift_mm": 93.54916623154037,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.06332849782402081,
+     "share_pounding": 0.015456955630033515,
+     "share_contact": 0.07133209944475014,
+     "max_lift_mm": 75.96574662723876,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.057826021709769394,
+     "share_pounding": 0.016057225751588213,
+     "share_contact": 0.06808063628632885,
+     "max_lift_mm": 63.56556974726547,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.03506577960082037,
+     "share_pounding": 0.0253113901255565,
+     "share_contact": 0.053624130858886496,
+     "max_lift_mm": 40.623419534861924,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.05612525636536441,
+     "share_pounding": 0.022810264619078584,
+     "share_contact": 0.07168225701565704,
+     "max_lift_mm": 54.0074411631258,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.07228252713721174,
+     "share_pounding": 0.01385623530588765,
+     "share_contact": 0.0795357911059977,
+     "max_lift_mm": 93.54916623154037,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.04181881846831074,
+     "share_pounding": 0.017207743484568057,
+     "share_contact": 0.051773297984092845,
+     "max_lift_mm": 44.71922233092874,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "horizontal",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.043819285972591125,
+   "share_contact": 0.043819285972591125,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03815794396019603,
+     "share_contact": 0.03815794396019603,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.0532714825483521,
+     "share_contact": 0.0532714825483521,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.05057798062175003,
+     "share_contact": 0.05057798062175003,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04066439714189518,
+     "share_contact": 0.04066439714189518,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04848303467883731,
+     "share_contact": 0.04848303467883731,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03176087688451611,
+     "share_contact": 0.03176087688451611,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "horizontal",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.041351720069318976,
+   "share_contact": 0.041351720069318976,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03724051473028281,
+     "share_contact": 0.03724051473028281,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.044688617676339366,
+     "share_contact": 0.044688617676339366,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04424615611518749,
+     "share_contact": 0.04424615611518749,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.041665130341801554,
+     "share_contact": 0.041665130341801554,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.044909848456915306,
+     "share_contact": 0.044909848456915306,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03536005309538734,
+     "share_contact": 0.03536005309538734,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "horizontal",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.02902736449034366,
+   "share_contact": 0.02902736449034366,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.022655097396914306,
+     "share_contact": 0.022655097396914306,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.032457302893150956,
+     "share_contact": 0.032457302893150956,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.03543297241879423,
+     "share_contact": 0.03543297241879423,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.030231802155484985,
+     "share_contact": 0.030231802155484985,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.030681903428271363,
+     "share_contact": 0.030681903428271363,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.022705108649446127,
+     "share_contact": 0.022705108649446127,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "horizontal",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.04962794047047528,
+   "share_contact": 0.04962794047047528,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04780764922387582,
+     "share_contact": 0.04780764922387582,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.052848455752920465,
+     "share_contact": 0.052848455752920465,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.051208193310929746,
+     "share_contact": 0.051208193310929746,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04952792446791487,
+     "share_contact": 0.04952792446791487,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.05248839814370299,
+     "share_contact": 0.05248839814370299,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.04388702192350776,
+     "share_contact": 0.04388702192350776,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "horizontal",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.0,
+   "share_pounding": 0.024360962433094893,
+   "share_contact": 0.024360962433094893,
+   "max_lift_mm": 0.0,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0,
+     "share_pounding": 0.02296033214946726,
+     "share_contact": 0.02296033214946726,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0,
+     "share_pounding": 0.024861187534390476,
+     "share_contact": 0.024861187534390476,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.0,
+     "share_pounding": 0.02556150267620429,
+     "share_contact": 0.02556150267620429,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.0,
+     "share_pounding": 0.023310489720374167,
+     "share_contact": 0.023310489720374167,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.0,
+     "share_pounding": 0.026311840328147665,
+     "share_contact": 0.026311840328147665,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.0,
+     "share_pounding": 0.023160422189985493,
+     "share_contact": 0.023160422189985493,
+     "max_lift_mm": 0.0,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "vertical",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.021130273215866722,
+   "share_pounding": 0.0,
+   "share_contact": 0.021130273215866722,
+   "max_lift_mm": 34.644621563397344,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 2,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.0229321761250982,
+     "share_pounding": 0.0,
+     "share_contact": 0.0229321761250982,
+     "max_lift_mm": 28.129554598374426,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.020388313194418466,
+     "share_pounding": 0.0,
+     "share_contact": 0.020388313194418466,
+     "max_lift_mm": 19.396165825537395,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.019078971980098013,
+     "share_pounding": 0.0,
+     "share_contact": 0.019078971980098013,
+     "max_lift_mm": 20.038956417405,
+     "below_safeguard": true
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.01997680595563204,
+     "share_pounding": 0.0,
+     "share_contact": 0.01997680595563204,
+     "max_lift_mm": 28.735290547417712,
+     "below_safeguard": true
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.020650181437282557,
+     "share_pounding": 0.0,
+     "share_contact": 0.020650181437282557,
+     "max_lift_mm": 24.02797755166134,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.023755190602671054,
+     "share_pounding": 0.0,
+     "share_contact": 0.023755190602671054,
+     "max_lift_mm": 34.644621563397344,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "vertical",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.11636739058294311,
+   "share_pounding": 0.0,
+   "share_contact": 0.11636739058294311,
+   "max_lift_mm": 101.42717403798734,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.11363887762250655,
+     "share_pounding": 0.0,
+     "share_contact": 0.11363887762250655,
+     "max_lift_mm": 85.3683815382358,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.12127133955237639,
+     "share_pounding": 0.0,
+     "share_contact": 0.12127133955237639,
+     "max_lift_mm": 83.11604388138447,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.12012831385273405,
+     "share_pounding": 0.0,
+     "share_contact": 0.12012831385273405,
+     "max_lift_mm": 93.18367878497787,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.10829246709192139,
+     "share_pounding": 0.0,
+     "share_contact": 0.10829246709192139,
+     "max_lift_mm": 99.15633733640986,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.11319641606135467,
+     "share_pounding": 0.0,
+     "share_contact": 0.11319641606135467,
+     "max_lift_mm": 87.90042824815798,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.1216769293167656,
+     "share_pounding": 0.0,
+     "share_contact": 0.1216769293167656,
+     "max_lift_mm": 101.42717403798734,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "vertical",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.09807206621489835,
+   "share_pounding": 0.0,
+   "share_contact": 0.09807206621489835,
+   "max_lift_mm": 101.37260459633029,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.08987022079967993,
+     "share_pounding": 0.0,
+     "share_contact": 0.08987022079967993,
+     "max_lift_mm": 82.49443232223261,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.0974469255582506,
+     "share_pounding": 0.0,
+     "share_contact": 0.0974469255582506,
+     "max_lift_mm": 101.37260459633029,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.10009752194243705,
+     "share_pounding": 0.0,
+     "share_contact": 0.10009752194243705,
+     "max_lift_mm": 91.93035522841254,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.10697406916556225,
+     "share_pounding": 0.0,
+     "share_contact": 0.10697406916556225,
+     "max_lift_mm": 93.84386943232492,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.10367332649846216,
+     "share_pounding": 0.0,
+     "share_contact": 0.10367332649846216,
+     "max_lift_mm": 85.52853435243267,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.09037033332499812,
+     "share_pounding": 0.0,
+     "share_contact": 0.09037033332499812,
+     "max_lift_mm": 51.068002535092695,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "vertical",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.06559049447911666,
+   "share_pounding": 0.0,
+   "share_contact": 0.06559049447911666,
+   "max_lift_mm": 76.76101187058825,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.062209953592574814,
+     "share_pounding": 0.0,
+     "share_contact": 0.062209953592574814,
+     "max_lift_mm": 76.76101187058825,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.06745079212674028,
+     "share_pounding": 0.0,
+     "share_contact": 0.06745079212674028,
+     "max_lift_mm": 59.11429883694228,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.06613058089294287,
+     "share_pounding": 0.0,
+     "share_contact": 0.06613058089294287,
+     "max_lift_mm": 60.39192393360524,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.07633221315410466,
+     "share_pounding": 0.0,
+     "share_contact": 0.07633221315410466,
+     "max_lift_mm": 56.10412200188234,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.06445031204992799,
+     "share_pounding": 0.0,
+     "share_contact": 0.06445031204992799,
+     "max_lift_mm": 59.36803308438251,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.05696911505840935,
+     "share_pounding": 0.0,
+     "share_contact": 0.05696911505840935,
+     "max_lift_mm": 71.31620419539054,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "vertical",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.07639271005285712,
+   "share_pounding": 0.0,
+   "share_contact": 0.07639271005285712,
+   "max_lift_mm": 154.09312803051557,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.07373317993096894,
+     "share_pounding": 0.0,
+     "share_contact": 0.07373317993096894,
+     "max_lift_mm": 150.43803224168127,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.07308288729928468,
+     "share_pounding": 0.0,
+     "share_contact": 0.07308288729928468,
+     "max_lift_mm": 149.08754980791898,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.08068630883897754,
+     "share_pounding": 0.0,
+     "share_contact": 0.08068630883897754,
+     "max_lift_mm": 144.4297398748639,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.07238257215747086,
+     "share_pounding": 0.0,
+     "share_contact": 0.07238257215747086,
+     "max_lift_mm": 137.4391433518456,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.07798509329198139,
+     "share_pounding": 0.0,
+     "share_contact": 0.07798509329198139,
+     "max_lift_mm": 154.09312803051557,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.08048621879845931,
+     "share_pounding": 0.0,
+     "share_contact": 0.08048621879845931,
+     "max_lift_mm": 136.57574749955342,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "both",
+   "record": "elcentro",
+   "runs": 6,
+   "share_uplift": 0.03859439103163618,
+   "share_pounding": 0.04447395657975135,
+   "share_contact": 0.07726983651939695,
+   "max_lift_mm": 40.653799699466155,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.04081403613781751,
+     "share_pounding": 0.03871909019490479,
+     "share_contact": 0.07422094197747933,
+     "max_lift_mm": 34.17994547723795,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.03568890052747746,
+     "share_pounding": 0.05364558003815795,
+     "share_contact": 0.08402229621039242,
+     "max_lift_mm": 30.087995135256865,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.03901836818674947,
+     "share_pounding": 0.05069020986869178,
+     "share_contact": 0.08391006696345067,
+     "max_lift_mm": 31.835178364699665,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.03591335902136097,
+     "share_pounding": 0.04137518237252628,
+     "share_contact": 0.0709662938161685,
+     "max_lift_mm": 36.315934716999614,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.04100108488272044,
+     "share_pounding": 0.04915641016048782,
+     "share_contact": 0.08402229621039242,
+     "max_lift_mm": 31.49434684157358,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.03913059743369122,
+     "share_pounding": 0.03325726684373948,
+     "share_contact": 0.06647712393849838,
+     "max_lift_mm": 40.653799699466155,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "both",
+   "record": "kerncounty",
+   "runs": 6,
+   "share_uplift": 0.1183215958113639,
+   "share_pounding": 0.03674274547398695,
+   "share_contact": 0.14357263129432296,
+   "max_lift_mm": 86.70225471608434,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.1225249806423067,
+     "share_pounding": 0.0336270786475425,
+     "share_contact": 0.1452011356513403,
+     "max_lift_mm": 66.18896087580127,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.11765790346963607,
+     "share_pounding": 0.04007964308100734,
+     "share_contact": 0.14682349470889716,
+     "max_lift_mm": 56.92964177131715,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.11301205707754139,
+     "share_pounding": 0.03945282253604218,
+     "share_contact": 0.1421407765200398,
+     "max_lift_mm": 86.70225471608434,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.11684672394085764,
+     "share_pounding": 0.037277386527045465,
+     "share_contact": 0.14184580214593856,
+     "max_lift_mm": 64.52868144197238,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.11481877511891155,
+     "share_pounding": 0.03971092511338078,
+     "share_contact": 0.1425094944876664,
+     "max_lift_mm": 71.96883803974306,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.12506913461893,
+     "share_pounding": 0.030308616938903434,
+     "share_contact": 0.1429150842520556,
+     "max_lift_mm": 66.91120057455556,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "both",
+   "record": "landers",
+   "runs": 6,
+   "share_uplift": 0.09654672301267785,
+   "share_pounding": 0.026314254040492445,
+   "share_contact": 0.11652205079476216,
+   "max_lift_mm": 88.81545451977486,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.09147058088069816,
+     "share_pounding": 0.021454827336150634,
+     "share_contact": 0.10834937861018729,
+     "max_lift_mm": 50.32275452480126,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.09409617163861869,
+     "share_pounding": 0.033182466054862345,
+     "share_contact": 0.12097721987447176,
+     "max_lift_mm": 63.69992032537845,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.10219799454877347,
+     "share_pounding": 0.033832612337776,
+     "share_contact": 0.12732864894601284,
+     "max_lift_mm": 53.707925725397835,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.1004726063364257,
+     "share_pounding": 0.024255457477932535,
+     "share_contact": 0.11750143782351029,
+     "max_lift_mm": 88.81545451977486,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.10419844465004625,
+     "share_pounding": 0.027156110124778074,
+     "share_contact": 0.12302768122827636,
+     "max_lift_mm": 66.51198139961156,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.08684454002150484,
+     "share_pounding": 0.01800405091145508,
+     "share_contact": 0.10194793828611437,
+     "max_lift_mm": 56.83947046687136,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "both",
+   "record": "hectormine",
+   "runs": 6,
+   "share_uplift": 0.10144289753027151,
+   "share_pounding": 0.04756761081773084,
+   "share_contact": 0.12469995199231877,
+   "max_lift_mm": 118.43303477179002,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.09681549047847655,
+     "share_pounding": 0.04488718194911186,
+     "share_contact": 0.12009921587453992,
+     "max_lift_mm": 112.3111606795008,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.11033765402464395,
+     "share_pounding": 0.047607617218755,
+     "share_contact": 0.13410145623299727,
+     "max_lift_mm": 95.7337302156609,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.10181629060649704,
+     "share_pounding": 0.04780764922387582,
+     "share_contact": 0.125980156825092,
+     "max_lift_mm": 111.93241997798233,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.11001760281645064,
+     "share_pounding": 0.049207873259721556,
+     "share_contact": 0.13234117458793407,
+     "max_lift_mm": 101.32755437214965,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.09437510001600256,
+     "share_pounding": 0.05104816770683309,
+     "share_contact": 0.11933909425508081,
+     "max_lift_mm": 91.0978591273266,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.09529524723955833,
+     "share_pounding": 0.044847175548087696,
+     "share_contact": 0.11633861417826852,
+     "max_lift_mm": 118.43303477179002,
+     "below_safeguard": false
+    }
+   ]
+  },
+  {
+   "geometry": "3span",
+   "mode": "both",
+   "record": "lomaprieta",
+   "runs": 6,
+   "share_uplift": 0.08036116252313541,
+   "share_pounding": 0.025077951744951896,
+   "share_contact": 0.09584312940823371,
+   "max_lift_mm": 141.6890047973313,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0,
+   "by_bridge": [
+    {
+     "seed": null,
+     "share_uplift": 0.08188684908208695,
+     "share_pounding": 0.023660647291281076,
+     "share_contact": 0.09584312940823371,
+     "max_lift_mm": 129.25328629335,
+     "below_safeguard": false
+    },
+    {
+     "seed": 0,
+     "share_uplift": 0.08008603871742284,
+     "share_pounding": 0.0253113901255565,
+     "share_contact": 0.09554299434745636,
+     "max_lift_mm": 141.6890047973313,
+     "below_safeguard": false
+    },
+    {
+     "seed": 1,
+     "share_uplift": 0.08048621879845931,
+     "share_pounding": 0.027012155469961482,
+     "share_contact": 0.09694362463108398,
+     "max_lift_mm": 135.91225567461257,
+     "below_safeguard": false
+    },
+    {
+     "seed": 2,
+     "share_uplift": 0.07753489070081537,
+     "share_pounding": 0.02441098494322445,
+     "share_contact": 0.09274173378020109,
+     "max_lift_mm": 119.02360020894797,
+     "below_safeguard": false
+    },
+    {
+     "seed": 3,
+     "share_uplift": 0.08148666900105048,
+     "share_pounding": 0.028212695713070883,
+     "share_contact": 0.09919463758691412,
+     "max_lift_mm": 132.73675244349556,
+     "below_safeguard": false
+    },
+    {
+     "seed": 4,
+     "share_uplift": 0.08068630883897754,
+     "share_pounding": 0.021859836926616978,
+     "share_contact": 0.09479265669551298,
+     "max_lift_mm": 123.91348945402716,
+     "below_safeguard": false
+    }
+   ]
+  }
+ ],
+ "by_geometry_and_mode": [
+  {
+   "geometry": "1span",
+   "mode": "horizontal",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.0,
+   "share_pounding": 0.029911882638238612,
+   "share_contact": 0.029911882638238612,
+   "max_lift_mm": 0.0,
+   "runs_without_uplift": 30,
+   "keeps_uplift": false,
+   "hard_landings": {
+    "count": 0,
+    "shortest": null,
+    "median": null,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {}
+   },
+   "hard_poundings": {
+    "count": 554,
+    "shortest": 15,
+    "median": 40.0,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {
+     "15": 1,
+     "16": 1,
+     "17": 1,
+     "19": 3,
+     "20": 5,
+     "21": 1,
+     "22": 4,
+     "23": 7,
+     "24": 7,
+     "25": 9,
+     "26": 8,
+     "27": 11,
+     "28": 7,
+     "29": 11,
+     "30": 16,
+     "31": 12,
+     "32": 19,
+     "33": 20,
+     "34": 17,
+     "35": 19,
+     "36": 20,
+     "37": 26,
+     "38": 17,
+     "39": 28,
+     "40": 32,
+     "41": 22,
+     "42": 23,
+     "43": 26,
+     "44": 28,
+     "45": 25,
+     "46": 27,
+     "47": 22,
+     "48": 24,
+     "49": 12,
+     "50": 15,
+     "> 50": 28
+    }
+   },
+   "shortest_hard_contact": 15,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 10,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "1span",
+   "mode": "vertical",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.012534514634204902,
+   "share_pounding": 0.0,
+   "share_contact": 0.012534514634204902,
+   "max_lift_mm": 142.7637037534857,
+   "runs_without_uplift": 0,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 438,
+    "shortest": 6,
+    "median": 11.0,
+    "below_min_steps": 151,
+    "share_below_min_steps": 0.3447488584474886,
+    "histogram": {
+     "6": 2,
+     "7": 27,
+     "8": 54,
+     "9": 68,
+     "10": 58,
+     "11": 34,
+     "12": 15,
+     "13": 5,
+     "23": 2,
+     "24": 2,
+     "25": 1,
+     "36": 1,
+     "37": 1,
+     "49": 3,
+     "50": 1,
+     "> 50": 164
+    }
+   },
+   "hard_poundings": {
+    "count": 0,
+    "shortest": null,
+    "median": null,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {}
+   },
+   "shortest_hard_contact": 6,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": false,
+    "runs_below": 23,
+    "action": "the runs together are below the safeguard"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "1span",
+   "mode": "both",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.005835674325914188,
+   "share_pounding": 0.02942687699584624,
+   "share_contact": 0.034629883070421856,
+   "max_lift_mm": 56.57435821835866,
+   "runs_without_uplift": 6,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 181,
+    "shortest": 8,
+    "median": 85.0,
+    "below_min_steps": 25,
+    "share_below_min_steps": 0.13812154696132597,
+    "histogram": {
+     "8": 8,
+     "9": 17,
+     "10": 17,
+     "11": 17,
+     "12": 8,
+     "13": 2,
+     "14": 2,
+     "15": 1,
+     "39": 1,
+     "40": 1,
+     "42": 1,
+     "> 50": 106
+    }
+   },
+   "hard_poundings": {
+    "count": 543,
+    "shortest": 14,
+    "median": 40.0,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {
+     "14": 1,
+     "15": 1,
+     "16": 1,
+     "18": 3,
+     "19": 4,
+     "20": 1,
+     "21": 1,
+     "22": 2,
+     "23": 4,
+     "24": 6,
+     "25": 10,
+     "26": 14,
+     "27": 10,
+     "28": 9,
+     "29": 13,
+     "30": 11,
+     "31": 16,
+     "32": 22,
+     "33": 15,
+     "34": 17,
+     "35": 15,
+     "36": 20,
+     "37": 23,
+     "38": 20,
+     "39": 32,
+     "40": 40,
+     "41": 20,
+     "42": 22,
+     "43": 26,
+     "44": 28,
+     "45": 21,
+     "46": 24,
+     "47": 21,
+     "48": 20,
+     "49": 17,
+     "50": 9,
+     "> 50": 24
+    }
+   },
+   "shortest_hard_contact": 8,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 10,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "2span",
+   "mode": "horizontal",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.0,
+   "share_pounding": 0.03874882950370957,
+   "share_contact": 0.03874882950370957,
+   "max_lift_mm": 0.0,
+   "runs_without_uplift": 30,
+   "keeps_uplift": false,
+   "hard_landings": {
+    "count": 0,
+    "shortest": null,
+    "median": null,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {}
+   },
+   "hard_poundings": {
+    "count": 400,
+    "shortest": 24,
+    "median": 47.0,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {
+     "24": 1,
+     "26": 1,
+     "28": 4,
+     "29": 5,
+     "30": 7,
+     "31": 1,
+     "32": 9,
+     "33": 1,
+     "34": 7,
+     "35": 4,
+     "36": 7,
+     "37": 10,
+     "38": 5,
+     "39": 16,
+     "40": 10,
+     "41": 11,
+     "42": 20,
+     "43": 17,
+     "44": 14,
+     "45": 18,
+     "46": 17,
+     "47": 22,
+     "48": 18,
+     "49": 15,
+     "50": 8,
+     "> 50": 152
+    }
+   },
+   "shortest_hard_contact": 24,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 8,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "2span",
+   "mode": "vertical",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.12246752623112199,
+   "share_pounding": 0.0,
+   "share_contact": 0.12246752623112199,
+   "max_lift_mm": 223.37587238523625,
+   "runs_without_uplift": 0,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 2374,
+    "shortest": 5,
+    "median": 9.0,
+    "below_min_steps": 1496,
+    "share_below_min_steps": 0.6301600673967986,
+    "histogram": {
+     "5": 11,
+     "6": 166,
+     "7": 400,
+     "8": 459,
+     "9": 460,
+     "10": 285,
+     "11": 137,
+     "12": 49,
+     "13": 3,
+     "23": 4,
+     "24": 9,
+     "25": 13,
+     "26": 4,
+     "27": 8,
+     "28": 3,
+     "34": 3,
+     "35": 2,
+     "36": 2,
+     "37": 7,
+     "38": 10,
+     "39": 9,
+     "40": 4,
+     "41": 2,
+     "42": 1,
+     "43": 2,
+     "44": 1,
+     "46": 1,
+     "47": 3,
+     "48": 3,
+     "49": 5,
+     "50": 5,
+     "> 50": 303
+    }
+   },
+   "hard_poundings": {
+    "count": 0,
+    "shortest": null,
+    "median": null,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {}
+   },
+   "shortest_hard_contact": 5,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "2span",
+   "mode": "both",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.10673245456073376,
+   "share_pounding": 0.030867487814833488,
+   "share_contact": 0.12166438569953661,
+   "max_lift_mm": 191.27616277316238,
+   "runs_without_uplift": 0,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 2106,
+    "shortest": 5,
+    "median": 9.0,
+    "below_min_steps": 1313,
+    "share_below_min_steps": 0.6234567901234568,
+    "histogram": {
+     "5": 14,
+     "6": 154,
+     "7": 319,
+     "8": 440,
+     "9": 386,
+     "10": 259,
+     "11": 111,
+     "12": 33,
+     "13": 4,
+     "20": 1,
+     "21": 1,
+     "22": 2,
+     "23": 5,
+     "24": 5,
+     "25": 13,
+     "26": 9,
+     "27": 5,
+     "28": 1,
+     "30": 1,
+     "31": 1,
+     "32": 2,
+     "33": 2,
+     "34": 2,
+     "35": 2,
+     "36": 4,
+     "37": 5,
+     "38": 7,
+     "39": 6,
+     "40": 6,
+     "41": 6,
+     "42": 5,
+     "44": 3,
+     "45": 3,
+     "46": 2,
+     "47": 3,
+     "48": 7,
+     "49": 3,
+     "50": 6,
+     "> 50": 268
+    }
+   },
+   "hard_poundings": {
+    "count": 308,
+    "shortest": 11,
+    "median": 44.5,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {
+     "11": 1,
+     "12": 1,
+     "15": 1,
+     "16": 1,
+     "18": 1,
+     "19": 1,
+     "20": 2,
+     "21": 1,
+     "22": 2,
+     "25": 1,
+     "26": 2,
+     "27": 1,
+     "28": 1,
+     "29": 2,
+     "30": 3,
+     "31": 6,
+     "32": 7,
+     "33": 9,
+     "34": 6,
+     "35": 7,
+     "36": 8,
+     "37": 10,
+     "38": 11,
+     "39": 11,
+     "40": 11,
+     "41": 13,
+     "42": 10,
+     "43": 15,
+     "44": 9,
+     "45": 21,
+     "46": 14,
+     "47": 10,
+     "48": 13,
+     "49": 6,
+     "50": 6,
+     "> 50": 84
+    }
+   },
+   "shortest_hard_contact": 5,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "3span",
+   "mode": "horizontal",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.0,
+   "share_pounding": 0.03732022377488055,
+   "share_contact": 0.03732022377488055,
+   "max_lift_mm": 0.0,
+   "runs_without_uplift": 30,
+   "keeps_uplift": false,
+   "hard_landings": {
+    "count": 0,
+    "shortest": null,
+    "median": null,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {}
+   },
+   "hard_poundings": {
+    "count": 474,
+    "shortest": 16,
+    "median": 45.5,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {
+     "16": 5,
+     "17": 7,
+     "18": 2,
+     "19": 4,
+     "20": 2,
+     "22": 5,
+     "23": 2,
+     "24": 2,
+     "25": 6,
+     "26": 4,
+     "27": 8,
+     "28": 7,
+     "29": 5,
+     "30": 1,
+     "31": 8,
+     "32": 4,
+     "33": 6,
+     "34": 2,
+     "35": 8,
+     "36": 9,
+     "37": 13,
+     "38": 18,
+     "39": 12,
+     "40": 23,
+     "41": 15,
+     "42": 16,
+     "43": 12,
+     "44": 12,
+     "45": 19,
+     "46": 19,
+     "47": 19,
+     "48": 19,
+     "49": 17,
+     "50": 25,
+     "> 50": 138
+    }
+   },
+   "shortest_hard_contact": 16,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "3span",
+   "mode": "vertical",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.07786141323921343,
+   "share_pounding": 0.0,
+   "share_contact": 0.07786141323921343,
+   "max_lift_mm": 154.09312803051557,
+   "runs_without_uplift": 0,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 2907,
+    "shortest": 5,
+    "median": 10.0,
+    "below_min_steps": 1422,
+    "share_below_min_steps": 0.4891640866873065,
+    "histogram": {
+     "5": 1,
+     "6": 61,
+     "7": 326,
+     "8": 496,
+     "9": 538,
+     "10": 383,
+     "11": 228,
+     "12": 62,
+     "13": 17,
+     "14": 3,
+     "22": 1,
+     "23": 8,
+     "24": 12,
+     "25": 13,
+     "26": 10,
+     "27": 12,
+     "28": 1,
+     "29": 4,
+     "31": 1,
+     "32": 1,
+     "33": 1,
+     "34": 1,
+     "35": 3,
+     "36": 3,
+     "37": 3,
+     "38": 10,
+     "39": 11,
+     "40": 5,
+     "41": 5,
+     "42": 5,
+     "43": 1,
+     "44": 2,
+     "45": 2,
+     "46": 1,
+     "47": 2,
+     "48": 1,
+     "49": 2,
+     "50": 3,
+     "> 50": 668
+    }
+   },
+   "hard_poundings": {
+    "count": 0,
+    "shortest": null,
+    "median": null,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {}
+   },
+   "shortest_hard_contact": 5,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 2,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "3span",
+   "mode": "both",
+   "runs": 30,
+   "steps": 832980,
+   "share_uplift": 0.08819299382938366,
+   "share_pounding": 0.035496650579845856,
+   "share_contact": 0.11274340320295806,
+   "max_lift_mm": 141.6890047973313,
+   "runs_without_uplift": 0,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 3871,
+    "shortest": 5,
+    "median": 10.0,
+    "below_min_steps": 1831,
+    "share_below_min_steps": 0.47300439163006974,
+    "histogram": {
+     "5": 3,
+     "6": 119,
+     "7": 411,
+     "8": 638,
+     "9": 660,
+     "10": 506,
+     "11": 300,
+     "12": 109,
+     "13": 19,
+     "14": 2,
+     "21": 4,
+     "22": 4,
+     "23": 16,
+     "24": 21,
+     "25": 28,
+     "26": 24,
+     "27": 17,
+     "28": 8,
+     "29": 3,
+     "30": 2,
+     "31": 1,
+     "32": 1,
+     "33": 2,
+     "34": 6,
+     "35": 9,
+     "36": 12,
+     "37": 19,
+     "38": 17,
+     "39": 13,
+     "40": 10,
+     "41": 7,
+     "42": 6,
+     "43": 4,
+     "44": 8,
+     "45": 5,
+     "46": 5,
+     "47": 4,
+     "48": 4,
+     "49": 7,
+     "50": 10,
+     "> 50": 827
+    }
+   },
+   "hard_poundings": {
+    "count": 438,
+    "shortest": 9,
+    "median": 46.5,
+    "below_min_steps": 1,
+    "share_below_min_steps": 0.00228310502283105,
+    "histogram": {
+     "9": 1,
+     "11": 4,
+     "14": 1,
+     "15": 1,
+     "16": 2,
+     "17": 4,
+     "18": 6,
+     "19": 3,
+     "20": 5,
+     "21": 1,
+     "23": 1,
+     "24": 1,
+     "26": 1,
+     "27": 1,
+     "29": 4,
+     "30": 3,
+     "31": 4,
+     "32": 2,
+     "33": 6,
+     "34": 3,
+     "35": 9,
+     "36": 9,
+     "37": 7,
+     "38": 17,
+     "39": 14,
+     "40": 15,
+     "41": 17,
+     "42": 11,
+     "43": 11,
+     "44": 19,
+     "45": 13,
+     "46": 23,
+     "47": 20,
+     "48": 20,
+     "49": 21,
+     "50": 20,
+     "> 50": 138
+    }
+   },
+   "shortest_hard_contact": 5,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 0,
+    "action": "none"
+   },
+   "fallbacks": 0
+  }
+ ],
+ "by_geometry": [
+  {
+   "geometry": "1span",
+   "runs": 90,
+   "steps": 2498940,
+   "share_uplift": 0.006123396320039697,
+   "share_pounding": 0.01977958654469495,
+   "share_contact": 0.025692093447621793,
+   "max_lift_mm": 142.7637037534857,
+   "runs_without_uplift": 36,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 619,
+    "shortest": 6,
+    "median": 12.0,
+    "below_min_steps": 176,
+    "share_below_min_steps": 0.284329563812601,
+    "histogram": {
+     "6": 2,
+     "7": 27,
+     "8": 62,
+     "9": 85,
+     "10": 75,
+     "11": 51,
+     "12": 23,
+     "13": 7,
+     "14": 2,
+     "15": 1,
+     "23": 2,
+     "24": 2,
+     "25": 1,
+     "36": 1,
+     "37": 1,
+     "39": 1,
+     "40": 1,
+     "42": 1,
+     "49": 3,
+     "50": 1,
+     "> 50": 270
+    }
+   },
+   "hard_poundings": {
+    "count": 1097,
+    "shortest": 14,
+    "median": 40.0,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {
+     "14": 1,
+     "15": 2,
+     "16": 2,
+     "17": 1,
+     "18": 3,
+     "19": 7,
+     "20": 6,
+     "21": 2,
+     "22": 6,
+     "23": 11,
+     "24": 13,
+     "25": 19,
+     "26": 22,
+     "27": 21,
+     "28": 16,
+     "29": 24,
+     "30": 27,
+     "31": 28,
+     "32": 41,
+     "33": 35,
+     "34": 34,
+     "35": 34,
+     "36": 40,
+     "37": 49,
+     "38": 37,
+     "39": 60,
+     "40": 72,
+     "41": 42,
+     "42": 45,
+     "43": 52,
+     "44": 56,
+     "45": 46,
+     "46": 51,
+     "47": 43,
+     "48": 44,
+     "49": 29,
+     "50": 24,
+     "> 50": 52
+    }
+   },
+   "shortest_hard_contact": 6,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 43,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "2span",
+   "runs": 90,
+   "steps": 2498940,
+   "share_uplift": 0.07639999359728525,
+   "share_pounding": 0.02320543910618102,
+   "share_contact": 0.09429358047812272,
+   "max_lift_mm": 223.37587238523625,
+   "runs_without_uplift": 30,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 4480,
+    "shortest": 5,
+    "median": 9.0,
+    "below_min_steps": 2809,
+    "share_below_min_steps": 0.6270089285714285,
+    "histogram": {
+     "5": 25,
+     "6": 320,
+     "7": 719,
+     "8": 899,
+     "9": 846,
+     "10": 544,
+     "11": 248,
+     "12": 82,
+     "13": 7,
+     "20": 1,
+     "21": 1,
+     "22": 2,
+     "23": 9,
+     "24": 14,
+     "25": 26,
+     "26": 13,
+     "27": 13,
+     "28": 4,
+     "30": 1,
+     "31": 1,
+     "32": 2,
+     "33": 2,
+     "34": 5,
+     "35": 4,
+     "36": 6,
+     "37": 12,
+     "38": 17,
+     "39": 15,
+     "40": 10,
+     "41": 8,
+     "42": 6,
+     "43": 2,
+     "44": 4,
+     "45": 3,
+     "46": 3,
+     "47": 6,
+     "48": 10,
+     "49": 8,
+     "50": 11,
+     "> 50": 571
+    }
+   },
+   "hard_poundings": {
+    "count": 708,
+    "shortest": 11,
+    "median": 46.0,
+    "below_min_steps": 0,
+    "share_below_min_steps": 0.0,
+    "histogram": {
+     "11": 1,
+     "12": 1,
+     "15": 1,
+     "16": 1,
+     "18": 1,
+     "19": 1,
+     "20": 2,
+     "21": 1,
+     "22": 2,
+     "24": 1,
+     "25": 1,
+     "26": 3,
+     "27": 1,
+     "28": 5,
+     "29": 7,
+     "30": 10,
+     "31": 7,
+     "32": 16,
+     "33": 10,
+     "34": 13,
+     "35": 11,
+     "36": 15,
+     "37": 20,
+     "38": 16,
+     "39": 27,
+     "40": 21,
+     "41": 24,
+     "42": 30,
+     "43": 32,
+     "44": 23,
+     "45": 39,
+     "46": 31,
+     "47": 32,
+     "48": 31,
+     "49": 21,
+     "50": 14,
+     "> 50": 236
+    }
+   },
+   "shortest_hard_contact": 5,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 8,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0
+  },
+  {
+   "geometry": "3span",
+   "runs": 90,
+   "steps": 2498940,
+   "share_uplift": 0.055351469022865696,
+   "share_pounding": 0.02427229145157547,
+   "share_contact": 0.07597501340568401,
+   "max_lift_mm": 154.09312803051557,
+   "runs_without_uplift": 30,
+   "keeps_uplift": true,
+   "hard_landings": {
+    "count": 6778,
+    "shortest": 5,
+    "median": 10.0,
+    "below_min_steps": 3253,
+    "share_below_min_steps": 0.4799350840956034,
+    "histogram": {
+     "5": 4,
+     "6": 180,
+     "7": 737,
+     "8": 1134,
+     "9": 1198,
+     "10": 889,
+     "11": 528,
+     "12": 171,
+     "13": 36,
+     "14": 5,
+     "21": 4,
+     "22": 5,
+     "23": 24,
+     "24": 33,
+     "25": 41,
+     "26": 34,
+     "27": 29,
+     "28": 9,
+     "29": 7,
+     "30": 2,
+     "31": 2,
+     "32": 2,
+     "33": 3,
+     "34": 7,
+     "35": 12,
+     "36": 15,
+     "37": 22,
+     "38": 27,
+     "39": 24,
+     "40": 15,
+     "41": 12,
+     "42": 11,
+     "43": 5,
+     "44": 10,
+     "45": 7,
+     "46": 6,
+     "47": 6,
+     "48": 5,
+     "49": 9,
+     "50": 13,
+     "> 50": 1495
+    }
+   },
+   "hard_poundings": {
+    "count": 912,
+    "shortest": 9,
+    "median": 46.0,
+    "below_min_steps": 1,
+    "share_below_min_steps": 0.0010964912280701754,
+    "histogram": {
+     "9": 1,
+     "11": 4,
+     "14": 1,
+     "15": 1,
+     "16": 7,
+     "17": 11,
+     "18": 8,
+     "19": 7,
+     "20": 7,
+     "21": 1,
+     "22": 5,
+     "23": 3,
+     "24": 3,
+     "25": 6,
+     "26": 5,
+     "27": 9,
+     "28": 7,
+     "29": 9,
+     "30": 4,
+     "31": 12,
+     "32": 6,
+     "33": 12,
+     "34": 5,
+     "35": 17,
+     "36": 18,
+     "37": 20,
+     "38": 35,
+     "39": 26,
+     "40": 38,
+     "41": 32,
+     "42": 27,
+     "43": 23,
+     "44": 31,
+     "45": 32,
+     "46": 42,
+     "47": 39,
+     "48": 39,
+     "49": 38,
+     "50": 45,
+     "> 50": 276
+    }
+   },
+   "shortest_hard_contact": 5,
+   "safeguard": {
+    "threshold": 0.02,
+    "holds": true,
+    "runs_below": 2,
+    "action": "oversample contact windows"
+   },
+   "fallbacks": 0
+  }
+ ]
+}

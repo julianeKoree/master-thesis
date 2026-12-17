@@ -1,0 +1,92 @@
+{
+ "what": "the runs that scripts/figures/package_4s.py symmetric-haunch reads (in the runs directory): the two runs of package 2b and the six stage-1 runs of package 3b, the test set on the symmetric 2-span that is deepest over its pier, the run whose test events are the same records on the 2-span, and what each is called in a figure",
+ "folder": "experiments",
+ "written_as": "symmetric_haunch",
+ "runs": {
+  "the black box of package 2b": "p2b_unseen_structure_black_box_r0",
+  "the hybrid of package 2b": "p2b_unseen_structure_hybrid_r0",
+  "the black box, repetition 0": "p3b_black_box_r0",
+  "the black box, repetition 1": "p3b_black_box_r1",
+  "the black box, repetition 2": "p3b_black_box_r2",
+  "the hybrid, repetition 0": "p3b_hybrid_r0",
+  "the hybrid, repetition 1": "p3b_hybrid_r1",
+  "the hybrid, repetition 2": "p3b_hybrid_r2"
+ },
+ "cores": {
+  "the core alone of a hybrid of package 3b": "p3b_hybrid_r0",
+  "the core alone of the hybrid of package 2b": "p2b_unseen_structure_hybrid_r0"
+ },
+ "known_events_of": "p2_unseen_structure_black_box_r0",
+ "summed_up_under": "the black box, repetition 0",
+ "tested_on": {
+  "bridges": [
+   "2span_sym_haunch"
+  ],
+  "versions": [
+   "design",
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "records": [
+   "elcentro",
+   "kerncounty",
+   "landers",
+   "hectormine",
+   "lomaprieta"
+  ]
+ },
+ "processes": 6,
+ "groups": [
+  "unmeasured"
+ ],
+ "looks": {
+  "the black box of package 2b": {
+   "colour": "BLUE"
+  },
+  "the hybrid of package 2b": {
+   "colour": "PINK"
+  },
+  "the black box, repetition 0": {
+   "colour": "AQUA",
+   "line": "-"
+  },
+  "the black box, repetition 1": {
+   "colour": "AQUA",
+   "line": "--"
+  },
+  "the black box, repetition 2": {
+   "colour": "AQUA",
+   "line": ":"
+  },
+  "the hybrid, repetition 0": {
+   "colour": "ORANGE",
+   "line": "-"
+  },
+  "the hybrid, repetition 1": {
+   "colour": "ORANGE",
+   "line": "--"
+  },
+  "the hybrid, repetition 2": {
+   "colour": "ORANGE",
+   "line": ":"
+  },
+  "the core alone of a hybrid of package 3b": {
+   "colour": "MUTED"
+  },
+  "the core alone of the hybrid of package 2b": {
+   "colour": "MUTED",
+   "filled": false
+  }
+ },
+ "titles": {
+  "places": {
+   "known": "on the 2-span",
+   "new": "on the symmetric 2-span, deepest over its pier"
+  },
+  "transfer": "The near-transfer test: every run on the symmetric 2-span (deepest over its pier) and on the 2-span",
+  "by_contact": "The symmetric 2-span, deepest over its pier: during contact and elsewhere"
+ }
+}

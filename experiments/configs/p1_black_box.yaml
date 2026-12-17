@@ -1,0 +1,11 @@
+# Package 1: the black box at the baseline, at the size of the package. It needs the generated
+# data set.
+# What differs from the baseline, and why:
+# - the size is that of package 1: 288 of the 2,880 training windows of the 2-span, 12 epochs;
+# - the device is the CPU, so that runs side by side do not share the GPU.
+base: baseline.yaml
+overrides:
+  experiment.name: p1_black_box
+  data.subset_size: 288
+  training.optimiser.epochs: 12
+  infra.device: cpu

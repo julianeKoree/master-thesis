@@ -1,0 +1,10 @@
+# Package 1: the hybrid of p1_hybrid.yaml with a learning rate that falls over the epochs: from
+# 1e-3 in the first epoch to 1e-4 in the twelfth, by the same factor from epoch to epoch
+# (0.811). The hybrid of packages 2 and 3 trains with a rate that falls in this way, from 1e-3
+# to 1e-4 over its epochs.
+base: p1_hybrid.yaml
+overrides:
+  experiment.name: p1_hybrid_lr_falling
+  training.optimiser.schedule: exponential
+  training.optimiser.lr: 1.0e-3
+  training.optimiser.lr_final: 1.0e-4

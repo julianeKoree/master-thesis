@@ -1,0 +1,11 @@
+# Package 2: the side studies, on the black box only, one series each, one change from
+# the black box of package 1 cut after its eighth epoch (p2_setup.yaml).
+# The sensors: the baseline's 8 sensors with layouts that vary in training, against the one
+# fixed layout of the baseline. Every run of the data set has its own draw
+# (`sensors.draw: per_run`), and so has every validation event (nothing keeps two draws from
+# being the same layout by chance). The series has 4, 8 and 16 sensors, each with a new layout
+# for every run of the data set, the events a run is scored on included.
+base: p2_setup.yaml
+overrides:
+  experiment.name: p2_sensors_8_varying
+  sensors.draw: per_run

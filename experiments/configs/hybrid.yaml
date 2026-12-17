@@ -1,0 +1,24 @@
+# The first trainings of the hybrid: the baseline with the hybrid in the place of the black
+# box, at the size of the first black box (black_box.yaml): 96 windows of the 2-span, 10
+# epochs, stage 1. It needs the generated data set.
+#     python experiments/run.py experiments/configs/hybrid.yaml
+# As it is, the file is one of four first runs: the scalar is the difference force and the
+# model trains with the baseline's state noise. The other three change one field or two:
+#     --set model.hybrid.support_force=real      the scalar is the real force
+#     --set training.state_noise=0.0             without the state noise
+# Runs side by side need a name and a folder each, or two that start in the same second share
+# one: `--set experiment.name=<name> --run-dir <folder>`. The weight of the force term is the
+# baseline's, 0; `--set training.loss_weights.force=1` changes it.
+# What differs from the baseline, and why:
+# - the rung is the hybrid (`full_physics`);
+# - the subset and the epochs are those of the first black box, so that the two are compared
+#   at the same size;
+# - the device is the CPU: the hybrid's physics core runs there, and runs side by side do not
+#   share the GPU.
+base: baseline.yaml
+overrides:
+  experiment.name: hybrid
+  model.rung: full_physics
+  data.subset_size: 96                          # 96 of the 2,880 training windows of 15 s
+  training.optimiser.epochs: 10
+  infra.device: cpu

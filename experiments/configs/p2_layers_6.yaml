@@ -1,0 +1,10 @@
+# Package 2: the side studies, on the black box only, one series each, one change from
+# the black box of package 1 cut after its eighth epoch (p2_setup.yaml).
+# The number of layers: 6, where every joint of the 2-span reaches a bearing node. The joint
+# farthest from a support is 5 bars from it (joints 5 and 21, at the middle of the long span),
+# and the bearing node is one support edge further: 6 layers carry what a bearing does to every
+# joint. The baseline's 3 is below that; 8 is beyond (p2_layers_8.yaml).
+base: p2_setup.yaml
+overrides:
+  experiment.name: p2_layers_6
+  model.layers: 6

@@ -1,0 +1,52 @@
+{
+ "what": "the training runs that scripts/figures/first_black_box.py reads (in the runs directory): the first black box, the same config with the state noise `auto`, a repetition, two smoke runs, one run per bridge, and the searches over training settings",
+ "first": "s8_bb_stage1",
+ "auto_noise": "s8_bb_auto",
+ "repetitions": ["s8_bb_rep1"],
+ "smoke": {"stage 1": "s8_smoke_stage1", "stage 2": "s8_smoke_stage2"},
+ "of_bridge": {"1span": "s8_bb_1span", "2span": "s8_bb_stage1", "3span": "s8_bb_3span"},
+ "searches": {
+  "noise": {
+   "state noise [mm], the walk on the newest displacement": {
+    "0": ["s8_explore_n48_nonoise"],
+    "0.009": ["s8_explore_n48_s05"],
+    "0.018": ["s8_explore_n48_auto"],
+    "0.036": ["s8_explore_n48_s2"],
+    "0.073": ["s8_explore_n48_s4"],
+    "0.29": ["s8_explore_n48_s16"],
+    "0.58": ["s8_explore_n48_s32"],
+    "1.17": ["s8_explore_n48_s64", "s8_tune_rep1_s64"],
+    "2.33": ["s8_explore_n48_s128", "s8_tune_rep1_s128"],
+    "4.66": ["s8_explore_n48_s256", "s8_tune_rep1_s256"],
+    "9.32": ["s8_explore_n48_s512"],
+    "18.6": ["s8_explore_n48_s1024"]
+   }
+  },
+  "rest": {
+   "learning rate,\nnoise 1.17 mm": {
+    "3e-4": ["s8_tune_lr3e-4_s64"],
+    "1e-3": ["s8_explore_n48_s64", "s8_tune_rep1_s64"],
+    "3e-3": ["s8_tune_lr3e-3_s64"]
+   },
+   "learning rate,\nnoise 4.66 mm": {
+    "3e-4": ["s8_tune_lr3e-4_s256"],
+    "1e-3": ["s8_explore_n48_s256", "s8_tune_rep1_s256"],
+    "3e-3": ["s8_tune_lr3e-3_s256"]
+   },
+   "batch size,\nnoise 1.17 mm": {
+    "128": ["s8_tune_b128_s64"],
+    "256": ["s8_explore_n48_s64", "s8_tune_rep1_s64"],
+    "512": ["s8_tune_b512_s64"]
+   },
+   "batch size,\nnoise 4.66 mm": {
+    "128": ["s8_tune_b128_s256"],
+    "256": ["s8_explore_n48_s256", "s8_tune_rep1_s256"],
+    "512": ["s8_tune_b512_s256"]
+   },
+   "own history,\nnoise 1.17 mm": {
+    "displ.": ["s8_explore_n48_s64", "s8_tune_rep1_s64"],
+    "incr.": ["s8_tune_inc_s64"]
+   }
+  }
+ }
+}

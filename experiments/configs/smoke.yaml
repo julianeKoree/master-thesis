@@ -1,0 +1,12 @@
+# The baseline made small: a run of a minute or two that goes through everything a training run
+# does. It needs the generated data set.
+#     python experiments/run.py experiments/configs/smoke.yaml
+# A config that names a `base` is that config with the fields under `overrides` changed.
+base: baseline.yaml
+overrides:
+  experiment.name: smoke
+  data.subset_size: 4                           # four training windows of 15 s
+  model.layers: 2
+  model.width: 32
+  training.optimiser.epochs: 2
+  training.validation.rollout_steps: 2000       # the first 3 s of every validation event

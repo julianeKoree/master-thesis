@@ -1,0 +1,8 @@
+# Package 2: the side studies, on the black box only, one series each, one change from
+# the black box of package 1 cut after its eighth epoch (p2_setup.yaml).
+# The number of layers: 8, beyond the 6 at which every joint of the 2-span reaches a bearing
+# node (p2_layers_6.yaml).
+base: p2_setup.yaml
+overrides:
+  experiment.name: p2_layers_8
+  model.layers: 8

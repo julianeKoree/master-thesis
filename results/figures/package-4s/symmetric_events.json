@@ -1,0 +1,81 @@
+{
+ "runs": {
+  "what": "the two events that scripts/figures/package_4s.py symmetric-events draws (runs in the runs directory): on each symmetric 2-span the design bridge under Loma Prieta, with repetition 1 of each model of package 3b",
+  "folder": "experiments",
+  "looks": {},
+  "shown": {
+   "symmetric_lens": {
+    "tested_on": {
+     "bridges": ["2span_sym_lens"],
+     "versions": ["design", 0, 1, 2, 3, 4],
+     "records": ["elcentro", "kerncounty", "landers", "hectormine", "lomaprieta"]
+    },
+    "role": "test",
+    "bridge": "2span_sym_lens",
+    "variant": null,
+    "record": "lomaprieta",
+    "seconds": 6.0,
+    "before_contact_s": 1.5,
+    "chosen_on": "the hybrid, repetition 1",
+    "rows": [
+     {
+      "name": "the black box, repetition 1",
+      "colour": "AQUA",
+      "run": "p3b_black_box_r1"
+     },
+     {
+      "name": "the hybrid, repetition 1",
+      "colour": "ORANGE",
+      "run": "p3b_hybrid_r1"
+     }
+    ],
+    "title": "The symmetric 2-span (a lens per span) under Loma Prieta as recorded: OpenSees and two runs"
+   },
+   "symmetric_haunch": {
+    "tested_on": {
+     "bridges": ["2span_sym_haunch"],
+     "versions": ["design", 0, 1, 2, 3, 4],
+     "records": ["elcentro", "kerncounty", "landers", "hectormine", "lomaprieta"]
+    },
+    "role": "test",
+    "bridge": "2span_sym_haunch",
+    "variant": null,
+    "record": "lomaprieta",
+    "seconds": 6.0,
+    "before_contact_s": 1.5,
+    "chosen_on": "the hybrid, repetition 1",
+    "rows": [
+     {
+      "name": "the black box, repetition 1",
+      "colour": "AQUA",
+      "run": "p3b_black_box_r1"
+     },
+     {
+      "name": "the hybrid, repetition 1",
+      "colour": "ORANGE",
+      "run": "p3b_hybrid_r1"
+     }
+    ],
+    "title": "The symmetric 2-span (deepest over its pier) under Loma Prieta as recorded: OpenSees and two runs"
+   }
+  }
+ },
+ "histories": {
+  "symmetric_lens": {
+   "unit": "2span_sym_lens/both/design/lomaprieta_recorded.h5",
+   "stretch_s": [1.29, 7.29],
+   "joints": {
+    "joint 20, without a sensor": [20, 1],
+    "joint 0, on a bearing": [0, 1]
+   }
+  },
+  "symmetric_haunch": {
+   "unit": "2span_sym_haunch/both/design/lomaprieta_recorded.h5",
+   "stretch_s": [1.299, 7.2989999999999995],
+   "joints": {
+    "joint 3, without a sensor": [3, 1],
+    "joint 0, on a bearing": [0, 1]
+   }
+  }
+ }
+}

@@ -1,0 +1,6257 @@
+{
+ "runs": {
+  "what": "the runs that scripts/figures/package_4s.py held-back reads (in the runs directory): the stage-2 pair of package 3, the further versions of the 2-span that neither trained on (5 to 9), and what each is called in a figure",
+  "folder": "experiments",
+  "runs": {
+   "the stage-2 hybrid": "p3_hybrid_stage2_r0",
+   "the stage-2 black box": "p3_black_box_stage2_r0"
+  },
+  "further_versions": [5, 6, 7, 8, 9],
+  "processes": 5,
+  "leaves": {
+   "run": "the stage-2 hybrid",
+   "role": "held_back",
+   "limits_mm": [1.0, 5.0, 20.0]
+  },
+  "looks": {
+   "the stage-2 hybrid": {
+    "colour": "ORANGE"
+   },
+   "the stage-2 black box": {
+    "colour": "AQUA"
+   }
+  },
+  "titles": {
+   "versions": "Stage 2 on the versions of the 2-span neither run trained on (Loma Prieta as recorded): variant 4, and the further ones"
+  }
+ },
+ "generated": {
+  "the stage-2 hybrid": {
+   "started": "2026-12-15T22:26:04",
+   "commit": "cd8726b",
+   "processes": 5,
+   "runs": 6,
+   "skipped": 6,
+   "done": 0,
+   "not_started": 0,
+   "failed": [],
+   "stopped_by_the_guard": false,
+   "bytes": 0,
+   "simulated_s": 0.0,
+   "wall_s": 0.008903875015676022,
+   "worker_processes": 0,
+   "free_bytes_after": 408196497408
+  },
+  "the stage-2 black box": {
+   "started": "2026-12-15T22:26:04",
+   "commit": "cd8726b",
+   "processes": 5,
+   "runs": 6,
+   "skipped": 6,
+   "done": 0,
+   "not_started": 0,
+   "failed": [],
+   "stopped_by_the_guard": false,
+   "bytes": 0,
+   "simulated_s": 0.0,
+   "wall_s": 0.0004670829512178898,
+   "worker_processes": 0,
+   "free_bytes_after": 408196493312
+  }
+ },
+ "by_event": {
+  "the stage-2 hybrid": {
+   "run": "p3_hybrid_stage2_r0",
+   "core_alone": false,
+   "changes": {
+    "data.variant_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "experiment.val.versions": ["design", 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "experiment.hold_back_variants": true,
+    "experiment.held_back_versions": [4, 5, 6, 7, 8, 9]
+   },
+   "damping_update": "every_window",
+   "events": [
+    {
+     "role": "val",
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 3.154407606196714,
+         "nmse": 0.027631710318856646,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 3.2304464372741566,
+         "nmse": 0.026074436329458935,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 3.1286506782759376,
+         "nmse": 0.028230900256502295,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 2.571799726513833,
+         "nmse": 0.04059756610042453,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.976404429036474,
+         "nmse": 0.9999999995732304,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 20.00576118795349,
+         "nmse": 1.0000000002174618,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 18.62064463176999,
+         "nmse": 0.9999999993253504,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.76401032828939,
+         "nmse": 0.9999999997136827,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.00028709720434541883,
+         "nmse": 2.2889171423315468e-10,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 4.427977648816643e-05,
+         "nmse": 4.898923747119231e-12,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.0003305240890696566,
+         "nmse": 3.150770785801879e-10,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.00046821229235016444,
+         "nmse": 1.3455855936965315e-09,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.33756264943848663,
+         "nmse": 0.00031643238054153704,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.34977685682883947,
+         "nmse": 0.00030568348863087015,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.33339182134072615,
+         "nmse": 0.0003205682152870999,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.26767136283467713,
+         "nmse": 0.00043977397619348934,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 6.035255614290768,
+          "nmse": 0.023069285286187034,
+          "values": 121920
+         },
+         "measured": {
+          "rmse_mm": 5.921235189791819,
+          "nmse": 0.020780874122248338,
+          "values": 30480
+         },
+         "unmeasured": {
+          "rmse_mm": 6.072786706460332,
+          "nmse": 0.023903462601255577,
+          "values": 91440
+         },
+         "support": {
+          "rmse_mm": 5.3066252117857475,
+          "nmse": 0.03171921655278646,
+          "values": 45720
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.735492126683816,
+          "nmse": 0.999999987643519,
+          "values": 121920
+         },
+         "measured": {
+          "rmse_mm": 41.0752683312471,
+          "nmse": 1.0000000164799645,
+          "values": 30480
+         },
+         "unmeasured": {
+          "rmse_mm": 39.27874603274674,
+          "nmse": 0.9999999771319865,
+          "values": 91440
+         },
+         "support": {
+          "rmse_mm": 29.795946832101386,
+          "nmse": 1.0000000027333225,
+          "values": 45720
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 2.8129179662514563,
+          "nmse": 0.029713979900350677,
+          "values": 1583936
+         },
+         "measured": {
+          "rmse_mm": 2.9223809104240908,
+          "nmse": 0.028357056556803095,
+          "values": 395984
+         },
+         "unmeasured": {
+          "rmse_mm": 2.775471116395063,
+          "nmse": 0.03024889222540689,
+          "values": 1187952
+         },
+         "support": {
+          "rmse_mm": 2.2261376203551038,
+          "nmse": 0.04626122448162341,
+          "values": 593976
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 16.318365467182254,
+          "nmse": 1.0000000050178952,
+          "values": 1583936
+         },
+         "measured": {
+          "rmse_mm": 17.35426585104368,
+          "nmse": 0.9999999932049591,
+          "values": 395984
+         },
+         "unmeasured": {
+          "rmse_mm": 15.958129201689067,
+          "nmse": 1.000000009674669,
+          "values": 1187952
+         },
+         "support": {
+          "rmse_mm": 10.350073802703044,
+          "nmse": 0.9999999977874002,
+          "values": 593976
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.00020304647293168046,
+      "damping": {
+       "alpha_error": 4.6360696615010966e-06,
+       "beta_error": 5.274137492961017e-06,
+       "core_alpha_error": 3.934210781153524e-06,
+       "core_beta_error": 5.013080681237625e-06
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/design/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 259.55350713381836,
+        "true_rms_kn": 650.6408304643822,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 900.3549639622803,
+        "true_rms_kn": 2432.7320682506506,
+        "values": 11430
+       },
+       "elsewhere": {
+        "rmse_kn": 100.66398967496154,
+        "true_rms_kn": 14.434498246906779,
+        "values": 148434
+       }
+      }
+     }
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 4.673327658358051,
+         "nmse": 0.06700193949062838,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 4.820529204658661,
+         "nmse": 0.06371561599446973,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 4.62321907320467,
+         "nmse": 0.06827815925348203,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 3.345449572307798,
+         "nmse": 0.080035245608741,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.05437855928854,
+         "nmse": 1.0000000000451623,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 19.097291414291547,
+         "nmse": 0.9999999999878602,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.693085290455677,
+         "nmse": 1.000000000067415,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 11.825345733347847,
+         "nmse": 0.9999999999905483,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.00414693024613014,
+         "nmse": 5.275800587513882e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.0027235386338735233,
+         "nmse": 2.033871589766421e-08,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.004522921591732284,
+         "nmse": 6.534780070674887e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.003335467895862391,
+         "nmse": 7.955836254260979e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.32106429107433265,
+         "nmse": 0.0003162415448372605,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.33309854763627195,
+         "nmse": 0.00030422992313225796,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.31695134935552355,
+         "nmse": 0.00032090617052665614,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.25202738772947003,
+         "nmse": 0.00045422159934842206,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 8.347781154035879,
+          "nmse": 0.04549165500890841,
+          "values": 115776
+         },
+         "measured": {
+          "rmse_mm": 7.865134200442262,
+          "nmse": 0.03719613479005276,
+          "values": 28944
+         },
+         "unmeasured": {
+          "rmse_mm": 8.502577350265424,
+          "nmse": 0.048582030967709924,
+          "values": 86832
+         },
+         "support": {
+          "rmse_mm": 8.096151903672888,
+          "nmse": 0.08235988088275446,
+          "values": 43416
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.13859076899013,
+          "nmse": 0.9999999896458898,
+          "values": 115776
+         },
+         "measured": {
+          "rmse_mm": 40.78094006527397,
+          "nmse": 1.000000008681904,
+          "values": 28944
+         },
+         "unmeasured": {
+          "rmse_mm": 38.57560574993152,
+          "nmse": 0.9999999825542981,
+          "values": 86832
+         },
+         "support": {
+          "rmse_mm": 28.211150224296077,
+          "nmse": 1.0000000021667097,
+          "values": 43416
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 4.284424708981974,
+          "nmse": 0.07707561777028678,
+          "values": 1590080
+         },
+         "measured": {
+          "rmse_mm": 4.519437796027068,
+          "nmse": 0.07560179711904255,
+          "values": 397520
+         },
+         "unmeasured": {
+          "rmse_mm": 4.203167946346466,
+          "nmse": 0.07765906118096412,
+          "values": 1192560
+         },
+         "support": {
+          "rmse_mm": 2.689669257023789,
+          "nmse": 0.07857216935535731,
+          "values": 596280
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.43241910752784,
+          "nmse": 1.0000000049153406,
+          "values": 1590080
+         },
+         "measured": {
+          "rmse_mm": 16.436840953908547,
+          "nmse": 0.9999999960911404,
+          "values": 397520
+         },
+         "unmeasured": {
+          "rmse_mm": 15.082755025718129,
+          "nmse": 1.0000000084085892,
+          "values": 1192560
+         },
+         "support": {
+          "rmse_mm": 9.595431439031152,
+          "nmse": 0.9999999986209187,
+          "values": 596280
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.002932872724728315,
+      "damping": {
+       "alpha_error": 3.790483447119186e-07,
+       "beta_error": 4.2282036361029895e-07,
+       "core_alpha_error": 1.566990476931096e-06,
+       "core_beta_error": 3.391289510545903e-06
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed0/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 459.37711345124717,
+        "true_rms_kn": 471.3539421154005,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 1484.3466470647543,
+        "true_rms_kn": 1808.1066065166942,
+        "values": 10854
+       },
+       "elsewhere": {
+        "rmse_kn": 256.7290284483008,
+        "true_rms_kn": 14.943776163386945,
+        "values": 149010
+       }
+      }
+     }
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 2.0448232627722582,
+         "nmse": 0.014759301703607985,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 2.100960168663269,
+         "nmse": 0.01406002233801109,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 2.025765293544536,
+         "nmse": 0.015027268434027605,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 1.6249412282266,
+         "nmse": 0.019443495979755934,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 16.831501959851153,
+         "nmse": 1.0000000001026241,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 17.718412715483826,
+         "nmse": 0.999999999925251,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 16.52529055459816,
+         "nmse": 1.000000000170594,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 11.65334168468201,
+         "nmse": 1.000000000002285,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.003628553896318261,
+         "nmse": 4.647521552761032e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.0024461301166481685,
+         "nmse": 1.9059411306216414e-08,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.003944703662987988,
+         "nmse": 5.6981064520824194e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.0019335449383815013,
+         "nmse": 2.7530086715727696e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3119934534161728,
+         "nmse": 0.00034359372091496016,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.32290597911907326,
+         "nmse": 0.00033212574871929393,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3082701134542838,
+         "nmse": 0.00034798829505085314,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.25255851922507244,
+         "nmse": 0.00046970272979853563,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 3.881027219946996,
+          "nmse": 0.010416336744207923,
+          "values": 92032
+         },
+         "measured": {
+          "rmse_mm": 3.6241215426680573,
+          "nmse": 0.008568417162995457,
+          "values": 23008
+         },
+         "unmeasured": {
+          "rmse_mm": 3.9629632083348674,
+          "nmse": 0.01108263661889553,
+          "values": 69024
+         },
+         "support": {
+          "rmse_mm": 3.833405320204417,
+          "nmse": 0.016341108285545435,
+          "values": 34512
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 38.02674765698704,
+          "nmse": 0.9999999991153791,
+          "values": 92032
+         },
+         "measured": {
+          "rmse_mm": 39.15186483850941,
+          "nmse": 0.9999999986451654,
+          "values": 23008
+         },
+         "unmeasured": {
+          "rmse_mm": 37.64423651831166,
+          "nmse": 0.9999999992849231,
+          "values": 69024
+         },
+         "support": {
+          "rmse_mm": 29.987757283176837,
+          "nmse": 0.9999999988848532,
+          "values": 34512
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 1.8870040535049042,
+          "nmse": 0.016409757420740467,
+          "values": 1613824
+         },
+         "measured": {
+          "rmse_mm": 1.979076293594687,
+          "nmse": 0.016023980523675936,
+          "values": 403456
+         },
+         "unmeasured": {
+          "rmse_mm": 1.8552981984851988,
+          "nmse": 0.016560984066418313,
+          "values": 1210368
+         },
+         "support": {
+          "rmse_mm": 1.3974959896772088,
+          "nmse": 0.02116791876880587,
+          "values": 605184
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 14.730644635240933,
+          "nmse": 1.0000000004778065,
+          "values": 1613824
+         },
+         "measured": {
+          "rmse_mm": 15.634260087714075,
+          "nmse": 1.0000000003830474,
+          "values": 403456
+         },
+         "unmeasured": {
+          "rmse_mm": 14.416859077583677,
+          "nmse": 1.0000000005149527,
+          "values": 1210368
+         },
+         "support": {
+          "rmse_mm": 9.605312311923544,
+          "nmse": 1.0000000006233956,
+          "values": 605184
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.002566256512910854,
+      "damping": {
+       "alpha_error": 3.3797639389376855e-06,
+       "beta_error": 3.27079942508135e-06,
+       "core_alpha_error": 4.190114850644022e-06,
+       "core_beta_error": 4.272485057299491e-06
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed1/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 158.58496184438008,
+        "true_rms_kn": 288.8368906402601,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 679.93249132691,
+        "true_rms_kn": 1242.3898992763552,
+        "values": 8628
+       },
+       "elsewhere": {
+        "rmse_kn": 14.46751231460026,
+        "true_rms_kn": 11.306649484347604,
+        "values": 151236
+       }
+      }
+     }
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 5.5211932769809335,
+         "nmse": 0.08971572304632709,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 5.63109377714086,
+         "nmse": 0.0834950003453224,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 5.484070376407269,
+         "nmse": 0.09212801752967362,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 4.9800496522842295,
+         "nmse": 0.16688487397803253,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.433112330895355,
+         "nmse": 0.9999999999453076,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 19.487787013740835,
+         "nmse": 0.9999999999948199,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 18.067878293818378,
+         "nmse": 0.999999999926108,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.190602914732487,
+         "nmse": 0.9999999997801216,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.0036526896449409906,
+         "nmse": 3.9267043858815964e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.004287264280700435,
+         "nmse": 4.83988967806207e-08,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.0034150613248015885,
+         "nmse": 3.572586070618266e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.0026692099897506626,
+         "nmse": 4.794188575392833e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3295890298734479,
+         "nmse": 0.00031970406390150445,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.34214403041269775,
+         "nmse": 0.00030824276026059023,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.32529636584948046,
+         "nmse": 0.00032414856992979467,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2597895541955507,
+         "nmse": 0.0004541433914329182,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 7.252532910994944,
+          "nmse": 0.03372967228368758,
+          "values": 122624
+         },
+         "measured": {
+          "rmse_mm": 7.138190198812996,
+          "nmse": 0.030119273342436567,
+          "values": 30656
+         },
+         "unmeasured": {
+          "rmse_mm": 7.290248628266603,
+          "nmse": 0.035073231402211205,
+          "values": 91968
+         },
+         "support": {
+          "rmse_mm": 6.902536634139849,
+          "nmse": 0.05778295482871425,
+          "values": 45984
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.48968296933302,
+          "nmse": 0.999999998683996,
+          "values": 122624
+         },
+         "measured": {
+          "rmse_mm": 41.13067852761968,
+          "nmse": 1.0000000154140838,
+          "values": 30656
+         },
+         "unmeasured": {
+          "rmse_mm": 38.92731486557704,
+          "nmse": 0.9999999924581293,
+          "values": 91968
+         },
+         "support": {
+          "rmse_mm": 28.71500177583424,
+          "nmse": 1.0000000020055657,
+          "values": 45984
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 5.363830720528788,
+          "nmse": 0.11728043757136664,
+          "values": 1583232
+         },
+         "measured": {
+          "rmse_mm": 5.4971533305049345,
+          "nmse": 0.10863765614336232,
+          "values": 395808
+         },
+         "unmeasured": {
+          "rmse_mm": 5.318647235744318,
+          "nmse": 0.1206996916835438,
+          "values": 1187424
+         },
+         "support": {
+          "rmse_mm": 4.799122727202867,
+          "nmse": 0.23926909337758176,
+          "values": 593712
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.662542938322009,
+          "nmse": 1.0000000005663148,
+          "values": 1583232
+         },
+         "measured": {
+          "rmse_mm": 16.678141557537508,
+          "nmse": 0.9999999927315698,
+          "values": 395808
+         },
+         "unmeasured": {
+          "rmse_mm": 15.309045249632247,
+          "nmse": 1.0000000036658934,
+          "values": 1187424
+         },
+         "support": {
+          "rmse_mm": 9.811119237397817,
+          "nmse": 0.9999999983036397,
+          "values": 593712
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.0025833262668312528,
+      "damping": {
+       "alpha_error": 4.975370302418014e-06,
+       "beta_error": 6.321331966319121e-06,
+       "core_alpha_error": 7.088833172019804e-06,
+       "core_beta_error": 9.126102668233216e-06
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed2/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 236.7414762694759,
+        "true_rms_kn": 457.9978057423579,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 794.5025220183335,
+        "true_rms_kn": 1707.2715306839548,
+        "values": 11496
+       },
+       "elsewhere": {
+        "rmse_kn": 107.14124736246666,
+        "true_rms_kn": 13.013156551614436,
+        "values": 148368
+       }
+      }
+     }
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 5.676282415912859,
+         "nmse": 0.08072249561102654,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 5.8139971669501875,
+         "nmse": 0.0755039554885232,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 5.629628916234215,
+         "nmse": 0.08275601218860262,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 4.795882623219813,
+         "nmse": 0.1422218679055534,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 19.97867606019594,
+         "nmse": 1.0000000005921241,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 21.158747888525912,
+         "nmse": 1.0000000002234977,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 19.56951179992989,
+         "nmse": 1.0000000007357672,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.717020056880477,
+         "nmse": 0.9999999997693733,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.00344167078307164,
+         "nmse": 2.9675991636128547e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.004611212704648987,
+         "nmse": 4.749527249800813e-08,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.002950542803659444,
+         "nmse": 2.273232498175884e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.0037145132310985947,
+         "nmse": 8.531651491688349e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3364719405234219,
+         "nmse": 0.00028363792243220397,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.3503813109502321,
+         "nmse": 0.00027422177570578276,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.33170589582499405,
+         "nmse": 0.0002873071268486838,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.25530058035753445,
+         "nmse": 0.0004030258397259453,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 9.059279983473633,
+          "nmse": 0.048542335873805284,
+          "values": 136704
+         },
+         "measured": {
+          "rmse_mm": 8.744891753915073,
+          "nmse": 0.041901612323745625,
+          "values": 34176
+         },
+         "unmeasured": {
+          "rmse_mm": 9.161678948900365,
+          "nmse": 0.050996849797206846,
+          "values": 102528
+         },
+         "support": {
+          "rmse_mm": 8.785682234459502,
+          "nmse": 0.08722382681981797,
+          "values": 51264
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 41.11812970716872,
+          "nmse": 1.0000000257429116,
+          "values": 136704
+         },
+         "measured": {
+          "rmse_mm": 42.72077020919243,
+          "nmse": 1.0000000142682577,
+          "values": 34176
+         },
+         "unmeasured": {
+          "rmse_mm": 40.569849869065656,
+          "nmse": 1.0000000299841205,
+          "values": 102528
+         },
+         "support": {
+          "rmse_mm": 29.74801028269347,
+          "nmse": 0.999999999676735,
+          "values": 51264
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 5.279889607657539,
+          "nmse": 0.0972593441311627,
+          "values": 1569152
+         },
+         "measured": {
+          "rmse_mm": 5.484990183308592,
+          "nmse": 0.09180788026866729,
+          "values": 392288
+         },
+         "unmeasured": {
+          "rmse_mm": 5.2097287122334475,
+          "nmse": 0.09944106497681254,
+          "values": 1176864
+         },
+         "support": {
+          "rmse_mm": 4.2754735191740165,
+          "nmse": 0.18517478735591286,
+          "values": 588432
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 16.930086280441916,
+          "nmse": 0.999999987667553,
+          "values": 1569152
+         },
+         "measured": {
+          "rmse_mm": 18.10238816458098,
+          "nmse": 0.999999993408952,
+          "values": 392288
+         },
+         "unmeasured": {
+          "rmse_mm": 16.52084368902578,
+          "nmse": 0.999999985369798,
+          "values": 1176864
+         },
+         "support": {
+          "rmse_mm": 9.935581578174936,
+          "nmse": 0.9999999998417227,
+          "values": 588432
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.002434085400058205,
+      "damping": {
+       "alpha_error": 4.365099357528379e-06,
+       "beta_error": 4.461025127966423e-06,
+       "core_alpha_error": 4.966172582498984e-06,
+       "core_beta_error": 2.528021468606312e-06
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed3/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 384.6379983972226,
+        "true_rms_kn": 716.2053575512276,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 1308.1209647938583,
+        "true_rms_kn": 2528.9635727895275,
+        "values": 12816
+       },
+       "elsewhere": {
+        "rmse_kn": 108.17758106145999,
+        "true_rms_kn": 15.542025422379451,
+        "values": 147048
+       }
+      }
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 76.49878608276302,
+         "nmse": 18.612855899003733,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 60.046403533785075,
+         "nmse": 10.400455480527725,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 81.24589530391303,
+         "nmse": 21.738144409389417,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 93.81484299647768,
+         "nmse": 53.88831176452327,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 17.731604509130168,
+         "nmse": 0.999999999997808,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 18.61919159440019,
+         "nmse": 1.0000000001637421,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.425698438836807,
+         "nmse": 0.9999999999346607,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.779806172126774,
+         "nmse": 0.9999999998998073,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.0019642509006365257,
+         "nmse": 1.2271505593783567e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.0015543166810711405,
+         "nmse": 6.968789944660716e-09,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.00208304473128076,
+         "nmse": 1.4289492473084004e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.0021748302013008436,
+         "nmse": 2.8960241323168887e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3375448741066063,
+         "nmse": 0.0003623822876719817,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.34906297908792594,
+         "nmse": 0.00035146812130568155,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3336171482267466,
+         "nmse": 0.00036653575279873044,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.278523662684929,
+         "nmse": 0.0004749803697138197,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 69.55761131862718,
+          "nmse": 2.8612370681673154,
+          "values": 88896
+         },
+         "measured": {
+          "rmse_mm": 55.08254971994268,
+          "nmse": 1.6712054532565432,
+          "values": 22224
+         },
+         "unmeasured": {
+          "rmse_mm": 73.75400076326457,
+          "nmse": 3.297848386139479,
+          "values": 66672
+         },
+         "support": {
+          "rmse_mm": 84.86802169731337,
+          "nmse": 7.311182216049611,
+          "values": 33336
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 41.121385504498,
+          "nmse": 1.0000000040871309,
+          "values": 88896
+         },
+         "measured": {
+          "rmse_mm": 42.60878151578436,
+          "nmse": 1.0000000081312785,
+          "values": 22224
+         },
+         "unmeasured": {
+          "rmse_mm": 40.61348347933359,
+          "nmse": 1.0000000026033713,
+          "values": 66672
+         },
+         "support": {
+          "rmse_mm": 31.387033763887228,
+          "nmse": 0.9999999990789812,
+          "values": 33336
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 76.86221674612676,
+          "nmse": 24.746744349939917,
+          "values": 1616960
+         },
+         "measured": {
+          "rmse_mm": 60.307455196233555,
+          "nmse": 13.676909422080296,
+          "values": 404240
+         },
+         "unmeasured": {
+          "rmse_mm": 81.63784314533827,
+          "nmse": 29.019185614407988,
+          "values": 1212720
+         },
+         "support": {
+          "rmse_mm": 94.28209684023258,
+          "nmse": 75.24098266952385,
+          "values": 606360
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.45090311684552,
+          "nmse": 0.9999999984053719,
+          "values": 1616960
+         },
+         "measured": {
+          "rmse_mm": 16.307110605495396,
+          "nmse": 0.9999999971731911,
+          "values": 404240
+         },
+         "unmeasured": {
+          "rmse_mm": 15.154754723680245,
+          "nmse": 0.9999999988809365,
+          "values": 1212720
+         },
+         "support": {
+          "rmse_mm": 10.869310700598193,
+          "nmse": 1.0000000002761038,
+          "values": 606360
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.0013891957542270905,
+      "damping": {
+       "alpha_error": 0.014196576550602913,
+       "beta_error": 0.00915195420384407,
+       "core_alpha_error": 0.01402279082685709,
+       "core_beta_error": 0.008903641253709793
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed4/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 19512.178669436667,
+        "true_rms_kn": 338.45037425175656,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 17639.770713147373,
+        "true_rms_kn": 1481.6352590210547,
+        "values": 8334
+       },
+       "elsewhere": {
+        "rmse_kn": 19609.973122767315,
+        "true_rms_kn": 10.6077492838056,
+        "values": 151530
+       }
+      }
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed5/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 5,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 6.624196684133773,
+         "nmse": 0.1321311568022565,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 6.981282919618604,
+         "nmse": 0.13176286947077545,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 6.500810606803766,
+         "nmse": 0.13227328494138188,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 4.514040640136851,
+         "nmse": 0.1375634818292199,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.223450032724475,
+         "nmse": 0.999999999971761,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 19.232631753058616,
+         "nmse": 0.9999999998863569,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.874398826553247,
+         "nmse": 1.0000000000047202,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.170653129520696,
+         "nmse": 1.0000000001067502,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.0031591975195252313,
+         "nmse": 3.005331330059335e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.004119288747219441,
+         "nmse": 4.5874045228726605e-08,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.0027660788182629443,
+         "nmse": 2.3947832616519287e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.0029802805394859963,
+         "nmse": 5.996343785073538e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.32550909816228774,
+         "nmse": 0.00031905463861707923,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.33775357296409986,
+         "nmse": 0.0003084057534019476,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.32132393618470023,
+         "nmse": 0.0003231642185836225,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.25647111771672576,
+         "nmse": 0.000444067673313619,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 10.038199743265666,
+          "nmse": 0.0606146937829928,
+          "values": 102400
+         },
+         "measured": {
+          "rmse_mm": 10.457620170281777,
+          "nmse": 0.06099932653831471,
+          "values": 25600
+         },
+         "unmeasured": {
+          "rmse_mm": 9.894442829469334,
+          "nmse": 0.0604727087932377,
+          "values": 76800
+         },
+         "support": {
+          "rmse_mm": 6.626493454814873,
+          "nmse": 0.049969808949964535,
+          "values": 38400
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 40.77245621786986,
+          "nmse": 0.9999999983420428,
+          "values": 102400
+         },
+         "measured": {
+          "rmse_mm": 42.34190004019744,
+          "nmse": 0.9999999945802299,
+          "values": 25600
+         },
+         "unmeasured": {
+          "rmse_mm": 40.23570655167863,
+          "nmse": 0.9999999997306943,
+          "values": 76800
+         },
+         "support": {
+          "rmse_mm": 29.643530741425767,
+          "nmse": 1.0000000041822195,
+          "values": 38400
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 6.344064814962918,
+          "nmse": 0.16285264778825706,
+          "values": 1603456
+         },
+         "measured": {
+          "rmse_mm": 6.698266133521441,
+          "nmse": 0.16080005839423145,
+          "values": 400864
+         },
+         "unmeasured": {
+          "rmse_mm": 6.221518151017528,
+          "nmse": 0.16365982475039234,
+          "values": 1202592
+         },
+         "support": {
+          "rmse_mm": 4.344380582061056,
+          "nmse": 0.18600901946730689,
+          "values": 601296
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.720639164843224,
+          "nmse": 1.0000000006718432,
+          "values": 1603456
+         },
+         "measured": {
+          "rmse_mm": 16.703954494033564,
+          "nmse": 1.000000002063679,
+          "values": 400864
+         },
+         "unmeasured": {
+          "rmse_mm": 15.378902076828787,
+          "nmse": 1.0000000001245062,
+          "values": 1202592
+         },
+         "support": {
+          "rmse_mm": 10.07304703169208,
+          "nmse": 0.9999999978527254,
+          "values": 601296
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.0022343091605390186,
+      "damping": {
+       "alpha_error": 0.007149358745664358,
+       "beta_error": 0.0040914881974458694,
+       "core_alpha_error": 0.007121020462363958,
+       "core_beta_error": 0.004035860300064087
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed5/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 273.4366016853666,
+        "true_rms_kn": 546.7909276046247,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 1059.1834961755524,
+        "true_rms_kn": 2230.649531817327,
+        "values": 9600
+       },
+       "elsewhere": {
+        "rmse_kn": 88.71741025961529,
+        "true_rms_kn": 13.780445124050646,
+        "values": 150264
+       }
+      }
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed6/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 6,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 3.738302802528277,
+         "nmse": 0.043457190609383974,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 3.8264662809807928,
+         "nmse": 0.0409653311397097,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 3.7084492344770426,
+         "nmse": 0.044416009233751726,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 2.961953484989763,
+         "nmse": 0.05857521991850409,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 17.93261616642596,
+         "nmse": 0.9999999999541004,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 18.905564772795653,
+         "nmse": 0.999999999851979,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.596349156487683,
+         "nmse": 0.9999999999933946,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.238304935297608,
+         "nmse": 0.9999999999084759,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.002206058969935058,
+         "nmse": 1.5133763016651217e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.000801291420227359,
+         "nmse": 1.7963943218672294e-09,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.0025049761659008346,
+         "nmse": 2.026572076155969e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.002821299678954862,
+         "nmse": 5.314420304106595e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3258036814803149,
+         "nmse": 0.0003300841486406767,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.3377047286401895,
+         "nmse": 0.0003190766120482834,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3217388546210327,
+         "nmse": 0.0003343196327125679,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2608794059196207,
+         "nmse": 0.00045439867196918625,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 8.477927196942916,
+          "nmse": 0.0450305616308817,
+          "values": 95360
+         },
+         "measured": {
+          "rmse_mm": 8.024026830001436,
+          "nmse": 0.0376346291471011,
+          "values": 23840
+         },
+         "unmeasured": {
+          "rmse_mm": 8.6239200610487,
+          "nmse": 0.04773776858623955,
+          "values": 71520
+         },
+         "support": {
+          "rmse_mm": 8.307076726714131,
+          "nmse": 0.07511354850820647,
+          "values": 35760
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.95176789512563,
+          "nmse": 1.0000000042750414,
+          "values": 95360
+         },
+         "measured": {
+          "rmse_mm": 41.361716437725036,
+          "nmse": 1.0000000053413507,
+          "values": 23840
+         },
+         "unmeasured": {
+          "rmse_mm": 39.47059430812255,
+          "nmse": 1.0000000038847296,
+          "values": 71520
+         },
+         "support": {
+          "rmse_mm": 30.310219556367095,
+          "nmse": 1.0000000008122745,
+          "values": 35760
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 3.2475433155182163,
+          "nmse": 0.04285299026512156,
+          "values": 1610496
+         },
+         "measured": {
+          "rmse_mm": 3.4200107244019393,
+          "nmse": 0.04218211340548873,
+          "values": 402624
+         },
+         "unmeasured": {
+          "rmse_mm": 3.187981440224306,
+          "nmse": 0.043116050718151465,
+          "values": 1207872
+         },
+         "support": {
+          "rmse_mm": 2.281797005979552,
+          "nmse": 0.04994512681951093,
+          "values": 603936
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.687884596102428,
+          "nmse": 0.9999999982947881,
+          "values": 1610496
+         },
+         "measured": {
+          "rmse_mm": 16.651881052209205,
+          "nmse": 0.9999999978465853,
+          "values": 402624
+         },
+         "unmeasured": {
+          "rmse_mm": 15.35310771826112,
+          "nmse": 0.9999999984705348,
+          "values": 1207872
+         },
+         "support": {
+          "rmse_mm": 10.210110579994796,
+          "nmse": 0.9999999994368521,
+          "values": 603936
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.0015602119635608953,
+      "damping": {
+       "alpha_error": 0.0009831172646954656,
+       "beta_error": 0.004452032037079334,
+       "core_alpha_error": 0.000982514233328402,
+       "core_beta_error": 0.004452847875654697
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed6/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 336.2215436769128,
+        "true_rms_kn": 353.0973857831558,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 1418.192315010468,
+        "true_rms_kn": 1492.2641563162842,
+        "values": 8940
+       },
+       "elsewhere": {
+        "rmse_kn": 24.56389988680647,
+        "true_rms_kn": 12.458717262365228,
+        "values": 150924
+       }
+      }
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed7/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 7,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 9.597763467919748,
+         "nmse": 0.2473132215781559,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 10.047929322509898,
+         "nmse": 0.24262679519043526,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 9.44294040848127,
+         "nmse": 0.24912934481123183,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 6.820584393367857,
+         "nmse": 0.29221669090438773,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 19.29951411618322,
+         "nmse": 0.9999999998904234,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 20.39892074505444,
+         "nmse": 0.9999999996753852,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 18.918853144592827,
+         "nmse": 0.9999999999737569,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.61737694134664,
+         "nmse": 0.9999999998288915,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.003545596979013662,
+         "nmse": 3.3750948834017186e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.004377728635255074,
+         "nmse": 4.605568997976289e-08,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.0032207930569157954,
+         "nmse": 2.898251241296773e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.00297780640648136,
+         "nmse": 5.569994474778458e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3375212187862271,
+         "nmse": 0.00030585065185776696,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.35042967199036984,
+         "nmse": 0.0002951123353679511,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3331072587583377,
+         "nmse": 0.0003100120542671542,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.26323265400160095,
+         "nmse": 0.00043525259543032935,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 15.926645994095956,
+          "nmse": 0.16339597997604763,
+          "values": 124736
+         },
+         "measured": {
+          "rmse_mm": 16.048418420234444,
+          "nmse": 0.15448090968639475,
+          "values": 31184
+         },
+         "unmeasured": {
+          "rmse_mm": 15.885847755094163,
+          "nmse": 0.16666806651840788,
+          "values": 93552
+         },
+         "support": {
+          "rmse_mm": 12.83835825618497,
+          "nmse": 0.19506573189413384,
+          "values": 46776
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.40067319527101,
+          "nmse": 0.9999999949680873,
+          "values": 124736
+         },
+         "measured": {
+          "rmse_mm": 40.83145218166938,
+          "nmse": 0.9999999824407456,
+          "values": 31184
+         },
+         "unmeasured": {
+          "rmse_mm": 38.912057710081925,
+          "nmse": 0.9999999995659813,
+          "values": 93552
+         },
+         "support": {
+          "rmse_mm": 29.068257522628684,
+          "nmse": 0.9999999966437398,
+          "values": 46776
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 8.909149651413076,
+          "nmse": 0.2840992640578219,
+          "values": 1581120
+         },
+         "measured": {
+          "rmse_mm": 9.41314445722512,
+          "nmse": 0.27915174089382494,
+          "values": 395280
+         },
+         "unmeasured": {
+          "rmse_mm": 8.734691398336231,
+          "nmse": 0.2860619947750061,
+          "values": 1185840
+         },
+         "support": {
+          "rmse_mm": 6.098141863944543,
+          "nmse": 0.35383638108301835,
+          "values": 592920
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 16.71480060474358,
+          "nmse": 1.0000000020481834,
+          "values": 1581120
+         },
+         "measured": {
+          "rmse_mm": 17.816178479520527,
+          "nmse": 1.0000000068168904,
+          "values": 395280
+         },
+         "unmeasured": {
+          "rmse_mm": 16.33117694688307,
+          "nmse": 1.0000000001563905,
+          "values": 1185840
+         },
+         "support": {
+          "rmse_mm": 10.251709270148236,
+          "nmse": 1.0000000018491297,
+          "values": 592920
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.002507586107177059,
+      "damping": {
+       "alpha_error": 0.0005288778338581324,
+       "beta_error": 0.0013996593188494444,
+       "core_alpha_error": 0.0005249775131233037,
+       "core_beta_error": 0.0014031447935849428
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed7/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 537.5485409264277,
+        "true_rms_kn": 659.5792331456645,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 1985.690430407428,
+        "true_rms_kn": 2438.123158111712,
+        "values": 11694
+       },
+       "elsewhere": {
+        "rmse_kn": 23.95145212032393,
+        "true_rms_kn": 15.07263409203251,
+        "values": 148170
+       }
+      }
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed8/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 8,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 68.57323662386096,
+         "nmse": 15.467247422657444,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 51.33029833448196,
+         "nmse": 7.763982372720261,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 73.42650656082625,
+         "nmse": 18.449099238394556,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 89.01911132261829,
+         "nmse": 57.96972889064704,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 17.436051054298865,
+         "nmse": 0.9999999998149135,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 18.421776884238298,
+         "nmse": 0.9999999998651443,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.09484953526266,
+         "nmse": 0.9999999997954698,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 11.691833437622197,
+         "nmse": 0.9999999999505393,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.002996487623541893,
+         "nmse": 2.9534438081469613e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.004720389949864127,
+         "nmse": 6.565876625380698e-08,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.0021317966627065785,
+         "nmse": 1.5551095582583936e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.001962059540600767,
+         "nmse": 2.816171669095579e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3161126057149911,
+         "nmse": 0.0003286906613799003,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.3284468189638145,
+         "nmse": 0.0003178828396839134,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3118928261867298,
+         "nmse": 0.00033287425399152994,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.24987034387086374,
+         "nmse": 0.0004567348908261627,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 25.035737511297373,
+          "nmse": 0.3605860246433174,
+          "values": 93760
+         },
+         "measured": {
+          "rmse_mm": 24.418628128606578,
+          "nmse": 0.31492756936583605,
+          "values": 23440
+         },
+         "unmeasured": {
+          "rmse_mm": 25.23808769337298,
+          "nmse": 0.3776717495842592,
+          "values": 70320
+         },
+         "support": {
+          "rmse_mm": 28.065987350555957,
+          "nmse": 0.8785486423562774,
+          "values": 35160
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 41.692308580414355,
+          "nmse": 0.999999996639022,
+          "values": 93760
+         },
+         "measured": {
+          "rmse_mm": 43.51268879651482,
+          "nmse": 1.0000000011150916,
+          "values": 23440
+         },
+         "unmeasured": {
+          "rmse_mm": 41.06758775788851,
+          "nmse": 0.999999994964044,
+          "values": 70320
+         },
+         "support": {
+          "rmse_mm": 29.943145348250443,
+          "nmse": 0.9999999966973722,
+          "values": 35160
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 70.28030416240114,
+          "nmse": 22.39034845134517,
+          "values": 1612096
+         },
+         "measured": {
+          "rmse_mm": 52.47247914221194,
+          "nmse": 11.058510027488202,
+          "values": 403024
+         },
+         "unmeasured": {
+          "rmse_mm": 75.28595164506369,
+          "nmse": 26.844599734631917,
+          "values": 1209072
+         },
+         "support": {
+          "rmse_mm": 91.32072600838346,
+          "nmse": 90.15321278488933,
+          "values": 604536
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 14.852624671104412,
+          "nmse": 1.0000000012703654,
+          "values": 1612096
+         },
+         "measured": {
+          "rmse_mm": 15.77913803598871,
+          "nmse": 0.9999999993123245,
+          "values": 403024
+         },
+         "unmeasured": {
+          "rmse_mm": 14.530664601960599,
+          "nmse": 1.0000000020400206,
+          "values": 1209072
+         },
+         "support": {
+          "rmse_mm": 9.617866658998398,
+          "nmse": 1.0000000017844175,
+          "values": 604536
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.002119234300908033,
+      "damping": {
+       "alpha_error": 0.020008375868201256,
+       "beta_error": 0.022718938067555428,
+       "core_alpha_error": 0.02015000581741333,
+       "core_beta_error": 0.02286948263645172
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed8/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 20182.67967606954,
+        "true_rms_kn": 405.5361914573861,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 8643.260453287287,
+        "true_rms_kn": 1728.8285168735827,
+        "values": 8790
+       },
+       "elsewhere": {
+        "rmse_kn": 20656.58184699308,
+        "true_rms_kn": 11.272138297069274,
+        "values": 151074
+       }
+      }
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed9/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 9,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 77.31580412517924,
+         "nmse": 17.570365976556847,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 60.42367127560269,
+         "nmse": 9.643697610880945,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 82.17849317120677,
+         "nmse": 20.62548298041624,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 95.19968002822277,
+         "nmse": 58.17395011305056,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.444966608316598,
+         "nmse": 1.0000000000089837,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 19.45742284096457,
+         "nmse": 0.9999999999238894,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 18.094896786254104,
+         "nmse": 1.0000000000417806,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.48162733738276,
+         "nmse": 1.0000000006197507,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.0035968606856128706,
+         "nmse": 3.80269494366378e-08,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.003978730696581388,
+         "nmse": 4.181368616679615e-08,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.0034602181632044982,
+         "nmse": 3.656745558124432e-08,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.0025374463488400836,
+         "nmse": 4.132865897113807e-08,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.33176652805123447,
+         "nmse": 0.0003235261496257339,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.34398471331184705,
+         "nmse": 0.00031254147111753474,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.32759254852557745,
+         "nmse": 0.00032775989280056455,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2646894992267509,
+         "nmse": 0.0004497084016744445,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 73.14689064713531,
+          "nmse": 3.506748162572615,
+          "values": 112192
+         },
+         "measured": {
+          "rmse_mm": 57.28032135076722,
+          "nmse": 2.0140177787674256,
+          "values": 28048
+         },
+         "unmeasured": {
+          "rmse_mm": 77.71922806129066,
+          "nmse": 4.0502956295937595,
+          "values": 84144
+         },
+         "support": {
+          "rmse_mm": 90.15943256300184,
+          "nmse": 9.095368077386711,
+          "values": 42072
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.06102020913394,
+          "nmse": 1.0000000068544583,
+          "values": 112192
+         },
+         "measured": {
+          "rmse_mm": 40.36210405864179,
+          "nmse": 1.0000000090309287,
+          "values": 28048
+         },
+         "unmeasured": {
+          "rmse_mm": 38.61758561015457,
+          "nmse": 1.0000000060619407,
+          "values": 84144
+         },
+         "support": {
+          "rmse_mm": 29.895170139608084,
+          "nmse": 0.9999999964748062,
+          "values": 42072
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 77.60085260517548,
+          "nmse": 23.453776289297448,
+          "values": 1593664
+         },
+         "measured": {
+          "rmse_mm": 60.638820331637675,
+          "nmse": 12.65523045037574,
+          "values": 398416
+         },
+         "unmeasured": {
+          "rmse_mm": 82.48333724453694,
+          "nmse": 27.71411372152935,
+          "values": 1195248
+         },
+         "support": {
+          "rmse_mm": 95.54448987273305,
+          "nmse": 87.9103007095387,
+          "values": 597624
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 16.023600296862313,
+          "nmse": 0.9999999971452299,
+          "values": 1593664
+         },
+         "measured": {
+          "rmse_mm": 17.045734281321142,
+          "nmse": 0.9999999963292238,
+          "values": 398416
+         },
+         "unmeasured": {
+          "rmse_mm": 15.66807804321701,
+          "nmse": 0.9999999974671677,
+          "values": 1195248
+         },
+         "support": {
+          "rmse_mm": 10.190271705954194,
+          "nmse": 1.0000000031311418,
+          "values": 597624
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.0025438418235575306,
+      "damping": {
+       "alpha_error": 0.015101988799870014,
+       "beta_error": 0.021613329648971558,
+       "core_alpha_error": 0.0151050491258502,
+       "core_beta_error": 0.021617896854877472
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed9/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ],
+      "force": {
+       "scalar": "difference",
+       "rollout": {
+        "rmse_kn": 20036.45800961327,
+        "true_rms_kn": 512.891819321613,
+        "values": 159864
+       },
+       "during_contact": {
+        "rmse_kn": 18982.18232497306,
+        "true_rms_kn": 1998.9653267137633,
+        "values": 10518
+       },
+       "elsewhere": {
+        "rmse_kn": 20108.624160497122,
+        "true_rms_kn": 12.945050511751493,
+        "values": 149346
+       }
+      }
+     }
+    }
+   ],
+   "pooled": {
+    "val": {
+     "units": 5,
+     "rollout": {
+      "model": {
+       "all": {
+        "rmse_mm": 4.442416869033377,
+        "values": 8529280
+       },
+       "measured": {
+        "rmse_mm": 4.551902894650396,
+        "values": 2132320
+       },
+       "unmeasured": {
+        "rmse_mm": 4.405316885717478,
+        "values": 6396960
+       },
+       "support": {
+        "rmse_mm": 3.6945366514424958,
+        "values": 3198480
+       }
+      },
+      "frozen": {
+       "all": {
+        "rmse_mm": 18.483999003259974,
+        "values": 8529280
+       },
+       "measured": {
+        "rmse_mm": 19.526113920240988,
+        "values": 2132320
+       },
+       "unmeasured": {
+        "rmse_mm": 18.123316030129384,
+        "values": 6396960
+       },
+       "support": {
+        "rmse_mm": 12.23840293784788,
+        "values": 3198480
+       }
+      }
+     }
+    },
+    "held_back": {
+     "units": 6,
+     "rollout": {
+      "model": {
+       "all": {
+        "rmse_mm": 52.7289587953828,
+        "values": 10235136
+       },
+       "measured": {
+        "rmse_mm": 40.93843180912969,
+        "values": 2558784
+       },
+       "unmeasured": {
+        "rmse_mm": 56.11125016010587,
+        "values": 7676352
+       },
+       "support": {
+        "rmse_mm": 65.65601791079217,
+        "values": 3838176
+       }
+      },
+      "frozen": {
+       "all": {
+        "rmse_mm": 18.18784652273123,
+        "values": 10235136
+       },
+       "measured": {
+        "rmse_mm": 19.183577759392154,
+        "values": 2558784
+       },
+       "unmeasured": {
+        "rmse_mm": 17.843592583773226,
+        "values": 7676352
+       },
+       "support": {
+        "rmse_mm": 12.3349945418715,
+        "values": 3838176
+       }
+      }
+     }
+    }
+   }
+  },
+  "the stage-2 black box": {
+   "run": "p3_black_box_stage2_r0",
+   "core_alone": false,
+   "changes": {
+    "data.variant_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "experiment.val.versions": ["design", 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "experiment.hold_back_variants": true,
+    "experiment.held_back_versions": [4, 5, 6, 7, 8, 9]
+   },
+   "damping_update": "every_window",
+   "events": [
+    {
+     "role": "val",
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.45565485774014397,
+         "nmse": 0.0005765595286478629,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.44639106404472995,
+         "nmse": 0.0004978755784644706,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.45870121556040416,
+         "nmse": 0.0006068346321460816,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.4259887284620912,
+         "nmse": 0.0011138377219264094,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.976404429036474,
+         "nmse": 0.9999999995732304,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 20.00576118795349,
+         "nmse": 1.0000000002174618,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 18.62064463176999,
+         "nmse": 0.9999999993253504,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.76401032828939,
+         "nmse": 0.9999999997136827,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.2868044939901366,
+         "nmse": 0.00022842521842942286,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.29542028060919184,
+         "nmse": 0.00021805721058400327,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.2838744610425176,
+         "nmse": 0.00023241450099414947,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.26176097462668313,
+         "nmse": 0.00042056730164063754,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.33756264943848663,
+         "nmse": 0.00031643238054153704,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.34977685682883947,
+         "nmse": 0.00030568348863087015,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.33339182134072615,
+         "nmse": 0.0003205682152870999,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.26767136283467713,
+         "nmse": 0.00043977397619348934,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 1.282835929905156,
+          "nmse": 0.0010422815083237485,
+          "values": 121920
+         },
+         "measured": {
+          "rmse_mm": 1.1953202227318038,
+          "nmse": 0.0008468524003769527,
+          "values": 30480
+         },
+         "unmeasured": {
+          "rmse_mm": 1.3107099421497872,
+          "nmse": 0.001113519811615676,
+          "values": 91440
+         },
+         "support": {
+          "rmse_mm": 1.2771613787860003,
+          "nmse": 0.0018372877270636614,
+          "values": 45720
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.735492126683816,
+          "nmse": 0.999999987643519,
+          "values": 121920
+         },
+         "measured": {
+          "rmse_mm": 41.0752683312471,
+          "nmse": 1.0000000164799645,
+          "values": 30480
+         },
+         "unmeasured": {
+          "rmse_mm": 39.27874603274674,
+          "nmse": 0.9999999771319865,
+          "values": 91440
+         },
+         "support": {
+          "rmse_mm": 29.795946832101386,
+          "nmse": 1.0000000027333225,
+          "values": 45720
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.31133721322430147,
+          "nmse": 0.0003640061815203521,
+          "values": 1583936
+         },
+         "measured": {
+          "rmse_mm": 0.32345781285982367,
+          "nmse": 0.0003473943861424737,
+          "values": 395984
+         },
+         "unmeasured": {
+          "rmse_mm": 0.30719075759373354,
+          "nmse": 0.0003705547121585733,
+          "values": 1187952
+         },
+         "support": {
+          "rmse_mm": 0.2643498797549829,
+          "nmse": 0.0006523359908908247,
+          "values": 593976
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 16.318365467182254,
+          "nmse": 1.0000000050178952,
+          "values": 1583936
+         },
+         "measured": {
+          "rmse_mm": 17.35426585104368,
+          "nmse": 0.9999999932049591,
+          "values": 395984
+         },
+         "unmeasured": {
+          "rmse_mm": 15.958129201689067,
+          "nmse": 1.000000009674669,
+          "values": 1187952
+         },
+         "support": {
+          "rmse_mm": 10.350073802703044,
+          "nmse": 0.9999999977874002,
+          "values": 593976
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.20283945661688857,
+      "damping": {
+       "alpha_error": 0.0009537033620290458,
+       "beta_error": 0.0009031098452396691
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/design/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.49928882177762324,
+         "nmse": 0.0007647836545617194,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.4679582611049705,
+         "nmse": 0.0006004414796526178,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.5093042234499799,
+         "nmse": 0.000828604739654075,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.5168911769319583,
+         "nmse": 0.001910603391292821,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.05437855928854,
+         "nmse": 1.0000000000451623,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 19.097291414291547,
+         "nmse": 0.9999999999878602,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.693085290455677,
+         "nmse": 1.000000000067415,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 11.825345733347847,
+         "nmse": 0.9999999999905483,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.29622456356381727,
+         "nmse": 0.00026920123492507543,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.30765547150363715,
+         "nmse": 0.0002595289059265532,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.2923149437896112,
+         "nmse": 0.0002729574133521735,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2644215399956942,
+         "nmse": 0.0004999953514792571,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.32106429107433265,
+         "nmse": 0.0003162415448372605,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.33309854763627195,
+         "nmse": 0.00030422992313225796,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.31695134935552355,
+         "nmse": 0.00032090617052665614,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.25202738772947003,
+         "nmse": 0.00045422159934842206,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 1.5433611748279663,
+          "nmse": 0.0015549798603037796,
+          "values": 115776
+         },
+         "measured": {
+          "rmse_mm": 1.3375924035917341,
+          "nmse": 0.0010758039279821368,
+          "values": 28944
+         },
+         "unmeasured": {
+          "rmse_mm": 1.6061030919297727,
+          "nmse": 0.001733489916601055,
+          "values": 86832
+         },
+         "support": {
+          "rmse_mm": 1.755237838679382,
+          "nmse": 0.0038710640679638546,
+          "values": 43416
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.13859076899013,
+          "nmse": 0.9999999896458898,
+          "values": 115776
+         },
+         "measured": {
+          "rmse_mm": 40.78094006527397,
+          "nmse": 1.000000008681904,
+          "values": 28944
+         },
+         "unmeasured": {
+          "rmse_mm": 38.57560574993152,
+          "nmse": 0.9999999825542981,
+          "values": 86832
+         },
+         "support": {
+          "rmse_mm": 28.211150224296077,
+          "nmse": 1.0000000021667097,
+          "values": 43416
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.30660439290533714,
+          "nmse": 0.0003947196341989448,
+          "values": 1590080
+         },
+         "measured": {
+          "rmse_mm": 0.3235099977592893,
+          "nmse": 0.0003873813478532077,
+          "values": 397520
+         },
+         "unmeasured": {
+          "rmse_mm": 0.3007580956766784,
+          "nmse": 0.0003976246517195429,
+          "values": 1192560
+         },
+         "support": {
+          "rmse_mm": 0.2496160566970048,
+          "nmse": 0.0006767309237302489,
+          "values": 596280
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.43241910752784,
+          "nmse": 1.0000000049153406,
+          "values": 1590080
+         },
+         "measured": {
+          "rmse_mm": 16.436840953908547,
+          "nmse": 0.9999999960911404,
+          "values": 397520
+         },
+         "unmeasured": {
+          "rmse_mm": 15.082755025718129,
+          "nmse": 1.0000000084085892,
+          "values": 1192560
+         },
+         "support": {
+          "rmse_mm": 9.595431439031152,
+          "nmse": 0.9999999986209187,
+          "values": 596280
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.20950170157349784,
+      "damping": {
+       "alpha_error": 0.0006277313223108649,
+       "beta_error": 0.0010044204536825418
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed0/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.43360020113482084,
+         "nmse": 0.0006636409953685185,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.4289302929487182,
+         "nmse": 0.0005860353466070306,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.43514570030720934,
+         "nmse": 0.0006933797993198668,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.390851768940224,
+         "nmse": 0.0011249240525765456,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 16.831501959851153,
+         "nmse": 1.0000000001026241,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 17.718412715483826,
+         "nmse": 0.999999999925251,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 16.52529055459816,
+         "nmse": 1.000000000170594,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 11.65334168468201,
+         "nmse": 1.000000000002285,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.2919439803352135,
+         "nmse": 0.0003008522790579468,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.2979311603802149,
+         "nmse": 0.0002827367289082856,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.28992077900141894,
+         "nmse": 0.0003077942324204828,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2575923950248938,
+         "nmse": 0.000488613107551876,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3119934534161728,
+         "nmse": 0.00034359372091496016,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.32290597911907326,
+         "nmse": 0.00033212574871929393,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3082701134542838,
+         "nmse": 0.00034798829505085314,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.25255851922507244,
+         "nmse": 0.00046970272979853563,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 1.319864352160652,
+          "nmse": 0.0012047036680310934,
+          "values": 92032
+         },
+         "measured": {
+          "rmse_mm": 1.2543068564013853,
+          "nmse": 0.001026367015184248,
+          "values": 23008
+         },
+         "unmeasured": {
+          "rmse_mm": 1.3410048399617236,
+          "nmse": 0.0012690060817573962,
+          "values": 69024
+         },
+         "support": {
+          "rmse_mm": 1.2890580166727732,
+          "nmse": 0.0018478084703210387,
+          "values": 34512
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 38.02674765698704,
+          "nmse": 0.9999999991153791,
+          "values": 92032
+         },
+         "measured": {
+          "rmse_mm": 39.15186483850941,
+          "nmse": 0.9999999986451654,
+          "values": 23008
+         },
+         "unmeasured": {
+          "rmse_mm": 37.64423651831166,
+          "nmse": 0.9999999992849231,
+          "values": 69024
+         },
+         "support": {
+          "rmse_mm": 29.987757283176837,
+          "nmse": 0.9999999988848532,
+          "values": 34512
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.31525682496019225,
+          "nmse": 0.0004580211044020743,
+          "values": 1613824
+         },
+         "measured": {
+          "rmse_mm": 0.3236555791448318,
+          "nmse": 0.0004285598986552894,
+          "values": 403456
+         },
+         "unmeasured": {
+          "rmse_mm": 0.3124070682215479,
+          "nmse": 0.0004695700575835964,
+          "values": 1210368
+         },
+         "support": {
+          "rmse_mm": 0.25829503363405787,
+          "nmse": 0.0007231179320410778,
+          "values": 605184
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 14.730644635240933,
+          "nmse": 1.0000000004778065,
+          "values": 1613824
+         },
+         "measured": {
+          "rmse_mm": 15.634260087714075,
+          "nmse": 1.0000000003830474,
+          "values": 403456
+         },
+         "unmeasured": {
+          "rmse_mm": 14.416859077583677,
+          "nmse": 1.0000000005149527,
+          "values": 1210368
+         },
+         "support": {
+          "rmse_mm": 9.605312311923544,
+          "nmse": 1.0000000006233956,
+          "values": 605184
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.20647430418507615,
+      "damping": {
+       "alpha_error": 0.0007120149093680084,
+       "beta_error": 0.0002829860895872116
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed1/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.5916482149348078,
+         "nmse": 0.0010302195278947312,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.5475747855686686,
+         "nmse": 0.000789517634134325,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.6056270291060896,
+         "nmse": 0.0011235597840607084,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.6129828108384673,
+         "nmse": 0.0025284025639821547,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.433112330895355,
+         "nmse": 0.9999999999453076,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 19.487787013740835,
+         "nmse": 0.9999999999948199,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 18.067878293818378,
+         "nmse": 0.999999999926108,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.190602914732487,
+         "nmse": 0.9999999997801216,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.3201878068394229,
+         "nmse": 0.0003017256554834072,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.3289052460897229,
+         "nmse": 0.0002848502154274246,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3172287637700471,
+         "nmse": 0.0003082696750302867,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2804817497019773,
+         "nmse": 0.0005293694146262546,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3295890298734479,
+         "nmse": 0.00031970406390150445,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.34214403041269775,
+         "nmse": 0.00030824276026059023,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.32529636584948046,
+         "nmse": 0.00032414856992979467,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2597895541955507,
+         "nmse": 0.0004541433914329182,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 1.8355797148896185,
+          "nmse": 0.002160624042324486,
+          "values": 122624
+         },
+         "measured": {
+          "rmse_mm": 1.5877976407219079,
+          "nmse": 0.0014902480531861519,
+          "values": 30656
+         },
+         "unmeasured": {
+          "rmse_mm": 1.9110477240661257,
+          "nmse": 0.0024100950253660453,
+          "values": 91968
+         },
+         "support": {
+          "rmse_mm": 2.070823636783351,
+          "nmse": 0.005200780597777235,
+          "values": 45984
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.48968296933302,
+          "nmse": 0.999999998683996,
+          "values": 122624
+         },
+         "measured": {
+          "rmse_mm": 41.13067852761968,
+          "nmse": 1.0000000154140838,
+          "values": 30656
+         },
+         "unmeasured": {
+          "rmse_mm": 38.92731486557704,
+          "nmse": 0.9999999924581293,
+          "values": 91968
+         },
+         "support": {
+          "rmse_mm": 28.71500177583424,
+          "nmse": 1.0000000020055657,
+          "values": 45984
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.3408772541400728,
+          "nmse": 0.0004736652199265536,
+          "values": 1583232
+         },
+         "measured": {
+          "rmse_mm": 0.3574878298948329,
+          "nmse": 0.00045943831301362544,
+          "values": 395808
+         },
+         "unmeasured": {
+          "rmse_mm": 0.33515750577769954,
+          "nmse": 0.0004792936637754249,
+          "values": 1187424
+         },
+         "support": {
+          "rmse_mm": 0.26965408483363384,
+          "nmse": 0.0007553998576592982,
+          "values": 593712
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.662542938322009,
+          "nmse": 1.0000000005663148,
+          "values": 1583232
+         },
+         "measured": {
+          "rmse_mm": 16.678141557537508,
+          "nmse": 0.9999999927315698,
+          "values": 395808
+         },
+         "unmeasured": {
+          "rmse_mm": 15.309045249632247,
+          "nmse": 1.0000000036658934,
+          "values": 1187424
+         },
+         "support": {
+          "rmse_mm": 9.811119237397817,
+          "nmse": 0.9999999983036397,
+          "values": 593712
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.22644945290465138,
+      "damping": {
+       "alpha_error": 0.0004563526308629662,
+       "beta_error": 0.0006931753014214337
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed2/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.5997544223696689,
+         "nmse": 0.0009011840734614543,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.5734302066751384,
+         "nmse": 0.0007344820821983879,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.6082760521014585,
+         "nmse": 0.000966143095484989,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.5890858966818947,
+         "nmse": 0.0021457866461616114,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 19.97867606019594,
+         "nmse": 1.0000000005921241,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 21.158747888525912,
+         "nmse": 1.0000000002234977,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 19.56951179992989,
+         "nmse": 1.0000000007357672,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.717020056880477,
+         "nmse": 0.9999999997693733,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.3164154521543242,
+         "nmse": 0.00025083143235055344,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.33032812747234036,
+         "nmse": 0.00024373123175983484,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.31163989991052116,
+         "nmse": 0.00025359817846467853,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.28590082739249784,
+         "nmse": 0.0005054289476304013,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3364719405234219,
+         "nmse": 0.00028363792243220397,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.3503813109502321,
+         "nmse": 0.00027422177570578276,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.33170589582499405,
+         "nmse": 0.0002873071268486838,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.25530058035753445,
+         "nmse": 0.0004030258397259453,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 1.7189954620401497,
+          "nmse": 0.0017477639098166333,
+          "values": 136704
+         },
+         "measured": {
+          "rmse_mm": 1.5500312240558878,
+          "nmse": 0.0013164450983493914,
+          "values": 34176
+         },
+         "unmeasured": {
+          "rmse_mm": 1.771739709862439,
+          "nmse": 0.001907185999923343,
+          "values": 102528
+         },
+         "support": {
+          "rmse_mm": 1.8241720483963775,
+          "nmse": 0.0037602415810684504,
+          "values": 51264
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 41.11812970716872,
+          "nmse": 1.0000000257429116,
+          "values": 136704
+         },
+         "measured": {
+          "rmse_mm": 42.72077020919243,
+          "nmse": 1.0000000142682577,
+          "values": 34176
+         },
+         "unmeasured": {
+          "rmse_mm": 40.569849869065656,
+          "nmse": 1.0000000299841205,
+          "values": 102528
+         },
+         "support": {
+          "rmse_mm": 29.74801028269347,
+          "nmse": 0.999999999676735,
+          "values": 51264
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.36552553858642983,
+          "nmse": 0.0004661407850400354,
+          "values": 1569152
+         },
+         "measured": {
+          "rmse_mm": 0.3849099239017953,
+          "nmse": 0.0004521124511990389,
+          "values": 392288
+         },
+         "unmeasured": {
+          "rmse_mm": 0.35883144971676817,
+          "nmse": 0.00047175504006265374,
+          "values": 1176864
+         },
+         "support": {
+          "rmse_mm": 0.29555867120208634,
+          "nmse": 0.0008849135058403543,
+          "values": 588432
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 16.930086280441916,
+          "nmse": 0.999999987667553,
+          "values": 1569152
+         },
+         "measured": {
+          "rmse_mm": 18.10238816458098,
+          "nmse": 0.999999993408952,
+          "values": 392288
+         },
+         "unmeasured": {
+          "rmse_mm": 16.52084368902578,
+          "nmse": 0.999999985369798,
+          "values": 1176864
+         },
+         "support": {
+          "rmse_mm": 9.935581578174936,
+          "nmse": 0.9999999998417227,
+          "values": 588432
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.22378149479895343,
+      "damping": {
+       "alpha_error": 0.0002079734404105693,
+       "beta_error": 0.0005366183468140662
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed3/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.8468867547394127,
+         "nmse": 0.0022811540188815414,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.7776817592283732,
+         "nmse": 0.0017445450278864157,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.8687308334146003,
+         "nmse": 0.0024853644602469828,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.8599471724087403,
+         "nmse": 0.004527881074578032,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 17.731604509130168,
+         "nmse": 0.999999999997808,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 18.61919159440019,
+         "nmse": 1.0000000001637421,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.425698438836807,
+         "nmse": 0.9999999999346607,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.779806172126774,
+         "nmse": 0.9999999998998073,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.42285020234683346,
+         "nmse": 0.000568691861689697,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.42795757475272417,
+         "nmse": 0.0005282990060913851,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.4211339805457002,
+         "nmse": 0.0005840636556927103,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.3705999651178907,
+         "nmse": 0.000840934585119038,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3375448741066063,
+         "nmse": 0.0003623822876719817,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.34906297908792594,
+         "nmse": 0.00035146812130568155,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3336171482267466,
+         "nmse": 0.00036653575279873044,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.278523662684929,
+         "nmse": 0.0004749803697138197,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 2.9474663232540705,
+          "nmse": 0.0051376229388048955,
+          "values": 88896
+         },
+         "measured": {
+          "rmse_mm": 2.4941485662390117,
+          "nmse": 0.0034264658830644485,
+          "values": 22224
+         },
+         "unmeasured": {
+          "rmse_mm": 3.083799271266715,
+          "nmse": 0.005765430240731258,
+          "values": 66672
+         },
+         "support": {
+          "rmse_mm": 3.3338976804282736,
+          "nmse": 0.011282464722360712,
+          "values": 33336
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 41.121385504498,
+          "nmse": 1.0000000040871309,
+          "values": 88896
+         },
+         "measured": {
+          "rmse_mm": 42.60878151578436,
+          "nmse": 1.0000000081312785,
+          "values": 22224
+         },
+         "unmeasured": {
+          "rmse_mm": 40.61348347933359,
+          "nmse": 1.0000000026033713,
+          "values": 66672
+         },
+         "support": {
+          "rmse_mm": 31.387033763887228,
+          "nmse": 0.9999999990789812,
+          "values": 33336
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.528232751799097,
+          "nmse": 0.001168807287631594,
+          "values": 1616960
+         },
+         "measured": {
+          "rmse_mm": 0.544093175105349,
+          "nmse": 0.0011132495330716983,
+          "values": 404240
+         },
+         "unmeasured": {
+          "rmse_mm": 0.52283903740277,
+          "nmse": 0.0011902499960992246,
+          "values": 1212720
+         },
+         "support": {
+          "rmse_mm": 0.411217967147216,
+          "nmse": 0.001431331262909179,
+          "values": 606360
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.45090311684552,
+          "nmse": 0.9999999984053719,
+          "values": 1616960
+         },
+         "measured": {
+          "rmse_mm": 16.307110605495396,
+          "nmse": 0.9999999971731911,
+          "values": 404240
+         },
+         "unmeasured": {
+          "rmse_mm": 15.154754723680245,
+          "nmse": 0.9999999988809365,
+          "values": 1212720
+         },
+         "support": {
+          "rmse_mm": 10.869310700598193,
+          "nmse": 1.0000000002761038,
+          "values": 606360
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.2990563504814635,
+      "damping": {
+       "alpha_error": 0.008303153328597546,
+       "beta_error": 0.003000307595357299
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed4/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed5/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 5,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.8346989291831381,
+         "nmse": 0.002097966320760015,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.812979538169944,
+         "nmse": 0.0017868240835912797,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.8418142075372876,
+         "nmse": 0.002218041228018586,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.7756545542037239,
+         "nmse": 0.004061710107105052,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.223450032724475,
+         "nmse": 0.999999999971761,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 19.232631753058616,
+         "nmse": 0.9999999998863569,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.874398826553247,
+         "nmse": 1.0000000000047202,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.170653129520696,
+         "nmse": 1.0000000001067502,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.5541143391984559,
+         "nmse": 0.0009245652727558953,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.5587367637251078,
+         "nmse": 0.0008439895384144531,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.5525649381093468,
+         "nmse": 0.0009556607740172461,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.4872695255766828,
+         "nmse": 0.0016029158819420724,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.32550909816228774,
+         "nmse": 0.00031905463861707923,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.33775357296409986,
+         "nmse": 0.0003084057534019476,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.32132393618470023,
+         "nmse": 0.0003231642185836225,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.25647111771672576,
+         "nmse": 0.000444067673313619,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 2.0637349735398995,
+          "nmse": 0.0025619703387384073,
+          "values": 102400
+         },
+         "measured": {
+          "rmse_mm": 1.834906069790106,
+          "nmse": 0.001877962808408013,
+          "values": 25600
+         },
+         "unmeasured": {
+          "rmse_mm": 2.134566925560807,
+          "nmse": 0.0028144678206678477,
+          "values": 76800
+         },
+         "support": {
+          "rmse_mm": 2.2273619843513743,
+          "nmse": 0.005645751367584103,
+          "values": 38400
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 40.77245621786986,
+          "nmse": 0.9999999983420428,
+          "values": 102400
+         },
+         "measured": {
+          "rmse_mm": 42.34190004019744,
+          "nmse": 0.9999999945802299,
+          "values": 25600
+         },
+         "unmeasured": {
+          "rmse_mm": 40.23570655167863,
+          "nmse": 0.9999999997306943,
+          "values": 76800
+         },
+         "support": {
+          "rmse_mm": 29.643530741425767,
+          "nmse": 1.0000000041822195,
+          "values": 38400
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.6850020344930897,
+          "nmse": 0.0018986430509284032,
+          "values": 1603456
+         },
+         "measured": {
+          "rmse_mm": 0.6986619650869047,
+          "nmse": 0.0017494261204441806,
+          "values": 400864
+         },
+         "unmeasured": {
+          "rmse_mm": 0.6803877834440183,
+          "nmse": 0.001957322331352428,
+          "values": 1202592
+         },
+         "support": {
+          "rmse_mm": 0.5685360630593079,
+          "nmse": 0.003185622508739318,
+          "values": 601296
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.720639164843224,
+          "nmse": 1.0000000006718432,
+          "values": 1603456
+         },
+         "measured": {
+          "rmse_mm": 16.703954494033564,
+          "nmse": 1.000000002063679,
+          "values": 400864
+         },
+         "unmeasured": {
+          "rmse_mm": 15.378902076828787,
+          "nmse": 1.0000000001245062,
+          "values": 1202592
+         },
+         "support": {
+          "rmse_mm": 10.07304703169208,
+          "nmse": 0.9999999978527254,
+          "values": 601296
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.3918915282774699,
+      "damping": {
+       "alpha_error": 0.01816401071846485,
+       "beta_error": 0.02127610333263874
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed5/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed6/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 6,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.8128046358461862,
+         "nmse": 0.002054400150414392,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.6994255129773328,
+         "nmse": 0.0013686853810127085,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.8472326433765797,
+         "nmse": 0.002318249737402666,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.9337286614355944,
+         "nmse": 0.005821016626463068,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 17.93261616642596,
+         "nmse": 0.9999999999541004,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 18.905564772795653,
+         "nmse": 0.999999999851979,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.596349156487683,
+         "nmse": 0.9999999999933946,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.238304935297608,
+         "nmse": 0.9999999999084759,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.3887066636813218,
+         "nmse": 0.0004698472248869954,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.39627349020172686,
+         "nmse": 0.0004393500988570554,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3861514394312153,
+         "nmse": 0.00048158192051612716,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.37373364174936674,
+         "nmse": 0.0009325708693951521,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3258036814803149,
+         "nmse": 0.0003300841486406767,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.3377047286401895,
+         "nmse": 0.0003190766120482834,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3217388546210327,
+         "nmse": 0.0003343196327125679,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2608794059196207,
+         "nmse": 0.00045439867196918625,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 2.7959778080890705,
+          "nmse": 0.004897736746974885,
+          "values": 95360
+         },
+         "measured": {
+          "rmse_mm": 2.1842186081256796,
+          "nmse": 0.002788657011598923,
+          "values": 23840
+         },
+         "unmeasured": {
+          "rmse_mm": 2.972045125567228,
+          "nmse": 0.005669744244546775,
+          "values": 71520
+         },
+         "support": {
+          "rmse_mm": 3.4486867354345887,
+          "nmse": 0.012945812990618867,
+          "values": 35760
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.95176789512563,
+          "nmse": 1.0000000042750414,
+          "values": 95360
+         },
+         "measured": {
+          "rmse_mm": 41.361716437725036,
+          "nmse": 1.0000000053413507,
+          "values": 23840
+         },
+         "unmeasured": {
+          "rmse_mm": 39.47059430812255,
+          "nmse": 1.0000000038847296,
+          "values": 71520
+         },
+         "support": {
+          "rmse_mm": 30.310219556367095,
+          "nmse": 1.0000000008122745,
+          "values": 35760
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.48670689049617505,
+          "nmse": 0.000962512142422197,
+          "values": 1610496
+         },
+         "measured": {
+          "rmse_mm": 0.4854635929649312,
+          "nmse": 0.0008499369904809599,
+          "values": 402624
+         },
+         "unmeasured": {
+          "rmse_mm": 0.48712061782526456,
+          "nmse": 0.0010066544765098273,
+          "values": 1207872
+         },
+         "support": {
+          "rmse_mm": 0.4682344327423526,
+          "nmse": 0.002103128473465677,
+          "values": 603936
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 15.687884596102428,
+          "nmse": 0.9999999982947881,
+          "values": 1610496
+         },
+         "measured": {
+          "rmse_mm": 16.651881052209205,
+          "nmse": 0.9999999978465853,
+          "values": 402624
+         },
+         "unmeasured": {
+          "rmse_mm": 15.35310771826112,
+          "nmse": 0.9999999984705348,
+          "values": 1207872
+         },
+         "support": {
+          "rmse_mm": 10.210110579994796,
+          "nmse": 0.9999999994368521,
+          "values": 603936
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.27490869249487593,
+      "damping": {
+       "alpha_error": 0.0004852019774261862,
+       "beta_error": 0.003990893252193928
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed6/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed7/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 7,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.6062800377993574,
+         "nmse": 0.0009868560030037868,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.5860614917202837,
+         "nmse": 0.0008254143045205251,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.6128713472550218,
+         "nmse": 0.001049419243124432,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.5730036158557805,
+         "nmse": 0.002062417426281437,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 19.29951411618322,
+         "nmse": 0.9999999998904234,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 20.39892074505444,
+         "nmse": 0.9999999996753852,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 18.918853144592827,
+         "nmse": 0.9999999999737569,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.61737694134664,
+         "nmse": 0.9999999998288915,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.378805108914476,
+         "nmse": 0.0003852466798543439,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.3833213649386329,
+         "nmse": 0.00035311134449189055,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.37728767686405,
+         "nmse": 0.0003977000343564775,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.33941926755304846,
+         "nmse": 0.0007236604341612867,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3375212187862271,
+         "nmse": 0.00030585065185776696,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.35042967199036984,
+         "nmse": 0.0002951123353679511,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3331072587583377,
+         "nmse": 0.0003100120542671542,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.26323265400160095,
+         "nmse": 0.00043525259543032935,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 1.656138739085277,
+          "nmse": 0.0017667949341227554,
+          "values": 124736
+         },
+         "measured": {
+          "rmse_mm": 1.5061652059435107,
+          "nmse": 0.0013606786228413477,
+          "values": 31184
+         },
+         "unmeasured": {
+          "rmse_mm": 1.7031978222157118,
+          "nmse": 0.0019158512705959726,
+          "values": 93552
+         },
+         "support": {
+          "rmse_mm": 1.7241319184875792,
+          "nmse": 0.0035180579122547576,
+          "values": 46776
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.40067319527101,
+          "nmse": 0.9999999949680873,
+          "values": 124736
+         },
+         "measured": {
+          "rmse_mm": 40.83145218166938,
+          "nmse": 0.9999999824407456,
+          "values": 31184
+         },
+         "unmeasured": {
+          "rmse_mm": 38.912057710081925,
+          "nmse": 0.9999999995659813,
+          "values": 93552
+         },
+         "support": {
+          "rmse_mm": 29.068257522628684,
+          "nmse": 0.9999999966437398,
+          "values": 46776
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.4244905267926341,
+          "nmse": 0.0006449612254356108,
+          "values": 1581120
+         },
+         "measured": {
+          "rmse_mm": 0.4377189660720776,
+          "nmse": 0.0006036172228775736,
+          "values": 395280
+         },
+         "unmeasured": {
+          "rmse_mm": 0.4199884665430482,
+          "nmse": 0.0006613627946859601,
+          "values": 1185840
+         },
+         "support": {
+          "rmse_mm": 0.34600878939692037,
+          "nmse": 0.0011391520599799037,
+          "values": 592920
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 16.71480060474358,
+          "nmse": 1.0000000020481834,
+          "values": 1581120
+         },
+         "measured": {
+          "rmse_mm": 17.816178479520527,
+          "nmse": 1.0000000068168904,
+          "values": 395280
+         },
+         "unmeasured": {
+          "rmse_mm": 16.33117694688307,
+          "nmse": 1.0000000001563905,
+          "values": 1185840
+         },
+         "support": {
+          "rmse_mm": 10.251709270148236,
+          "nmse": 1.0000000018491297,
+          "values": 592920
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.2679059222083043,
+      "damping": {
+       "alpha_error": 0.003035719506442547,
+       "beta_error": 0.005314613692462444
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed7/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed8/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 8,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 1.0266604227460858,
+         "nmse": 0.003467028222439982,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 1.0386494346678445,
+         "nmse": 0.00317888591438438,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 1.022632851417825,
+         "nmse": 0.00357856503947749,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.8888746507888282,
+         "nmse": 0.005779839817274579,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 17.436051054298865,
+         "nmse": 0.9999999998149135,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 18.421776884238298,
+         "nmse": 0.9999999998651443,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 17.09484953526266,
+         "nmse": 0.9999999997954698,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 11.691833437622197,
+         "nmse": 0.9999999999505393,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.6966702100835529,
+         "nmse": 0.0015964606431946545,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.715438175756181,
+         "nmse": 0.001508277264486202,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.6903008385581161,
+         "nmse": 0.0016305954894209026,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.6089328415761781,
+         "nmse": 0.002712523787729963,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.3161126057149911,
+         "nmse": 0.0003286906613799003,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.3284468189638145,
+         "nmse": 0.0003178828396839134,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.3118928261867298,
+         "nmse": 0.00033287425399152994,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.24987034387086374,
+         "nmse": 0.0004567348908261627,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 2.57023140280876,
+          "nmse": 0.003800428466721352,
+          "values": 93760
+         },
+         "measured": {
+          "rmse_mm": 2.461953120147929,
+          "nmse": 0.003201309895711196,
+          "values": 23440
+         },
+         "unmeasured": {
+          "rmse_mm": 2.6053243361835663,
+          "nmse": 0.004024622978977183,
+          "values": 70320
+         },
+         "support": {
+          "rmse_mm": 2.54306938902222,
+          "nmse": 0.007213093840386156,
+          "values": 35160
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 41.692308580414355,
+          "nmse": 0.999999996639022,
+          "values": 93760
+         },
+         "measured": {
+          "rmse_mm": 43.51268879651482,
+          "nmse": 1.0000000011150916,
+          "values": 23440
+         },
+         "unmeasured": {
+          "rmse_mm": 41.06758775788851,
+          "nmse": 0.999999994964044,
+          "values": 70320
+         },
+         "support": {
+          "rmse_mm": 29.943145348250443,
+          "nmse": 0.9999999966973722,
+          "values": 35160
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.8550568572968887,
+          "nmse": 0.003314237111728218,
+          "values": 1612096
+         },
+         "measured": {
+          "rmse_mm": 0.8882643389717616,
+          "nmse": 0.0031689683572497583,
+          "values": 403024
+         },
+         "unmeasured": {
+          "rmse_mm": 0.8436972958260935,
+          "nmse": 0.003371338485031855,
+          "values": 1209072
+         },
+         "support": {
+          "rmse_mm": 0.67817109968763,
+          "nmse": 0.00497188476066931,
+          "values": 604536
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 14.852624671104412,
+          "nmse": 1.0000000012703654,
+          "values": 1612096
+         },
+         "measured": {
+          "rmse_mm": 15.77913803598871,
+          "nmse": 0.9999999993123245,
+          "values": 403024
+         },
+         "unmeasured": {
+          "rmse_mm": 14.530664601960599,
+          "nmse": 1.0000000020400206,
+          "values": 1209072
+         },
+         "support": {
+          "rmse_mm": 9.617866658998398,
+          "nmse": 1.0000000017844175,
+          "values": 604536
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.49271266599951286,
+      "damping": {
+       "alpha_error": 0.02469087764620781,
+       "beta_error": 0.029710549861192703
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed8/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed9/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 9,
+     "record": "lomaprieta",
+     "evaluation": {
+      "units": 1,
+      "steps": 26653,
+      "rollout": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.6883811359490785,
+         "nmse": 0.0013928430278320292,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.6884750894780391,
+         "nmse": 0.0012520043230612162,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.6883498152563565,
+         "nmse": 0.0014471254453493354,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.6560973149784572,
+         "nmse": 0.002763084061296988,
+         "values": 639696
+        }
+       },
+       "frozen": {
+        "all": {
+         "rmse_mm": 18.444966608316598,
+         "nmse": 1.0000000000089837,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 19.45742284096457,
+         "nmse": 0.9999999999238894,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 18.094896786254104,
+         "nmse": 1.0000000000417806,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 12.48162733738276,
+         "nmse": 1.0000000006197507,
+         "values": 639696
+        }
+       }
+      },
+      "one_step": {
+       "model": {
+        "all": {
+         "rmse_mm": 0.45052698795699747,
+         "nmse": 0.0005966036096604358,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.46400784154330627,
+         "nmse": 0.0005686957807617632,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.44594281789512735,
+         "nmse": 0.0006073599171878621,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.4310156213611848,
+         "nmse": 0.00119245939074538,
+         "values": 639696
+        }
+       },
+       "persistence": {
+        "all": {
+         "rmse_mm": 0.33176652805123447,
+         "nmse": 0.0003235261496257339,
+         "values": 1705856
+        },
+        "measured": {
+         "rmse_mm": 0.34398471331184705,
+         "nmse": 0.00031254147111753474,
+         "values": 426464
+        },
+        "unmeasured": {
+         "rmse_mm": 0.32759254852557745,
+         "nmse": 0.00032775989280056455,
+         "values": 1279392
+        },
+        "support": {
+         "rmse_mm": 0.2646894992267509,
+         "nmse": 0.0004497084016744445,
+         "values": 639696
+        }
+       }
+      },
+      "by_contact": {
+       "during": {
+        "model": {
+         "all": {
+          "rmse_mm": 1.818442208679055,
+          "nmse": 0.002167264142119389,
+          "values": 112192
+         },
+         "measured": {
+          "rmse_mm": 1.752183945482238,
+          "nmse": 0.0018845679542540124,
+          "values": 28048
+         },
+         "unmeasured": {
+          "rmse_mm": 1.839998160000578,
+          "nmse": 0.0022702022202330404,
+          "values": 84144
+         },
+         "support": {
+          "rmse_mm": 1.8052391034711133,
+          "nmse": 0.0036464259969293017,
+          "values": 42072
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 39.06102020913394,
+          "nmse": 1.0000000068544583,
+          "values": 112192
+         },
+         "measured": {
+          "rmse_mm": 40.36210405864179,
+          "nmse": 1.0000000090309287,
+          "values": 28048
+         },
+         "unmeasured": {
+          "rmse_mm": 38.61758561015457,
+          "nmse": 1.0000000060619407,
+          "values": 84144
+         },
+         "support": {
+          "rmse_mm": 29.895170139608084,
+          "nmse": 0.9999999964748062,
+          "values": 42072
+         }
+        }
+       },
+       "elsewhere": {
+        "model": {
+         "all": {
+          "rmse_mm": 0.523868741135204,
+          "nmse": 0.001068869692487847,
+          "values": 1593664
+         },
+         "measured": {
+          "rmse_mm": 0.5396592572650813,
+          "nmse": 0.001002323315427181,
+          "values": 398416
+         },
+         "unmeasured": {
+          "rmse_mm": 0.5184983824476325,
+          "nmse": 0.0010951241553942416,
+          "values": 1195248
+         },
+         "support": {
+          "rmse_mm": 0.48098446187799737,
+          "nmse": 0.0022278737026225006,
+          "values": 597624
+         }
+        },
+        "frozen": {
+         "all": {
+          "rmse_mm": 16.023600296862313,
+          "nmse": 0.9999999971452299,
+          "values": 1593664
+         },
+         "measured": {
+          "rmse_mm": 17.045734281321142,
+          "nmse": 0.9999999963292238,
+          "values": 398416
+         },
+         "unmeasured": {
+          "rmse_mm": 15.66807804321701,
+          "nmse": 0.9999999974671677,
+          "values": 1195248
+         },
+         "support": {
+          "rmse_mm": 10.190271705954194,
+          "nmse": 1.0000000031311418,
+          "values": 597624
+         }
+        }
+       }
+      },
+      "one_step_rms_mm": 0.3186304655030393,
+      "damping": {
+       "alpha_error": 0.007480476051568985,
+       "beta_error": 0.010984930209815502
+      },
+      "ran_away": [
+       {
+        "run": "2span/both/seed9/lomaprieta_recorded.h5",
+        "at_step": null,
+        "at_s": null
+       }
+      ]
+     }
+    }
+   ],
+   "pooled": {
+    "val": {
+     "units": 5,
+     "rollout": {
+      "model": {
+       "all": {
+        "rmse_mm": 0.5205137440540749,
+        "values": 8529280
+       },
+       "measured": {
+        "rmse_mm": 0.4961635738589669,
+        "values": 2132320
+       },
+       "unmeasured": {
+        "rmse_mm": 0.5283811562916368,
+        "values": 6396960
+       },
+       "support": {
+        "rmse_mm": 0.5146218244310081,
+        "values": 3198480
+       }
+      },
+      "frozen": {
+       "all": {
+        "rmse_mm": 18.483999003259974,
+        "values": 8529280
+       },
+       "measured": {
+        "rmse_mm": 19.526113920240988,
+        "values": 2132320
+       },
+       "unmeasured": {
+        "rmse_mm": 18.123316030129384,
+        "values": 6396960
+       },
+       "support": {
+        "rmse_mm": 12.23840293784788,
+        "values": 3198480
+       }
+      }
+     }
+    },
+    "held_back": {
+     "units": 6,
+     "rollout": {
+      "model": {
+       "all": {
+        "rmse_mm": 0.8134357739431848,
+        "values": 10235136
+       },
+       "measured": {
+        "rmse_mm": 0.7800832610869378,
+        "values": 2558784
+       },
+       "unmeasured": {
+        "rmse_mm": 0.824253427673423,
+        "values": 7676352
+       },
+       "support": {
+        "rmse_mm": 0.7918220881083677,
+        "values": 3838176
+       }
+      },
+      "frozen": {
+       "all": {
+        "rmse_mm": 18.18784652273123,
+        "values": 10235136
+       },
+       "measured": {
+        "rmse_mm": 19.183577759392154,
+        "values": 2558784
+       },
+       "unmeasured": {
+        "rmse_mm": 17.843592583773226,
+        "values": 7676352
+       },
+       "support": {
+        "rmse_mm": 12.3349945418715,
+        "values": 3838176
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "pairs": {
+  "the stage-2 hybrid": {
+   "run": "p3_hybrid_stage2_r0",
+   "stage": "design",
+   "changes": {
+    "data.variant_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "experiment.val.versions": ["design", 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "experiment.hold_back_variants": true,
+    "experiment.held_back_versions": [4, 5, 6, 7, 8, 9]
+   },
+   "events": [
+    {
+     "role": "val",
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "actual": [0.2297898232936859, 0.0016128240386024117],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22979088861527575, 0.0016128155323463756],
+     "of_the_core": [0.22979072674789008, 0.0016128159786983228]
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "actual": [0.23165936768054962, 0.001592753455042839],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.23165946186780426, 0.001592752784429008],
+     "of_the_core": [0.23165934189825224, 0.0015927517375454526]
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "actual": [0.22821161150932312, 0.0016330102225765586],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22821083450608207, 0.0016330049187274953],
+     "of_the_core": [0.22821065201413576, 0.0016330032819443568]
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "actual": [0.22892054915428162, 0.0016198972007259727],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22892168243190866, 0.0016198869661029575],
+     "of_the_core": [0.22892216962703874, 0.001619882389327441]
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "actual": [0.22792264819145203, 0.0016276529058814049],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22792164095491718, 0.0016276456698466365],
+     "of_the_core": [0.22792150279303747, 0.0016276488058809277]
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "actual": [0.231779083609581, 0.0016070817364379764],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22848861629221398, 0.0016217896392459847],
+     "of_the_core": [0.22852889570660498, 0.0016213906063078701]
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed5/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 5,
+     "record": "lomaprieta",
+     "actual": [0.23307323455810547, 0.001586940255947411],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.23140692598755205, 0.0015934332016570357],
+     "of_the_core": [0.2314135323588581, 0.0015933449167787308]
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed6/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 6,
+     "record": "lomaprieta",
+     "actual": [0.22958052158355713, 0.001619877410121262],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22980622998950015, 0.0016126657465916337],
+     "of_the_core": [0.2298060899591718, 0.0016126644188299666]
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed7/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 7,
+     "record": "lomaprieta",
+     "actual": [0.22933025658130646, 0.0016134605975821614],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22945153282340855, 0.0016157189570010868],
+     "of_the_core": [0.22945063896650597, 0.0016157245607232914]
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed8/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 8,
+     "record": "lomaprieta",
+     "actual": [0.23340292274951935, 0.001585370278917253],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22873289630700558, 0.0016213882712161416],
+     "of_the_core": [0.2286998366579389, 0.001621626891835298]
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed9/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 9,
+     "record": "lomaprieta",
+     "actual": [0.22863931953907013, 0.0016243737190961838],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.23209221521176357, 0.0015892656093925068],
+     "of_the_core": [0.23209292028754203, 0.0015892581739811757]
+    }
+   ]
+  },
+  "the stage-2 black box": {
+   "run": "p3_black_box_stage2_r0",
+   "stage": "design",
+   "changes": {
+    "data.variant_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "experiment.val.versions": ["design", 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "experiment.hold_back_variants": true,
+    "experiment.held_back_versions": [4, 5, 6, 7, 8, 9]
+   },
+   "events": [
+    {
+     "role": "val",
+     "run": "2span/both/design/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": "design",
+     "record": "lomaprieta",
+     "actual": [0.2297898232936859, 0.0016128240386024117],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22957067196594183, 0.0016142805958514145],
+     "of_the_core": null
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed0/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 0,
+     "record": "lomaprieta",
+     "actual": [0.23165936768054962, 0.001592753455042839],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.2315139542158889, 0.0015943532520512605],
+     "of_the_core": null
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed1/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 1,
+     "record": "lomaprieta",
+     "actual": [0.22821161150932312, 0.0016330102225765586],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22804911573983253, 0.0016334723791417783],
+     "of_the_core": null
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed2/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 2,
+     "record": "lomaprieta",
+     "actual": [0.22892054915428162, 0.0016198972007259727],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22881607497467185, 0.0016210200787911359],
+     "of_the_core": null
+    },
+    {
+     "role": "val",
+     "run": "2span/both/seed3/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 3,
+     "record": "lomaprieta",
+     "actual": [0.22792264819145203, 0.0016276529058814049],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.2278752340063608, 0.001628526359240681],
+     "of_the_core": null
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed4/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 4,
+     "record": "lomaprieta",
+     "actual": [0.231779083609581, 0.0016070817364379764],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22985458850673515, 0.0016119034405275273],
+     "of_the_core": null
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed5/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 5,
+     "record": "lomaprieta",
+     "actual": [0.23307323455810547, 0.001586940255947411],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.2288397050040386, 0.001620704158849429],
+     "of_the_core": null
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed6/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 6,
+     "record": "lomaprieta",
+     "actual": [0.22958052158355713, 0.001619877410121262],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22969191833048166, 0.0016134127355167138],
+     "of_the_core": null
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed7/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 7,
+     "record": "lomaprieta",
+     "actual": [0.22933025658130646, 0.0016134605975821614],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22863406286887863, 0.001622035581979978],
+     "of_the_core": null
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed8/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 8,
+     "record": "lomaprieta",
+     "actual": [0.23340292274951935, 0.001585370278917253],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.22763998699462765, 0.0016324725680994577],
+     "of_the_core": null
+    },
+    {
+     "role": "held_back",
+     "run": "2span/both/seed9/lomaprieta_recorded.h5",
+     "bridge": "2span",
+     "version": 9,
+     "record": "lomaprieta",
+     "actual": [0.22863931953907013, 0.0016243737190961838],
+     "given": [0.2297898232936859, 0.0016128240386024117],
+     "estimated": [0.2303496378767667, 0.0016065300998918076],
+     "of_the_core": null
+    }
+   ]
+  }
+ },
+ "leaves": {
+  "run": "p3_hybrid_stage2_r0",
+  "role": "held_back",
+  "core_alone": false,
+  "changes": {
+   "data.variant_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+   "experiment.val.versions": ["design", 0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+   "experiment.hold_back_variants": true,
+   "experiment.held_back_versions": [4, 5, 6, 7, 8, 9]
+  },
+  "events": [
+   {
+    "role": "held_back",
+    "run": "2span/both/seed4/lomaprieta_recorded.h5",
+    "bridge": "2span",
+    "version": 4,
+    "record": "lomaprieta",
+    "leaves": [
+     {
+      "limit_mm": 1.0,
+      "step": 496,
+      "time_s": 0.744,
+      "joint": 13,
+      "distance_mm": 1.0108943190770918,
+      "in_contact": false,
+      "since_first_contact_s": -1.752,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": -8.843140625,
+        "stored_kn": -1.8321064453125
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -6.4257060546875,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": -12.3670537109375,
+        "stored_kn": -0.7325427856445312
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 0.48869570922851563,
+        "stored_kn": -2.1827872842550277e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 18.001873046875,
+        "stored_kn": -1.1945916748046874
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": -6.50352783203125,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 5.0,
+      "step": 1690,
+      "time_s": 2.535,
+      "joint": 16,
+      "distance_mm": 5.0366203673460035,
+      "in_contact": true,
+      "since_first_contact_s": 0.039000000000000146,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 11.956447265625,
+        "stored_kn": 11.3193701171875
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -10.0084697265625,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 7.61539306640625,
+        "stored_kn": 21.09333203125
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 38.350222656250004,
+        "stored_kn": -1.6298145055770874e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 589.2993125,
+        "stored_kn": 1732.61625
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 5.12431689453125,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 20.0,
+      "step": 1904,
+      "time_s": 2.856,
+      "joint": 16,
+      "distance_mm": 20.65349198120542,
+      "in_contact": true,
+      "since_first_contact_s": 0.3599999999999999,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 29.289099609375,
+        "stored_kn": 92.63603125
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -10.4400009765625,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": -15.177590820312501,
+        "stored_kn": 0.2974516296386719
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 84.6621875,
+        "stored_kn": 4.656612873077393e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 6696.8665,
+        "stored_kn": 1845.254375
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": -3.001909912109375,
+        "stored_kn": 0.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "role": "held_back",
+    "run": "2span/both/seed5/lomaprieta_recorded.h5",
+    "bridge": "2span",
+    "version": 5,
+    "record": "lomaprieta",
+    "leaves": [
+     {
+      "limit_mm": 1.0,
+      "step": 84,
+      "time_s": 0.126,
+      "joint": 16,
+      "distance_mm": 1.0017317885769674,
+      "in_contact": false,
+      "since_first_contact_s": -2.3805,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 0.7554888305664063,
+        "stored_kn": -0.19179010009765626
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": 1.0981002197265626,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": -8.868759765625,
+        "stored_kn": -1.0635511474609376
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": -1.3050518798828126,
+        "stored_kn": 4.424691724125296e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": -13.7045380859375,
+        "stored_kn": 0.5069777221679688
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 20.53215234375,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 5.0,
+      "step": 1695,
+      "time_s": 2.5425,
+      "joint": 16,
+      "distance_mm": 5.0086779520501326,
+      "in_contact": true,
+      "since_first_contact_s": 0.03600000000000003,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": -3.371677978515625,
+        "stored_kn": 3.199033203125
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -7.5911542968750005,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 0.7433505859375,
+        "stored_kn": 9.3740439453125
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 62.2415625,
+        "stored_kn": -1.979060471057892e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 307.1986875,
+        "stored_kn": 1449.128125
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 24.8074375,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 20.0,
+      "step": 1950,
+      "time_s": 2.9250000000000003,
+      "joint": 16,
+      "distance_mm": 20.012687274993667,
+      "in_contact": true,
+      "since_first_contact_s": 0.4185000000000003,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 2.3156206054687503,
+        "stored_kn": 0.4025413513183594
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": 1.4723240966796876,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": -13.5250625,
+        "stored_kn": 87.0592421875
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 60.42226953125,
+        "stored_kn": -6.8685039877891545e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 12514.301,
+        "stored_kn": 7914.075
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 23.445009765625,
+        "stored_kn": 0.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "role": "held_back",
+    "run": "2span/both/seed6/lomaprieta_recorded.h5",
+    "bridge": "2span",
+    "version": 6,
+    "record": "lomaprieta",
+    "leaves": [
+     {
+      "limit_mm": 1.0,
+      "step": 79,
+      "time_s": 0.11850000000000001,
+      "joint": 16,
+      "distance_mm": 1.0058282799646352,
+      "in_contact": false,
+      "since_first_contact_s": -2.3565,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 15.765517578125001,
+        "stored_kn": -0.45704547119140626
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -4.2917890625,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 17.235109375,
+        "stored_kn": 4.12698681640625
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 1.3260963134765624,
+        "stored_kn": 1.5179466572590173e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 3.717239990234375,
+        "stored_kn": -1.616143798828125
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": -25.389349609375,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 5.0,
+      "step": 632,
+      "time_s": 0.9480000000000001,
+      "joint": 0,
+      "distance_mm": 5.125668710306644,
+      "in_contact": false,
+      "since_first_contact_s": -1.5270000000000001,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 15.524549804687501,
+        "stored_kn": -0.8708350219726563
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -6.128794921875,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 16.1850947265625,
+        "stored_kn": 0.54096337890625
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 12.5508876953125,
+        "stored_kn": -4.8894435167312625e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 4.4331494140625,
+        "stored_kn": 4.6791142578125005
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": -12.2948681640625,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 20.0,
+      "step": 1941,
+      "time_s": 2.9115,
+      "joint": 16,
+      "distance_mm": 20.173070109630356,
+      "in_contact": true,
+      "since_first_contact_s": 0.4365000000000001,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 26.710142578125,
+        "stored_kn": 5.81538330078125
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -4.83229443359375,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 9.2451923828125,
+        "stored_kn": 101.9080234375
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 24.40157421875,
+        "stored_kn": 3.259629011154175e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 1384.916125,
+        "stored_kn": 5918.3
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": -10.49603125,
+        "stored_kn": 0.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "role": "held_back",
+    "run": "2span/both/seed7/lomaprieta_recorded.h5",
+    "bridge": "2span",
+    "version": 7,
+    "record": "lomaprieta",
+    "leaves": [
+     {
+      "limit_mm": 1.0,
+      "step": 243,
+      "time_s": 0.3645,
+      "joint": 3,
+      "distance_mm": 1.0015184532900478,
+      "in_contact": false,
+      "since_first_contact_s": -2.109,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 7.492732421875,
+        "stored_kn": 0.31580877685546876
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -9.5012197265625,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 15.7276845703125,
+        "stored_kn": -0.21196804809570313
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 6.1197968750000005,
+        "stored_kn": -3.507011570036411e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 1.7735885009765626,
+        "stored_kn": -0.09548950958251953
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 2.048437744140625,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 5.0,
+      "step": 1824,
+      "time_s": 2.736,
+      "joint": 17,
+      "distance_mm": 5.017768264743526,
+      "in_contact": false,
+      "since_first_contact_s": 0.2625000000000002,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 9.4801025390625,
+        "stored_kn": 44.02796484375
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -8.6163544921875,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 20.661337890625,
+        "stored_kn": 28.76741015625
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": -5.8554453125000006,
+        "stored_kn": -5.820766091346741e-13
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 6.03683203125,
+        "stored_kn": 16.0724970703125
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 3.312508056640625,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 20.0,
+      "step": 3781,
+      "time_s": 5.6715,
+      "joint": 16,
+      "distance_mm": 20.332117404983915,
+      "in_contact": true,
+      "since_first_contact_s": 3.198,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 9.9843662109375,
+        "stored_kn": 37.208734375
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -9.4000615234375,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 15.489314453125,
+        "stored_kn": 1.2637763671875
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": -7.96386767578125,
+        "stored_kn": 2.7939677238464356e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 6295.5055,
+        "stored_kn": 11194.439
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 2.714142822265625,
+        "stored_kn": 0.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "role": "held_back",
+    "run": "2span/both/seed8/lomaprieta_recorded.h5",
+    "bridge": "2span",
+    "version": 8,
+    "record": "lomaprieta",
+    "leaves": [
+     {
+      "limit_mm": 1.0,
+      "step": 918,
+      "time_s": 1.377,
+      "joint": 19,
+      "distance_mm": 1.0106564542242256,
+      "in_contact": false,
+      "since_first_contact_s": -1.1250000000000002,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 5.5925014648437505,
+        "stored_kn": -0.008535122871398926
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": 5.052802734375,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 12.1236376953125,
+        "stored_kn": 4.619267578125
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": -11.7975283203125,
+        "stored_kn": -4.71482053399086e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 11.675587890625,
+        "stored_kn": -1.399886474609375
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 5.648298828125,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 5.0,
+      "step": 1701,
+      "time_s": 2.5515,
+      "joint": 16,
+      "distance_mm": 5.1211285713668175,
+      "in_contact": true,
+      "since_first_contact_s": 0.049499999999999655,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 20.460064453125,
+        "stored_kn": 1.963452392578125
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": 6.33378125,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 9.1383408203125,
+        "stored_kn": -6.23481396484375
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 12.171384765625,
+        "stored_kn": -5.704350769519806e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 1306.8745000000001,
+        "stored_kn": 2408.8795
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 6.5494873046875,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 20.0,
+      "step": 1936,
+      "time_s": 2.904,
+      "joint": 0,
+      "distance_mm": 20.335208721352124,
+      "in_contact": true,
+      "since_first_contact_s": 0.4019999999999997,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 8460.171,
+        "stored_kn": 6.16875634765625
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": 6.33139892578125,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 10.4994853515625,
+        "stored_kn": 96.29540625
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 4.80534326171875,
+        "stored_kn": 2.5611370801925658e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 8352.419,
+        "stored_kn": 6504.0455
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 4.9897998046875,
+        "stored_kn": 0.0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "role": "held_back",
+    "run": "2span/both/seed9/lomaprieta_recorded.h5",
+    "bridge": "2span",
+    "version": 9,
+    "record": "lomaprieta",
+    "leaves": [
+     {
+      "limit_mm": 1.0,
+      "step": 1652,
+      "time_s": 2.478,
+      "joint": 20,
+      "distance_mm": 1.0049877923064088,
+      "in_contact": true,
+      "since_first_contact_s": 0.007500000000000284,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 4.55622705078125,
+        "stored_kn": 9.559435546875001
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": 275.12884375,
+        "stored_kn": 249.94534375
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 10.274445312500001,
+        "stored_kn": 16.799302734375
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 16.381169921875,
+        "stored_kn": -4.423782229423523e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 1.3227396240234375,
+        "stored_kn": 4.037189697265625
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 14.398233398437501,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 5.0,
+      "step": 1707,
+      "time_s": 2.5605,
+      "joint": 16,
+      "distance_mm": 6.025175484377825,
+      "in_contact": true,
+      "since_first_contact_s": 0.0900000000000003,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 4.035087646484375,
+        "stored_kn": 11.77734375
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -4.33923486328125,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 13.8158994140625,
+        "stored_kn": 0.4635016479492188
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 33.8529296875,
+        "stored_kn": 3.0267983675003054e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 4107.55,
+        "stored_kn": 2579.75725
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 13.302880859375,
+        "stored_kn": 0.0
+       }
+      ]
+     },
+     {
+      "limit_mm": 20.0,
+      "step": 1721,
+      "time_s": 2.5815,
+      "joint": 16,
+      "distance_mm": 20.318458420730966,
+      "in_contact": true,
+      "since_first_contact_s": 0.11100000000000021,
+      "scalars": [
+       {
+        "edge": 0,
+        "node": 0,
+        "given_kn": 3.834015625,
+        "stored_kn": 6.66966015625
+       },
+       {
+        "edge": 1,
+        "node": 0,
+        "given_kn": -4.250580078125,
+        "stored_kn": 0.0
+       },
+       {
+        "edge": 2,
+        "node": 10,
+        "given_kn": 17.7533203125,
+        "stored_kn": 10.3740048828125
+       },
+       {
+        "edge": 3,
+        "node": 10,
+        "given_kn": 24.8320546875,
+        "stored_kn": -2.066371962428093e-12
+       },
+       {
+        "edge": 4,
+        "node": 16,
+        "given_kn": 8205.843,
+        "stored_kn": 3404.8105
+       },
+       {
+        "edge": 5,
+        "node": 16,
+        "given_kn": 15.3772763671875,
+        "stored_kn": 0.0
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

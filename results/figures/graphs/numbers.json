@@ -1,0 +1,1392 @@
+{
+ "normalisers": {
+  "as_built": {
+   "hash": "f542bbc417ba",
+   "quantities": 20
+  },
+  "design": {
+   "hash": "0d59fdfa802d",
+   "quantities": 20
+  }
+ },
+ "variant": 1,
+ "graphs": {
+  "1span": {
+   "joints": 20,
+   "bars": 37,
+   "member_edges": 74,
+   "bearing_nodes": 4,
+   "kinds": [
+    "elastomer",
+    "stop",
+    "elastomer",
+    "spring"
+   ],
+   "sensors": [
+    2,
+    4,
+    7,
+    8,
+    13,
+    15,
+    16,
+    18
+   ]
+  },
+  "2span": {
+   "joints": 32,
+   "bars": 61,
+   "member_edges": 122,
+   "bearing_nodes": 6,
+   "kinds": [
+    "elastomer",
+    "stop",
+    "elastomer",
+    "spring",
+    "elastomer",
+    "stop"
+   ],
+   "sensors": [
+    1,
+    4,
+    8,
+    12,
+    19,
+    22,
+    27,
+    30
+   ]
+  },
+  "3span": {
+   "joints": 44,
+   "bars": 85,
+   "member_edges": 170,
+   "bearing_nodes": 8,
+   "kinds": [
+    "elastomer",
+    "stop",
+    "elastomer",
+    "spring",
+    "elastomer",
+    "free",
+    "elastomer",
+    "stop"
+   ],
+   "sensors": [
+    5,
+    10,
+    14,
+    19,
+    23,
+    30,
+    33,
+    40
+   ]
+  }
+ },
+ "bearings": {
+  "1span": {
+   "kinds": [
+    "elastomer",
+    "stop",
+    "elastomer",
+    "spring"
+   ],
+   "dead_load_closing_mm": [
+    3.394231699732742,
+    41.58753659901464,
+    3.219949837967604,
+    -1.0680376169526687e-13
+   ],
+   "gap_mm": [
+    null,
+    43.32261590101844,
+    null,
+    null
+   ],
+   "dead_load_force_kN": [
+    541.2603346433119,
+    0.0,
+    551.6895690732056,
+    -4.307378288556387e-12
+   ],
+   "k_lin_times_dead_load_closing_kN": [
+    987.5192905907527,
+    0.0,
+    1008.4301111841143,
+    -4.307378288556387e-12
+   ]
+  },
+  "2span": {
+   "kinds": [
+    "elastomer",
+    "stop",
+    "elastomer",
+    "spring",
+    "elastomer",
+    "stop"
+   ],
+   "dead_load_closing_mm": [
+    1.9563015320193888,
+    24.006218286212405,
+    3.6074538285169218,
+    4.130277422505914e-14,
+    1.1648325024362907,
+    -5.956855531206085
+   ],
+   "gap_mm": [
+    null,
+    32.76741901401512,
+    null,
+    null,
+    null,
+    38.830584024615824
+   ],
+   "dead_load_force_kN": [
+    438.10396411898006,
+    0.0,
+    1192.017287134028,
+    2.586131568308013e-12,
+    144.33813895174347,
+    0.0
+   ],
+   "k_lin_times_dead_load_closing_kN": [
+    777.4824249774258,
+    0.0,
+    2023.3656445876927,
+    2.586131568308013e-12,
+    266.800925544107,
+    -0.0
+   ]
+  },
+  "3span": {
+   "kinds": [
+    "elastomer",
+    "stop",
+    "elastomer",
+    "spring",
+    "elastomer",
+    "free",
+    "elastomer",
+    "stop"
+   ],
+   "dead_load_closing_mm": [
+    1.512579921616583,
+    -1.3144410183138615,
+    3.7103930709810196,
+    -1.3731376818092787e-14,
+    3.7311708794346212,
+    -6.6582200508484215,
+    1.3887300259127642,
+    4.996283403159079
+   ],
+   "gap_mm": [
+    null,
+    40.6658358836048,
+    null,
+    null,
+    null,
+    null,
+    null,
+    34.73803528421533
+   ],
+   "dead_load_force_kN": [
+    191.05529671866464,
+    0.0,
+    1047.3590279070752,
+    -1.2653314714454654e-12,
+    1043.757131029963,
+    0.0,
+    195.0334698074633,
+    0.0
+   ],
+   "k_lin_times_dead_load_closing_kN": [
+    352.906048520227,
+    -0.0,
+    1793.0464404316958,
+    -1.2653314714454654e-12,
+    1772.2999602292662,
+    -0.0,
+    356.15964972175584,
+    0.0
+   ]
+  }
+ },
+ "features": {
+  "widths": {
+   "as_built": {
+    "joint": 22,
+    "bearing": 9,
+    "member": 8,
+    "support": 4,
+    "globals": 4
+   },
+   "design": {
+    "joint": 22,
+    "bearing": 9,
+    "member": 8,
+    "support": 4,
+    "globals": 4
+   }
+  },
+  "black_box_widths": {
+   "joint": 22,
+   "bearing": 9,
+   "member": 8,
+   "support": 3,
+   "globals": 4
+  },
+  "groups": {
+   "joint": [
+    [
+     "mass",
+     1,
+     false
+    ],
+    [
+     "carries a sensor",
+     1,
+     false
+    ],
+    [
+     "acceleration, if it has a sensor",
+     2,
+     true
+    ],
+    [
+     "own last displacements",
+     18,
+     true
+    ]
+   ],
+   "bearing": [
+    [
+     "kind of bearing",
+     5,
+     false
+    ],
+    [
+     "gap",
+     1,
+     false
+    ],
+    [
+     "stiffness of the linear part",
+     1,
+     false
+    ],
+    [
+     "force scale",
+     1,
+     false
+    ],
+    [
+     "stiffness of the substructure",
+     1,
+     false
+    ]
+   ],
+   "member": [
+    [
+     "rest length",
+     1,
+     false
+    ],
+    [
+     "nominal direction",
+     2,
+     false
+    ],
+    [
+     "EA",
+     1,
+     false
+    ],
+    [
+     "EA over length",
+     1,
+     false
+    ],
+    [
+     "member group",
+     3,
+     false
+    ]
+   ],
+   "support": [
+    [
+     "direction",
+     2,
+     false
+    ],
+    [
+     "closing of the bearing",
+     1,
+     true
+    ],
+    [
+     "last force, beyond dead load",
+     1,
+     true
+    ]
+   ],
+   "globals": [
+    [
+     "design alpha and beta",
+     2,
+     false
+    ],
+    [
+     "ground acceleration",
+     2,
+     true
+    ]
+   ]
+  }
+ },
+ "normaliser_stages": {
+  "node_mass": {
+   "design": {
+    "mean": 5670.95426579559,
+    "std": 5071.806573116158,
+    "low": 288.1467010697112,
+    "high": 11142.332644919727,
+    "by_geometry": {
+     "1span": {
+      "mean": 5693.974029747138,
+      "std": 4969.787598946183
+     },
+     "2span": {
+      "mean": 5658.213819354728,
+      "std": 5071.371880125076
+     },
+     "3span": {
+      "mean": 5669.756515956422,
+      "std": 5117.784643387319
+     }
+    }
+   },
+   "as_built": {
+    "mean": 5668.02821835008,
+    "std": 5078.00355990801,
+    "low": 259.92325937225354,
+    "high": 12016.819482136116,
+    "by_geometry": {
+     "1span": {
+      "mean": 5642.874124094955,
+      "std": 4923.690029762779
+     },
+     "2span": {
+      "mean": 5659.633243010862,
+      "std": 5079.787637958154
+     },
+     "3span": {
+      "mean": 5685.5673341672955,
+      "std": 5145.273341206018
+     }
+    }
+   }
+  },
+  "member_EA": {
+   "design": {
+    "mean": 1019672131.1475409,
+    "std": 59560334.834703155,
+    "low": 1000000000.0,
+    "high": 1200000000.0,
+    "by_geometry": {
+     "1span": {
+      "mean": 1097297297.2972972,
+      "std": 99963470.3184112
+     },
+     "2span": {
+      "mean": 1000000000.0,
+      "std": 0.0
+     },
+     "3span": {
+      "mean": 1000000000.0,
+      "std": 0.0
+     }
+    }
+   },
+   "as_built": {
+    "mean": 1020458029.1503955,
+    "std": 71190924.47022055,
+    "low": 901938179.393556,
+    "high": 1298368349.5402238,
+    "by_geometry": {
+     "1span": {
+      "mean": 1093228922.5011435,
+      "std": 109432596.9320124
+     },
+     "2span": {
+      "mean": 1001455568.6485076,
+      "std": 39298184.359440684
+     },
+     "3span": {
+      "mean": 1002418347.2284836,
+      "std": 41237764.77567684
+     }
+    }
+   }
+  },
+  "member_EA_over_L": {
+   "design": {
+    "mean": 184331445.77372372,
+    "std": 32107705.059249774,
+    "low": 125558994.8025518,
+    "high": 259740259.74025974,
+    "by_geometry": {
+     "1span": {
+      "mean": 196730992.3383746,
+      "std": 40914360.43081928
+     },
+     "2span": {
+      "mean": 182712220.84025773,
+      "std": 29200636.656511966
+     },
+     "3span": {
+      "mean": 180096028.10371602,
+      "std": 28144873.430216003
+     }
+    }
+   },
+   "as_built": {
+    "mean": 184413098.232975,
+    "std": 32584627.374123108,
+    "low": 115950724.74978633,
+    "high": 279716738.2187892,
+    "by_geometry": {
+     "1span": {
+      "mean": 195977102.9015097,
+      "std": 41533672.1645139
+     },
+     "2span": {
+      "mean": 182856958.76634726,
+      "std": 29315736.509960208
+     },
+     "3span": {
+      "mean": 180496113.93566337,
+      "std": 29033677.56330259
+     }
+    }
+   }
+  }
+ },
+ "new_scales": {
+  "displacement": {
+   "mean": 0.00010696052644149103,
+   "std": 0.01654792688267611,
+   "low": -0.2861704506863803,
+   "high": 0.3664305033577033
+  },
+  "bearing_closing": {
+   "mean": -0.0001777357853895582,
+   "std": 0.01115028864964746,
+   "low": -0.3664305033577033,
+   "high": 0.2838602782707499
+  },
+  "member_extension": {
+   "mean": -8.707639027518985e-06,
+   "std": 0.0009885342173703445,
+   "low": -0.03175046893389158,
+   "high": 0.032489457702327446
+  },
+  "member_offset": {
+   "mean": 3.120070939412133e-05,
+   "std": 0.005981908767965137,
+   "low": -0.13809217544317204,
+   "high": 0.12425965729770527
+  },
+  "member_extension_rate": {
+   "mean": -4.632422476353134e-09,
+   "std": 0.02035331404545142,
+   "low": -2.1027491298178167,
+   "high": 1.5625423955130335
+  }
+ },
+ "message_passing": {
+  "limit": 1e-09,
+  "layers": 4,
+  "width": 128,
+  "rows": [
+   {
+    "rung": "black_box",
+    "builder": "mpnn_v0",
+    "variant": "A",
+    "weights": 569348,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 3.608224830031759e-16,
+    "relabelling_difference": 3.3306690738754696e-16
+   },
+   {
+    "rung": "black_box",
+    "builder": "mpnn_v0",
+    "variant": "B",
+    "weights": 768004,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 6.661338147750939e-16,
+    "relabelling_difference": 1.0269562977782698e-15
+   },
+   {
+    "rung": "black_box",
+    "builder": "mpnn_v0",
+    "variant": "C",
+    "weights": 768004,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 8.881784197001252e-16,
+    "relabelling_difference": 8.881784197001252e-16
+   },
+   {
+    "rung": "black_box",
+    "builder": "gn_block",
+    "variant": "A",
+    "weights": 717828,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 1.3877787807814457e-15,
+    "relabelling_difference": 9.43689570931383e-16
+   },
+   {
+    "rung": "black_box",
+    "builder": "gn_block",
+    "variant": "B",
+    "weights": 916484,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 1.2212453270876722e-15,
+    "relabelling_difference": 1.4432899320127035e-15
+   },
+   {
+    "rung": "black_box",
+    "builder": "gn_block",
+    "variant": "C",
+    "weights": 916484,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 9.992007221626409e-16,
+    "relabelling_difference": 8.881784197001252e-16
+   },
+   {
+    "rung": "black_box",
+    "builder": "gin",
+    "variant": "A",
+    "weights": 307720,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 3.3306690738754696e-16,
+    "relabelling_difference": 3.3306690738754696e-16
+   },
+   {
+    "rung": "black_box",
+    "builder": "gin",
+    "variant": "B",
+    "weights": 506376,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 8.881784197001252e-16,
+    "relabelling_difference": 1.1102230246251565e-15
+   },
+   {
+    "rung": "black_box",
+    "builder": "gin",
+    "variant": "C",
+    "weights": 506376,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 1.1102230246251565e-15,
+    "relabelling_difference": 1.3322676295501878e-15
+   },
+   {
+    "rung": "black_box",
+    "builder": "gcn",
+    "variant": "A",
+    "weights": 139396,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 2.7755575615628914e-16,
+    "relabelling_difference": 4.163336342344337e-16
+   },
+   {
+    "rung": "black_box",
+    "builder": "gcn",
+    "variant": "B",
+    "weights": 338052,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 2.3592239273284576e-16,
+    "relabelling_difference": 7.7021722333370235e-16
+   },
+   {
+    "rung": "black_box",
+    "builder": "gcn",
+    "variant": "C",
+    "weights": 338052,
+    "shapes": {
+     "1span": {
+      "increment": [
+       20,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": [
+       32,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": [
+       44,
+       2
+      ],
+      "support_force": null,
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 3.122502256758253e-16,
+    "relabelling_difference": 8.049116928532385e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "mpnn_v0",
+    "variant": "A",
+    "weights": 602115,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 1.8041124150158794e-16,
+    "relabelling_difference": 1.3877787807814457e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "mpnn_v0",
+    "variant": "B",
+    "weights": 800771,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 6.661338147750939e-16,
+    "relabelling_difference": 6.661338147750939e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "mpnn_v0",
+    "variant": "C",
+    "weights": 800771,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 6.38378239159465e-16,
+    "relabelling_difference": 6.106226635438361e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "gn_block",
+    "variant": "A",
+    "weights": 750595,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 1.2975731600306517e-15,
+    "relabelling_difference": 5.551115123125783e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "gn_block",
+    "variant": "B",
+    "weights": 949251,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 1.1102230246251565e-15,
+    "relabelling_difference": 8.049116928532385e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "gn_block",
+    "variant": "C",
+    "weights": 949251,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 7.771561172376096e-16,
+    "relabelling_difference": 6.661338147750939e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "gin",
+    "variant": "A",
+    "weights": 340487,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 3.0531133177191805e-16,
+    "relabelling_difference": 4.440892098500626e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "gin",
+    "variant": "B",
+    "weights": 539143,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 5.273559366969494e-16,
+    "relabelling_difference": 5.689893001203927e-16
+   },
+   {
+    "rung": "full_physics",
+    "builder": "gin",
+    "variant": "C",
+    "weights": 539143,
+    "shapes": {
+     "1span": {
+      "increment": null,
+      "support_force": [
+       4
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "2span": {
+      "increment": null,
+      "support_force": [
+       6
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     },
+     "3span": {
+      "increment": null,
+      "support_force": [
+       8
+      ],
+      "damping": [
+       1,
+       2
+      ]
+     }
+    },
+    "batch_difference": 5.551115123125783e-16,
+    "relabelling_difference": 4.996003610813204e-16
+   }
+  ],
+  "largest_batch_difference": 1.3877787807814457e-15,
+  "largest_relabelling_difference": 1.4432899320127035e-15
+ }
+}

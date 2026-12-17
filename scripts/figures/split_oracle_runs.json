@@ -1,0 +1,7 @@
+{
+ "what": "what the oracle test of the split hybrid runs on (scripts/figures/package_3b.py split-oracle): the validation events of a stage-1 hybrid's config of package 3, Loma Prieta as recorded on the six versions of the 2-span",
+ "config": "experiments/configs/p3_hybrid.yaml",
+ "titles": {
+  "oracle": "The split hybrid: what a boundary error does to the interior (six events, the core as built)"
+ }
+}

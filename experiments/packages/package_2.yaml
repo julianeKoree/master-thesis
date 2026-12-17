@@ -1,0 +1,25 @@
+# Package 2: the side studies on the black box only, one series each, the unseen
+# bridge on both models, and the black box with the falling rate of the hybrid. 12 runs, 288
+# windows, eight at a time, a freed place going to the next run. The black-box runs train 8
+# epochs; the hybrid run (unseen bridge) and the black box with the falling rate train 12.
+# The runs stand longest first, by their epochs times what a batch of each was measured to cost
+# (results/package_1_2026-12-14/projection.json), so that a freed place is taken by a
+# shorter run. The baseline of every series is the black box of package 1, cut after its eighth
+# epoch.
+#     python experiments/batch.py start experiments/packages/package_2.yaml
+name: package_2
+at_once: 8
+apart_s: 45                             # a run takes most memory while it loads its 288 windows: the loads do not coincide
+runs:
+  - p2_unseen_structure_hybrid.yaml     # a bridge never seen, on both models (the hybrid: 12 epochs)
+  - p2_layers_8.yaml                    # the layers, beside the baseline's 3
+  - p2_black_box_lr_falling.yaml        # The black box with the falling rate (12 epochs)
+  - p2_unseen_structure_black_box.yaml
+  - p2_layers_6.yaml
+  - p2_pool_C.yaml                      # the pool, beside the baseline's S
+  - p2_unseen_earthquake.yaml           # an earthquake never seen, Hector Mine
+  - p2_sensors_8_varying.yaml           # the sensors, a draw per run
+  - p2_sensors_4_varying.yaml
+  - p2_sensors_16_varying.yaml
+  - p2_damping_stage2.yaml              # the estimation of the damping, stage 2
+  - p2_pool_A.yaml                      # the pool

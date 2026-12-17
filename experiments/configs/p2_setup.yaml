@@ -1,0 +1,10 @@
+# Package 2, the size its runs share: 288 windows. The black-box runs train 8 epochs; the
+# hybrid run (unseen bridge) and the black box with the falling rate train 12. So this is
+# the black box of package 1 (p1_black_box.yaml) at 8 epochs, and the two runs of 12 say so
+# themselves. That black box cut after its eighth epoch keeps the same checkpoint (best epoch 7;
+# the halving rule cannot act before the eighth), so every series of package 2 has its baseline
+# without rerunning it. No run of its own.
+base: p1_black_box.yaml
+overrides:
+  experiment.name: p2_setup
+  training.optimiser.epochs: 8

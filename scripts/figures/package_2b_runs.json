@@ -1,0 +1,18 @@
+{
+ "what": "the runs that scripts/figures/package_3.py package-2b reads (in the runs directory): both models trained on the 2-span and the 3-span and tested on the 1-span, and what each is called in a figure",
+ "folder": "experiments",
+ "list": "experiments/packages/package_2b.yaml",
+ "records": "package_2b_2026-12-15",
+ "runs": {
+  "the black box": {"run": "p2b_unseen_structure_black_box_r0", "name": "the black box"},
+  "the hybrid": {"run": "p2b_unseen_structure_hybrid_r0", "name": "the hybrid"}
+ },
+ "core": {"run": "p2b_unseen_structure_hybrid_r0", "name": "the hybrid's core alone"},
+ "fit_of": "p2b_unseen_structure_black_box_r0",
+ "shown": {"bridge": "1span", "variant": 1, "record": "lomaprieta", "group": "unmeasured", "chosen_on": "the hybrid's core alone"},
+ "titles": {
+  "rollouts": "Trained on the 2-span and the 3-span, tested on the 1-span: the rollout over whole events, all test events",
+  "histories": "Trained on the 2-span and the 3-span, tested on variant 1 of the 1-span, Loma Prieta as recorded",
+  "rows": {"the black box": "The black box", "the hybrid": "The hybrid", "the hybrid's core alone": "The hybrid's core alone"}
+ }
+}

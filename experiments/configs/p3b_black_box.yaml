@@ -1,0 +1,10 @@
+# Package 3b: the black box of package 3, continued. The three black boxes and three hybrids of
+# package 3's main comparison continue from where they ended, 6 more epochs each at the rate
+# they ended on (1e-4, held constant). A run goes on from the last checkpoint of its run of
+# package 3 (`p3_black_box_r<k>`), which is left as it is; its kept checkpoint is the best of
+# all 12 epochs on Loma Prieta.
+base: p3_black_box.yaml
+overrides:
+  experiment.name: p3b_black_box
+  training.optimiser.held_epochs: 6
+  training.continues: p3_black_box

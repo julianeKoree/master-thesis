@@ -1,0 +1,287 @@
+# Baseline config. Every switch of the code is a key here. The schema is src/vsgnn/config.py: an
+# unknown key and a missing key are both errors, and there are no defaults in code. Units are SI
+# (m, s, N, kg) unless a key name says otherwise. "starting value" marks a number set by hand and
+# not tuned.
+
+data:
+  geometry: 2span                   # 1span | 2span | 3span
+  mode: both                        # horizontal | vertical | both
+  variant_seeds: [0, 1, 2, 3, 4]    # the seeded variants of each geometry
+  spread: 0.10                      # ±2σ half-width of the mass and EA factors,
+                                    # so σ = spread / 2
+  bearing_spread:                   # the same, per bearing-level quantity (starting values)
+    elastomer: 0.20                 #   vertical elastomer stiffness
+    buffer: 0.20                    #   horizontal buffer stiffness
+    gap: 0.20                       #   gap size
+    substructure: 0.20              #   pile and abutment stiffness
+    pier_spring: 0.10               #   the one horizontal spring. 0.10 keeps the frequency of
+                                    #   the slide on it, the second mode of every bridge,
+                                    #   within 5 % of the design bridge's
+  train_records: [elcentro, kerncounty, landers, hectormine]
+  val_records: [lomaprieta]
+  test_records: [tohoku, sanfernando]   # locked until the final evaluation, which opens San
+                                    # Fernando alone; Tohoku was never used and has no files in
+                                    # the repository (data/seismic_records/README.md)
+  window_s: 15                      # training window [s]
+  window_stride_s: 15               # distance between window starts [s]; 15 = no overlap
+                                    # (starting value)
+  history: 9                        # warm-up steps H; the loss starts at step H + 1
+  tail_s: 0                         # free-vibration tail after a record [s]
+  train_unit: windows               # windows | events
+  eval_unit: events                 # windows | events (validation and test)
+  subset_size: null                 # number of training windows used; null = all
+  oversample_contact: true          # where a geometry in a mode has fewer steps with contact
+                                    # than excitation.safeguard_min_contact_share, its contact
+                                    # windows are repeated until it has; calm windows all stay
+                                    # in
+  oversample_max_repeat: 10         # ... but no window more often than this (starting value)
+  centre_histories: false           # normalisation of time histories (increments,
+                                    # accelerations, forces): false divides by the standard
+                                    # deviation only, so that zero stays zero and the round
+                                    # trip is exact; true subtracts the mean
+                                    # as well. A property of a bridge always gets the full
+                                    # z-score
+  normaliser_fit: data_set          # data_set: the normaliser is fitted once, on the training
+                                    # windows of every geometry and mode of the data set;
+                                    # training_set: on the training windows of the model at
+                                    # hand only
+
+experiment:                         # what one model is trained, validated and tested on:
+  name: baseline                    # lists of bridges, bridge versions, records and modes.
+                                    # A run records the name with its sets.
+  train:                            # what the model learns from; its windows are shuffled
+    bridges: [2span]                # across all of these.          1span | 2span | 3span
+    versions: [design, 0, 1, 2, 3, 4]   # the design bridge and the seeds of data.variant_seeds
+    records: [elcentro, kerncounty, landers, hectormine]    # of data.train_records
+    modes: [both]                   # the experiments of the thesis use mode `both`
+    kinds: [synthetic]              # synthetic: the 3-minute runs;
+                                    # recorded: the records as recorded as well
+  val:                              # chooses the checkpoint and is tuned on: Loma Prieta as
+    bridges: [2span]                # recorded, whole events from rest
+    versions: [design, 0, 1, 2, 3, 4]
+    records: [lomaprieta]           # of data.val_records
+    modes: [both]
+    kinds: [recorded]
+  test:                             # transfer tests (a bridge never seen, another record's
+    bridges: []                     # runs) and, at the very end, the locked test records.
+    versions: []                    # Empty in the baseline. It shares no bridge, version,
+    records: []                     # mode and record with the other sets
+    modes: []
+    kinds: [recorded]
+  hold_back_variants: false         # true: the versions below leave training and validation
+  held_back_versions: [4]           # and become a test set of their own, the validation
+                                    # records on them
+  final_evaluation: false           # true: this is the final evaluation. Only then are the test
+                                    # records of data.test_records simulated and loaded, and a
+                                    # line goes into the log. No config file sets it:
+                                    # `experiments/batch.py final` does, once, when a list has
+                                    # ended
+
+sensors:                            # acceleration only, masks drawn after simulation
+  layout: even                      # even: spread evenly along each span, alternating between
+                                    # the chords, each sensor moved by up to jitter_panels at
+                                    # random, no stretch without a sensor longer than the even
+                                    # spacing plus one panel;
+                                    # zones: random within a zone
+  n: 8                              # total count, or
+  per_zone: null                    # count per zone (layout zones only); exactly one
+                                    # of the two is set
+  jitter_panels: 1                  # layout even: how far a sensor is moved at most
+  zones: span_x_chord               # layout zones: a zone is one span of one chord
+  layout_seed: 0
+  draw: fixed                       # fixed | per_run: fixed = one layout per bridge, the same
+                                    # for every run on it, the baseline;
+                                    # per_run = the layout is drawn anew for every run of the
+                                    # data set: a training window has the sensors of the
+                                    # three-minute run it is cut from, an event its own, from
+                                    # a seed no training window has
+  exclude_supports: true            # never on support nodes; false is refused
+
+damping:                            # Rayleigh, members only, initial stiffness
+  ratio: 0.02
+  anchor_modes: [1, 2]              # modes of the dead-load tangent model
+  anchor_ratio_min: 1.3             # if f2 / f1 is below this, the anchors become
+  anchor_fallback_factor: 5.0       # f1 and 5 f1
+  anchor_rule_decided_on: design    # design | variant: whose f2 / f1 picks between the two.
+                                    # design = once per bridge, on the design bridge; its variants
+                                    # keep that rule at their own frequencies;
+                                    # variant = each bridge picks its own
+
+bearings:
+  d_ref: 0.003                      # [m] F = F_ref (d / d_ref)^2 for d > 0; F_ref is the bridge's
+                                    # largest static bearing force, found per bridge
+  gap: 0.040                        # [m] abutment gap, from the dead-load position
+  pier_slide_hz: 3.0671622884349077 # [Hz] 3.07 Hz at full precision: sqrt(5e6 N/m / bare 2-span mass) / 2π.
+                                    # The one horizontal spring is (2π f)^2 times the total mass.
+  spring_support: 1                 # which support carries it, counted from the left from 0:
+                                    # right abutment (1-span), pier (2-span), first pier (3-span).
+                                    # Every end support without it gets a stop on its outside.
+  substructure:                     # in series with the vertical bearings and the stops.
+    enabled: true                   # Assumed values from a hand calculation; the vertical one has no source.
+    vertical: 1.8e9                 # [N/m] 6 bored piles under every support (1,800 kN/mm)
+    abutment_horizontal: 4.3e8      # [N/m] abutment + backfill behind a stop: 430 kN/mm by Caltrans
+                                    # SDC 2.1 (2025), Eq. 6.3.1.2-5, 10 m wide, h at its limit of
+                                    # 10 ft
+
+excitation:
+  generator: phase_random           # phase_random | filtered_noise (an alternative generator, for comparison only)
+  envelope: imposed                 # imposed | multiplied: how the parent's smoothed envelope shapes
+                                    # a synthetic. imposed = the phase-randomised motion is divided
+                                    # by its own smoothed envelope first, so the synthetic carries
+                                    # the parent's envelope and not the product of the two;
+                                    # multiplied = the parent's envelope is multiplied onto the
+                                    # phase-randomised motion as it is
+  versions_per_record: 10           # synthetic versions of each training record (starting value)
+  run_s: 180                        # events of one record strung to this length [s]
+  envelope_window_s: 1.0            # the parent's envelope is its root mean square over a moving
+                                    # window of this length [s] (starting value)
+  taper_s: 0.5                      # a synthetic event rises from and falls to zero over a cosine
+                                    # taper of this length [s] (starting value)
+  min_gap_s: 5.0                    # every event of a run is followed by at least this much rest
+                                    # [s]; what is left of run_s is shared out at random (starting
+                                    # value)
+  pga_h_levels_g: [0.70]            # horizontal peak per intensity level [g]; the baseline has one level.
+                                    # The vertical keeps the record's own V/H ratio,
+  pga_v_cap_g: 1.0                  # capped at this [g]. 1.0 never binds, on purpose: no cap
+                                    # brings the lifts down, they come from the horizontal
+                                    # motion.
+  safeguard_min_contact_share: 0.02 # the contact safeguard: where a geometry in a mode has a smaller
+                                    # share of steps with active pounding or uplift, its contact windows
+                                    # are oversampled (data.oversample_contact) (starting value)
+
+time:
+  model_dt: 0.0015                  # [s] step of the models and of the saved data. A hard
+                                    # landing lasts about 10 ms whatever the step: 6 to 7 steps
+                                    # here at the least, 5 at 2 ms, 10 at 1 ms.
+  sim_substeps: 1                   # OpenSees steps per model step
+  min_steps_per_contact: 8          # about 10 steps per hard landing: at least this many
+  min_share_of_landings: 0.98       # for at least this share of the hard landings of a bridge
+
+storage:
+  data_dir: null                    # null = $VSGNN_DATA_DIR, else ../vsgnn_data
+  runs_dir: null                    # null = $VSGNN_RUNS_DIR, else ../vsgnn_runs
+  cache: ssd                        # ssd | ram; no code reads this field
+  min_free_gb: 200                  # generation stops before less than this stays free
+
+graph:
+  parameter_source: as_built        # as_built | design: where the node masses, the EA of the bars
+                                    # and the Rayleigh α and β come from, for both models and for
+                                    # the physics core (masses and EA also for the normaliser).
+                                    # as_built = the variant's own values: stage 1,
+                                    # the baseline, in which the core matches the simulation;
+                                    # design = those of the design bridge: stage 2, the realistic
+                                    # case, in which a model estimates the actual α, β
+  bearing_source: as_built          # as_built | design: where the bearing-level values come from
+                                    # (gap, linear stiffness, force scale and substructure of
+                                    # every bearing, and its state at dead load), for both models
+                                    # and for the core. as_built in both stages;
+                                    # design is there for a robustness run
+  state_history: displacements      # displacements | increments: what a joint is given of its own
+                                    # state. displacements = after each of its last H steps;
+                                    # increments = the last displacement and the last H
+                                    # increments, the same history on two scales
+  closing_from: contact             # contact | unloaded | dead_load: what a support edge is given
+                                    # of its bearing. contact = its signed
+                                    # distance to contact: zero where an elastomer lifts off and
+                                    # where a stop touches, positive pressed in, negative open
+                                    # by that much. The two others give its closing:
+                                    # unloaded = from the unloaded position;
+                                    # dead_load = beyond its dead-load value, zero at rest
+  globals: true                     # ground acceleration (H, V) and the Rayleigh α, β of the
+                                    # parameter source as global inputs
+  hop_distance: true                # how near a joint is to an abutment and to a pier, as
+                                    # 1 / (1 + the bars between them). On in the baseline
+  live_edge_features: false         # axial extension, transverse offset, extension rate
+  live_bearing_state: false         # gap left and contact flags; off by default
+
+model:
+  rung: black_box                   # black_box | full_physics (the hybrid) | reduced_physics (not implemented)
+  mp_variant: S                     # A local | B + pool over all nodes | C + pool over supports
+                                    # | S + pool over the joints that carry a sensor. S is the
+                                    # baseline
+  builder: mpnn_v0                  # mpnn_v0 | gn_block | gin | gcn (gcn: black box only)
+  layers: 3                         # message-passing layers = hops. 3 is the baseline;
+                                    # package 2 varies them
+  width: 48                         # hidden width. 48 is the baseline
+  temporal_pool: multiscale         # off | dense | sparse | multiscale. multiscale, 10 dense
+                                    # steps and 10 samples about 100 ms apart, is the baseline
+  correction_hook: off              # the hook after each step stays empty (no Kalman filter)
+  hybrid:
+    inner_iterations: 2             # the passes of a rollout step after the first. The first
+                                    # pass gives the network the closing of every bearing
+                                    # carried one step on; each further pass the closing the
+                                    # pass before arrived at. 2 is the baseline; in training
+                                    # the closing is the true one and one pass makes the step
+    support_force: difference       # difference | real: the network's scalar per support edge.
+                                    # difference = the bearing's force beyond its linear part;
+                                    # the core keeps its bearing springs. real = the bearing's
+                                    # real force; the core takes its own linear part off and is
+                                    # left without a bearing spring
+    damping_update: every_window    # every_window | off: stage 2 only. every_window = on an
+                                    # event the model estimates the Rayleigh pair of its core
+                                    # again every span of a training window (data.window_s:
+                                    # 15 s), and the first span keeps the estimate of the
+                                    # warm-up. off = the estimate of the warm-up for the whole
+                                    # event. A training window is one span, so training is the
+                                    # same under both
+
+training:
+  state_noise: share                # share | auto | a value [m]: the standard deviation σ of
+                                    # the random walk on the state a model is given of itself.
+                                    # share = state_noise_share times the displacement scale of
+                                    # the normaliser, the baseline of both models. auto = σ
+                                    # from the model's one-step error: 0.01 to 0.02 mm here,
+                                    # and with it the rollouts diverge
+  state_noise_share: 0.28           # share: σ over the scale the normaliser divides a
+                                    # displacement by. With 16.55 mm on the data set that is
+                                    # 4.63 mm
+  state_noise_probe_epochs: 3       # auto: the model is first trained this many epochs without
+                                    # noise, and its one-step error is measured
+  noise_source: random_walk         # random_walk | recorded (noise from recorded model errors; not implemented)
+  rollout_finetune: 0               # steps of short-rollout fine-tuning; not implemented: 0 = off is the only value
+  continues: null                   # null | the name of an experiment: a run goes on from the
+                                    # last checkpoint of that experiment's run of the same
+                                    # repetition, weights and optimiser, and is from there a
+                                    # run of all its epochs (package 3b continues the runs of
+                                    # package 3 this way). That run is left as it is; its
+                                    # folder is named when the run is started
+                                    # (`experiments/run.py --continues`, `vsgnn.batch`)
+  repetition: 0                     # which repetition of a run. It keys the weights, the order
+                                    # of the samples and the state noise, and nothing else: the
+                                    # sensor layout and the subset stay
+  loss_weights: {support: 0.0, bearing: 0.0, force: 0.0, damping: 0.1}   # w_s, w_b, w_f, w_d
+  support_radius: 1                 # hops around a support that count as the support region
+  optimiser:                        # starting values
+    lr: 1.0e-3
+    schedule: plateau               # plateau | exponential: how the learning rate changes over
+                                    # a run. plateau = it is halved when the validation rollout
+                                    # has not improved for more than half the patience (with a
+                                    # patience of 10: on the sixth epoch in a row without a
+                                    # better one), the baseline;
+                                    # exponential = it falls by the same factor from
+                                    # epoch to epoch, from lr in the first to lr_final in the
+                                    # last
+    lr_final: 1.0e-4                # exponential: the learning rate of the last epoch
+    batch_size: 256
+    epochs: 40
+    held_epochs: 0                  # exponential: this many more epochs after the `epochs` of
+                                    # the fall, at the rate of the last of them, held constant.
+                                    # The fall is that of `epochs` alone
+    patience: 10
+    grad_clip: 1.0
+  validation:                       # the rollout that selects the checkpoint
+    select_on: unmeasured           # all | measured | unmeasured | support
+    every_epochs: 1
+    rollout_steps: null             # null = whole events
+
+infra:
+  device: auto                      # auto (startup trial) | cpu | mps
+  threads: 1                        # threads of the CPU arithmetic; null = torch's own number.
+                                    # With 1 a run gives the same numbers every time, bit for
+                                    # bit; with more, sums are split differently from run to
+                                    # run and two runs of one config drift apart. Measured on
+                                    # the baseline network (Mac mini M4 Pro, see README): one thread against eight
+                                    # trains 18 % slower at batch 256 (6,000 against 7,350
+                                    # samples a second) and rolls out five times faster (0.7
+                                    # against 3.6 ms a step for six events), and leaves the
+                                    # other cores to other runs
